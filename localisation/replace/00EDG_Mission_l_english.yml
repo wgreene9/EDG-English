@@ -2879,3 +2879,8 @@ EDG_RandomEvents_unable_EDG_flavor_development_1_and_6_flag_tt:0 "The negative e
 EDG_on_golden_bull_enacted_provide_20_prestige_flag_tt:0 "When enacting a Golden Bull, gain §M20§! points of §Yprestige§!."
 EDG_land_seizure_provide_25_3_power_flag_tt:0 "When §Y'Seizing Crown Land'§!, additionally gain §M25§! points each of §YAdministrative§!, §YDiplomatic§!, and §YMilitary§! power."
 EDG_easily_midas_touched_personality_flag_tt:0 "Our monarch will be more likely to gain the §YMidas Touched§! trait and less likely to gain the §RGreedy§! trait."
+
+EDG_BUL_no_debuff_decision_flag_tt:0 "This is a cheat decision.\n\nIf you are not adept at managing your economy and feel that the economic debuffs from Bulgaria's unique government ability are too severe, you can click this decision to remove the economic debuffs from 'Militarist Zeal.'\n\nAdditionally, it is recommended that you pay more attention to trade, construction, and autonomy issues, and recruit troops appropriately based on your economic situation. For a nation like Bulgaria with an extremely high land force limit, blindly filling your force limit will only worsen your economic problems, no matter how strong your economic foundation may be.\n\nThe effects of this decision are permanent and cannot be reversed."
+
+EDG_BUL_no_debuff_decision_title:0 "Remove Negative Economic Modifiers" #  from Militarist Zeal
+EDG_BUL_no_debuff_decision_desc:0 "A cheat decision for Bulgaria."

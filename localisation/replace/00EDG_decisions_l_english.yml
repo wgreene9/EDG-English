@@ -1495,7 +1495,7 @@ EDG_LOT_vassal_decision_PIT_title:0 "@LOT£dip£ Establish Marquisate: @PIT[PIT.
 EDG_LOT_vassal_decision_URB_title:0 "@LOT£dip£ Establish Marquisate: @URBUmbria"
 EDG_LOT_vassal_decision_SIC_title:0 "@LOT£dip£ Establish Marquisate: @SIC[SIC.GetName]"
 
-EDG_LOT_vassal_decision_POL_title:0 "@LOT£dip£ Establish Marquisate: @POLWarsaw"
+EDG_LOT_vassal_decision_POL_title:0 "@LOT£dip£ Establish Marquisate: @POLPoland"
 EDG_LOT_vassal_decision_BOH_title:0 "@LOT£dip£ Establish Marquisate: @BOH[BOH.GetName]"
 EDG_LOT_vassal_decision_RMN_title:0 "@LOT£dip£ Establish Marquisate: @RMNCarpathia"
 EDG_LOT_vassal_decision_KOJ_title:0 "@LOT£dip£ Establish Marquisate: @KOJJerusalem"

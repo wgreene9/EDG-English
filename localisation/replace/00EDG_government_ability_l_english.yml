@@ -478,6 +478,11 @@ EDG_BTA_qinghe_militarization:0 "Modern Professional Military Reform"
 EDG_BTA_qinghe_militarization_power:0 "Modern Professional Military Reform Progress"
 monthly_EDG_BTA_qinghe_militarization_power:0 "Monthly Modern Professional Military Reform Progress"
 
+#National Colonization Department
+EDG_SCO_National_Immigration_Department:0 "National Colonization Department"
+EDG_SCO_National_Immigration_Department_desc:0 "With a powerful national navy ensuring maritime security, we can launch large-scale colonization efforts to build our own empire upon which the sun never sets."
+mechanic_EDG_SCO_colonial_policy_yes:0 "§YColonial Policy§!: Enables the §Y'Exterminate Natives'§! ability on uncolonized provinces. At a certain §Ycost§!, it forces the §Yestablishment§! of a §Gnon-core colony§! in that province."
+
 #Norman Monarchy Government
 ability_EDG_Norman_Monarchy_government:0 "Enables the government ability §YNorman Monarchy Abilities§!"
 ability_EDG_Norman_Monarchy_government_yes:0 "Enables the government ability §YNorman Monarchy Abilities§!"
