@@ -1,229 +1,671 @@
 ﻿l_english:
-EDG_FEO_ideas:0 "Gothic Ideas"
-EDG_FEO_ideas_start:0 "Gothic Traditions"
-EDG_FEO_ideas_bonus:0 "Gothic Ambitions"
-1_principate_guard:0 "Principate Guard"
-1_principate_guard_desc:0 "Theodoro, small yet wealthy, frequently employed mercenaries through its chief magistrates in wars against the Republic of Genoa. During the Siege of Theodoro, three hundred Moldavian soldiers aided them against the Turks."
-1_komnin_paleolog_gavras:0 "Komnenos, Palaiologos, and Gavras"
-1_komnin_paleolog_gavras_desc:0 "Maria Palaiologina, Princess of Mangup, was the wife of Moldavian Voivode Stephen III. In 1426, her relative, Maria of Gothia, also daughter of Alexios, became the first wife of David Megas Komnenos, the last Emperor of Trebizond. Legend holds that Theodoro's princesses descended from the Armenian Gavras family, whose most famous representative was its patron saint, Theodore Gavras."
-1_aristocracy_in_moskovia:0 "Aristocracy in Muscovy"
-1_aristocracy_in_moskovia_desc:0 "In the late 14th century, the merchant family of Khovrins from Theodoro arrived in Moscow. They quickly became one of Moscow's most powerful and successful noble houses."
-1_avlita_port:0 "Port of Avlita"
-1_avlita_port_desc:0 "The Port of Avlita, established on the Chorna River in 1425, was Theodoro's sole trade harbor. It sparked continuous disputes between Theodoro and the Genoese colonies, as it was a vital gateway to Crimean ports."
-1_mangup_kalamita:0 "Mangup and Kalamita Fortress"
-1_mangup_kalamita_desc:0 "The Kalamita Fortress was built to protect the trade port of Avlita from Genoese attacks. These fortresses, together with the Crimean Mountains, formed an impregnable defense for the Gothic princes."
-1_turms:0 "Turms"
-1_turms_desc:0 "For more effective administrative and military management, the Principality of Gothia was divided into 11 Turms."
-1_cave_monasteries:0 "Cave Monasteries"
-1_cave_monasteries_desc:0 "Since the time of the Iconoclasts, many Orthodox monks came to Byzantine Crimea, building hilltop towns and cave monasteries, the most famous of which is the Monastery of Saint Clement near Kalamita."
-
-EDG_merchant_aristocracy_reform:0 "Gothic Centralized Mercantile Empire"
-EDG_merchant_aristocracy_reform_desc:0 "Many states pursuing commercial profits tend to have governments leaning more towards republicanism. However, the rulers of the Gothic realm were themselves merchants once under the Komnenian dynasty, who controlled the Crimean settlements and governed them in a manner akin to monarchy.\nNow that the Gothic Empire has been reborn, integrating the trade policies of the steppe Tatars and Turco-Persians, it has established its own commercial system—a mercantile empire destined to dominate the world."
-ability_EDG_FEO_mechanic:0 "Imperial Directive"
-FEO_adm_power:0 "Administrative Power"
-FEO_dip_power:0 "Diplomatic Power"
-FEO_mil_power:0 "Military Power"
-FEO_adm_power_mechanic:0 "Internal Governance"
-FEO_dip_power_mechanic:0 "Commercial Diplomacy"
-FEO_mil_power_mechanic:0 "Military Control"
-FEO_adm_power_mechanic_desc:0 "Internal Governance"
-FEO_dip_power_mechanic_desc:0 "Commercial Diplomacy"
-FEO_mil_power_mechanic_desc:0 "Military Control"
-
-EDG_EDG_FEO_mil_Reform:0 "Imperial Assembly"
-EDG_EDG_FEO_mil_Reform_desc:0 "The Imperial Assembly, a vital institution in state governance, gathers representatives from all sides, bearing diverse voices and interests. Here, spirited debates intertwine with deliberate decisions, collectively shaping the nation's future. Each discussion within the Assembly represents a profound examination of power and responsibility, reflecting societal expectations while revealing traces of history. In the grand halls of parliament, councilors from varied backgrounds, entrusted with the people's faith, strive towards a more just and prosperous society."
-ability_EDG_FEO_mil_mechanic:0 "Legionary Council"
-FEO_adm_power_1:0 "Morale Value"
-FEO_dip_power_1:0 "Shock Value"
-FEO_mil_power_1:0 "Fire Value"
-FEO_adm_power_1_mechanic:0 "Fearless of Death"
-FEO_dip_power_1_mechanic:0 "Breaking Through Like a Tidal Wave"
-FEO_mil_power_1_mechanic:0 "Unyielding Loyalty"
-FEO_adm_power_1_mechanic_desc:0 "Fearless of Death"
-FEO_dip_power_1_mechanic_desc:0 "Breaking Through Like a Tidal Wave"
-FEO_mil_power_1_mechanic_desc:0 "Unyielding Loyalty"
+ EDG_FEO_ideas_A:0 "Theodoran Ideas"
+ EDG_FEO_ideas_A_start:0 "Theodoran Traditions"
+ EDG_FEO_ideas_A_bonus:0 "Theodoran Ambitions"
+ EDG_FEO_ideas_A_1:0 "Archon's Guard"
+ EDG_FEO_ideas_A_1_desc:0 "Theodoro is small but wealthy, and its archons frequently employed mercenaries in their wars with the Republic of Genoa. During the siege of Theodoro, three hundred Moldavian soldiers helped them against the Turks."
+ EDG_FEO_ideas_A_2:0 "Komnenos, Palaiologos, and Gavras"
+ EDG_FEO_ideas_A_2_desc:0 "Maria Palaiologina, Princess of Mangup, was the wife of Stephen III of Moldavia. In 1426, her relative, Maria of Gothia, also a daughter of Alexios, became the first wife of David Megas Komnenos, the last Emperor of Trebizond. Legend holds that the princesses of Theodoro came from the Armenian Gavras family, whose most famous representative is its patron saint, Theodore Gavras."
+ EDG_FEO_ideas_A_3:0 "Rus Nobility"
+ EDG_FEO_ideas_A_3_desc:0 "In the late fourteenth century, the Khovrin family, a merchant dynasty of Theodoro, arrived in Moscow. They soon became one of the most powerful and successful noble families in Moscow."
+ EDG_FEO_ideas_A_4:0 "Port of Avlita"
+ EDG_FEO_ideas_A_4_desc:0 "The port of Avlita, established in 1425 on the Chornaya River, was Theodoro's only trading port. At the time, it caused constant disputes between Theodoro and the Genoese colonies, as it was one of the important passages to the Crimean ports."
+ EDG_FEO_ideas_A_5:0 "Fortresses of Mangup and Kalamita"
+ EDG_FEO_ideas_A_5_desc:0 "The Kalamita fortress was built to protect the trading port of Avlita from Genoese attacks. These fortresses, together with the Crimean Mountains, formed an impenetrable defense for the Gothic princes."
+ EDG_FEO_ideas_A_6:0 "Dulma"
+ EDG_FEO_ideas_A_6_desc:0 "For more effective administrative and military management, the Gothic principality was divided into 11 dulmas."
+ EDG_FEO_ideas_A_7:0 "Monasteries in the Caves"
+ EDG_FEO_ideas_A_7_desc:0 "Since the era of iconoclasm, many Orthodox monks came to Byzantine Crimea, building cave cities and cave monasteries, the most famous being the Monastery of St. Clement near Kalamita."
+ 
+ EDG_FEO_ideas_A_1:0 "Roman Empire Ideas"
+ EDG_FEO_ideas_A_1_start:0 "Roman Empire Traditions"
+ EDG_FEO_ideas_A_1_bonus:0 "Roman Empire Ambitions"
+ EDG_FEO_roman_legions:0 "Roman Legions"
+ EDG_FEO_roman_legions_desc:0 "At their peak, the Roman legions were considered among the most capable armies ever known to the world. With the empire's rebirth, its military must once again ascend to that peak."
+ EDG_FEO_pax_romana:0 "Pax Romana"
+ EDG_FEO_pax_romana_desc:0 "Roman law shines like a lighthouse in chaos, casting bright light through the storm. Peace and order are rebuilt throughout the empire, and the peoples of the provinces may rest easy."
+ EDG_FEO_imperium_sine_fine:0 "Imperium Sine Fine"
+ EDG_FEO_imperium_sine_fine_desc:0 "Rome has once again become the 'empire without end,' the golden eagle's wings ever extending to new provinces. Fortunately, Roman officials can invoke centuries of expansion tradition to efficiently integrate new lands."
+ EDG_FEO_roman_architecture:0 "Roman Architecture"
+ EDG_FEO_roman_architecture_desc:0 "The elegant architectural style of ancient Rome has been reborn. Cities throughout the empire are raising impressive monumental public buildings. A new age of man-made wonders is dawning."
+ EDG_FEO_legacy_of_rome:0 "Legacy of Rome"
+ EDG_FEO_legacy_of_rome_desc:0 "Even after the fall of the Western Roman Empire, Rome's precious legacy endured in Europe, and her many successors desperately sought a share of her former glory. Now, the Roman Empire has been reborn like a phoenix from ashes, and all the world looks on in awe."
+ EDG_FEO_spqr:0 "S.P.Q.R."
+ EDG_FEO_spqr_desc:0 "For the Senate and People of Rome! The imperial Senate may not hold the same political power as in the ancient Republic, but it can still represent the rights of citizens—something almost unseen in most feudal societies."
+ EDG_FEO_imperial_bureaucracy:0 "Imperial Bureaucracy"
+ EDG_FEO_imperial_bureaucracy_desc:0 "Effectively governing a vast empire of countless provinces and diverse cultures is truly difficult. But at the height of ancient Rome, it was entirely feasible. We must relearn these lessons and adapt them to the modern world."
 
 
+ EDG_FEO_ideas_B:0 "Gothic Ideas"
+ EDG_FEO_ideas_B_start:0 "Gothic Traditions"
+ EDG_FEO_ideas_B_bonus:0 "Gothic Ambitions"
+ EDG_FEO_ideas_B_1:0 "Cast Off the Roman Yoke"
+ EDG_FEO_ideas_B_1_desc:0 "Indulging in Rome's decadence and weakness only erodes the iron-blooded nature of the Goths. We tear up the Latin codes, cast off our status as Eastern court vassals, break free from the shackles of a thousand years of Roman civilization, and reclaim the Gothic martial tradition, clearing the spiritual chains for our campaign to the homeland."
+ EDG_FEO_ideas_B_2:0 "Reclaim Germanic Martial Virtue"
+ EDG_FEO_ideas_B_2_desc:0 "Weaken the pacifying tendencies leaning toward the East and revive the traditional martial spirit of the Goths. Enforce strict military discipline, retrain the army, and with stable military development, support long-term expansion and territorial defense needs."
+ EDG_FEO_ideas_B_3:0 "Dominate Black Sea Trade"
+ EDG_FEO_ideas_B_3_desc:0 "Leveraging Crimea's coastal position, secure trade routes along the Black Sea coast. With reasonable management and armed escort ensuring merchant safety, accumulate wealth through maritime commerce to supply armaments and national construction."
+ EDG_FEO_ideas_B_4:0 "Multi-Faith Coexistence"
+ EDG_FEO_ideas_B_4_desc:0 "Abandon extreme religious exclusivism and maintain moderate tolerance at home. Accept residents of different sects, reduce internal strife caused by faith conflicts, and with tolerant governance consolidate the territory's manpower and resources."
+ EDG_FEO_ideas_B_5:0 "Westward to the Germanic Homeland"
+ EDG_FEO_ideas_B_5_desc:0 "The Gothic people originated in the forests and river valleys of Central Europe. Exile far from the homeland has lasted too long. The kingdom shall make returning to Germania a long-term national policy, steadily infiltrating westward, intervening in the geopolitics of the Holy Roman Empire, and gradually recovering the ancestral lands."
+ EDG_FEO_ideas_B_6:0 "Learn from Others' Strengths"
+ EDG_FEO_ideas_B_6_desc:0 "Abandon one-sided barbarian martial thinking and actively absorb the artistic and governance wisdom of Greek and Latin civilizations. Draw on mature civil administration, urban engineering, and cultural institutions to optimize internal governance, compensating for tribal governance shortcomings with classical education, achieving stability and refinement in state governance while preserving Gothic iron-blooded foundations."
+ EDG_FEO_ideas_B_7:0 "Rule over Germany"
+ EDG_FEO_ideas_B_7_desc:0 "The fragmented Holy Roman system has long been rotten and weak, unable to maintain order in the Germanic lands. The Goths shall integrate all states with might, abolish the decaying Holy Roman Empire, and establish a new Gothic Empire as the orthodox Germanic overlord, permanently holding Germany's destiny and authority."
 
-EDG_FEO_at_least_10_production_income:0 "Monthly income from §YProduction§! is at least §Y25.0§!."
-FEO_FORMING_BYZANTIUM_GIVES_US_RULER_STATS_1:0 "When we form §YByzantium§! as @FEO, our ruler gains §G+1§! to all three stats."
-EDG_FEO_A1_5_tooltip_1:0 "Reach §YEmpire§! rank before completing the mission."
-EDG_FEO_A1_5_tooltip_2:0 "Do not reach §YEmpire§! rank before completing the mission."
-EDG_FEO_C1_2_tooltip_1:0 "@AZO §YDoukas§! no longer exists before completing the mission."
-EDG_FEO_C1_2_tooltip_2:0 "If we achieve §G95§! war score against @AZO §YDoukas§! before completing the mission, we will inherit §YDoukas§!."
-EDG_FEO_D1_2_tooltip:0 "For each steppe terrain province owned in the §YEastern Europe Steppes§! region, we gain §G5§! monarch points."
-EDG_FEO_E1_1_tooltip:0 "§TEvent Preview:§!\nWe may choose to seek the aid of the Tatars, or rely on ourselves."
+ EDG_FEO_ideas_B_1:0 "Gothic Empire Ideas"
+ EDG_FEO_ideas_B_1_start:0 "Gothic Empire Traditions"
+ EDG_FEO_ideas_B_1_bonus:0 "Gothic Empire Ambitions"
 
-EDG_FEO_C1_6_tooltip_1:0 "If we own §YRome§! as a core province."
-EDG_FEO_C1_6_tooltip_2:0 "If we do not own §YRome§! as a core province."
+ EDG_FEO_ideas_B_1_1:0 "Cast Off the Roman Yoke"
+ EDG_FEO_ideas_B_1_1_desc:0 "Indulging in Rome's decadence and weakness only erodes the iron-blooded nature of the Goths. We tear up the Latin codes, cast off our status as Eastern court vassals, break free from the shackles of a thousand years of Roman civilization, and reclaim the Gothic martial tradition, clearing the spiritual chains for our campaign to the homeland."
+ EDG_FEO_ideas_B_2_1:0 "Reclaim Germanic Martial Virtue"
+ EDG_FEO_ideas_B_2_1_desc:0 "Weaken the pacifying tendencies leaning toward the East and revive the traditional martial spirit of the Goths. Enforce strict military discipline, retrain the army, and with stable military development, support long-term expansion and territorial defense needs."
+ EDG_FEO_ideas_B_3_1:0 "Dominate Black Sea Trade"
+ EDG_FEO_ideas_B_3_1_desc:0 "Leveraging Crimea's coastal position, secure trade routes along the Black Sea coast. With reasonable management and armed escort ensuring merchant safety, accumulate wealth through maritime commerce to supply armaments and national construction."
+ EDG_FEO_ideas_B_4_1:0 "Multi-Faith Coexistence"
+ EDG_FEO_ideas_B_4_1_desc:0 "Abandon extreme religious exclusivism and maintain moderate tolerance at home. Accept residents of different sects, reduce internal strife caused by faith conflicts, and with tolerant governance consolidate the territory's manpower and resources."
+ EDG_FEO_ideas_B_5_1:0 "Westward to the Germanic Homeland"
+ EDG_FEO_ideas_B_5_1_desc:0 "The Gothic people originated in the forests and river valleys of Central Europe. Exile far from the homeland has lasted too long. The kingdom shall make returning to Germania a long-term national policy, steadily infiltrating westward, intervening in the geopolitics of the Holy Roman Empire, and gradually recovering the ancestral lands."
+ EDG_FEO_ideas_B_6_1:0 "Learn from Others' Strengths"
+ EDG_FEO_ideas_B_6_1_desc:0 "Abandon one-sided barbarian martial thinking and actively absorb the artistic and governance wisdom of Greek and Latin civilizations. Draw on mature civil administration, urban engineering, and cultural institutions to optimize internal governance, compensating for tribal governance shortcomings with classical education, achieving stability and refinement in state governance while preserving Gothic iron-blooded foundations."
+ EDG_FEO_ideas_B_7_1:0 "Rule over Germany"
+ EDG_FEO_ideas_B_7_1_desc:0 "The fragmented Holy Roman system has long been rotten and weak, unable to maintain order in the Germanic lands. The Goths shall integrate all states with might, abolish the decaying Holy Roman Empire, and establish a new Gothic Empire as the orthodox Germanic overlord, permanently holding Germany's destiny and authority."
 
-EDG_FEO_pronoia_subject_type:0 "Gothic Legion"
-EDG_FEO_pronoia_subject_type_long_desc:0 "A Gothic Legion represents a contract between a general and the emperor. The emperor grants the general inheritable land, and in return, the general is obligated to raise troops and serve the emperor in war. The legion may be directly reclaimed when necessary."
-is_EDG_FEO_pronoia_subject_type:0 "Is a Gothic Legion"
-EDG_FEO_pronoia_subject_type_is_our:0 "$NAME|Y$ is our Gothic Legion"
-EDG_FEO_pronoia_subject_type_title:0 "Gothic Legion"
-EDG_FEO_pronoia_subject_type_title_plural:0 "Gothic Legions"
+ EDG_GLH_ideas_A:0 "Golden Horde Ideas"
+ EDG_GLH_ideas_A_start:0 "Golden Horde Traditions"
+ EDG_GLH_ideas_A_start_desc:0 "We have seen Batu's ashes in the silt of the Volga, and gazed at the shadow of the double-headed eagle on the walls of Constantinople. The steppe taught us to fight; the city taught us to rule. Haci Giray's Khan said: 'An empire on horseback cannot outlive three generations—unless its roots sink into stone and codex.'"
+ EDG_GLH_ideas_A_bonus:0 "Golden Horde Ambitions"
+ EDG_GLH_ideas_A_bonus_desc:0 "When our banners fly simultaneously over Hagia Sophia in Constantinople and Castel Sant'Angelo in Rome, history will redefine the word 'empire.' It will no longer be mere bloodline or conquest, but a hybrid civilization—saddle and codex, curved blade and church, steppe and sea, shackle and gold. This is the dream Haci Giray left to posterity: a 'Mongol Rome' stretching from the Black Sea to the Mediterranean."
 
-EDG_FEO_pronoia_subject_create:0 "Establish Legion"
-EDG_FEO_pronoia_subject_create_tooltip:0 "Establish the §G[From.GetName]§! Legion.\nWe will grant the subject a modifier, §YNewly Formed Legion§!, lasting 15 years. Completing subsequent missions reduces this duration to §G10§! years, and then to §G5§! years. The modifier provides:\nArmy Morale Modifier: §G+5%§!\nArmy Size Limit: §G+6§!"
-EDG_FEO_pronoia_subject_create_title:0 "Establish Legion"
-EDG_FEO_pronoia_subject_create_desc:0 "Are you sure you wish to establish a legion in §Y[From.GetName]§!?\n\n§YGothic Legions§! are special subjects used by §Y[FEO.GetName]§!.\n\nNormally, a country can only establish 5 Gothic Legions that occupy relation slots. Completing missions can expand the number of legions to §G15§! without occupying relation slots.\n\nA Gothic Legion is a subject type created for war. Typically, a Gothic Legion reduces its overlord's land force limit by §R-3§!; this debuff can be removed through mission completion. Additionally, it inherently has §R+25%§! liberty desire. The Gothic Legion will also receive the following modifiers:\nRegiment Cost: §G-25.0%§!\nManpower Increase: §G+5000§!\nNational Manpower Recovery Speed Modifier: §G+33.0%§!\nCore-Creation Cost: §R+50.0%§!\nGoverning Cost: §R+50.0%§!\nWe will grant the subject a modifier, §YNewly Formed Legion§!, lasting 15 years. Completing subsequent missions reduces this duration to §G10§! years, and then to §G5§! years. The modifier provides:\nArmy Morale Modifier: §G+5%§!\nArmy Size Limit: §G+6§!"
+ EDG_GLH_ideas_A_1:0 "Council of the Three Ordas"
+ EDG_GLH_ideas_A_1_desc:0 "The Khan's orda, the Greeks' scriptorium, the Rus' counting house—the three great uluses (court, letters, and treasury) convene before the Khan's tent each dawn. This is not an ancient repetition of the kurultai, but the nerve center of a new empire. Haci Giray decreed: major decisions must bear three signatures; no single party may decide alone. This is both a reform of the Mongol 'kurultai' tradition and an imitation of the Byzantine 'co-emperor' system."
+ EDG_GLH_ideas_A_2:0 "Revision of the Yassa"
+ EDG_GLH_ideas_A_2_desc:0 "Genghis Khan's Yassa was written in blood: 'Whoever divides the Great Khanate shall have nine generations exterminated.' Yet the Mongol Empire's division was not due to lax succession law, but because every successor saw only his own ulus, not the whole steppe. Haci Giray revised the Yassa, adding: 'All succession to the Khanate must be confirmed by the Three Ordas; no ulus fief may grant full military authority; all border nobles must annually attend the Crimean court and leave hostages.'—We will not forget how our ancestors lost the empire, nor let the same rift appear again."
+ EDG_GLH_ideas_A_3:0 "Greek Fire and Codex"
+ EDG_GLH_ideas_A_3_desc:0 "When the Byzantine Empire was reduced to a single city, Haci Giray's envoys brought back two treasures from Constantinople: a fragment of the Corpus Juris Civilis, and a copy of the 'Greek Fire' formula (though they never figured out how to ignite it). The former was translated into Tatar and became a reference for the khanate's courts; the latter was locked in an iron chest labeled 'Do Not Attempt Lightly.' The Khan said: 'The Roman Empire survived a thousand years because of its codex, and collapsed because of military arrogance. We want both."
+ EDG_GLH_ideas_A_4:0 "The Thriving White Slave Market"
+ EDG_GLH_ideas_A_4_desc:0 "In the old Golden Horde system, the Rus principalities collected tribute, but the accounts only ever went in, never out. Haci Giray hired bankrupt bankers from Genoese colonies to manage the khanate's finances alongside Rus officials. Every silver coin's flow had three records: one for the Khan, one for the Greek scribe, one sent back to Genoa as collateral. Yet the khanate's richest source was not grain or fur, but captives and slaves. Ports along the Crimean coast—Kaffa, Sudak—shipped thousands of Rus, Caucasians, and Greeks to the Mediterranean world each year—they were called 'white slaves.' The Khan established special 'slave customs,' levying a fixed sum per head, and allowed Genoese and Venetian merchants to bid openly. 'Those captives who do not shed our blood are the best gold,' Haci Giray proclaimed. This trade chain not only filled the khanate's treasury, but ensured Italian city-states' galleys never lacked oarsmen. With slaves' chains, we bought the Western world's gold and loyalty."
+ EDG_GLH_ideas_A_5:0 "Roman Ambition"
+ EDG_GLH_ideas_A_5_desc:0 "Haci Giray's expedition plans were never written on parchment—they were repeatedly rehearsed only in the sand table of the map room. Step one: consolidate Crimea, bringing the Genoese colonies and the Principality of Theodoro into the khanate. Step two: cross the Danube, make Wallachia and Moldavia pay tribute again. Step three... the Khan's forefinger slowly moved from the Black Sea coast toward the Adriatic: 'Here, there was once an empire called Rome. Its heirs have long decayed, and we—spiritual descendants of Genghis Khan and Caesar—will build a new universal empire on this land.'"
+ EDG_GLH_ideas_A_6:0 "Kipchak, Greek, and Latin"
+ EDG_GLH_ideas_A_6_desc:0 "Walk into the Khan's palace at Bakhchisarai, and you will hear three languages issuing commands in turn: Kipchak directing cavalry charges, Greek writing diplomatic letters, Latin recording legal judgments. Haci Giray himself spoke three languages—Kipchak, Greek, and Latin—but his favorite quote was from Latin: 'Si vis pacem, para bellum'—'If you want peace, prepare for war.' On his shelf sit side by side the Alexander Romance and the Jami' al-tawarikh, and turning page by page, one seems to see how two world empires converge in the same dream."
+ EDG_GLH_ideas_A_7:0 "The Western Kurultai"
+ EDG_GLH_ideas_A_7_desc:0 "When Haci Giray climbed the cliff on Crimea's southern shore on his sixtieth birthday and saw the Dnieper flowing into the Black Sea in the distance, he turned to his Greek advisor and said: 'A century ago, Batu Khan's iron hooves halted on the Adriatic coast because he received news of Ögedei Khan's death. Had he continued west then, European history would be entirely different. Now, we need no longer bow to distant Karakorum—we are the center of the world. From the Danube to the Dnieper, from Constantinople to Rome, all this will be reunified in the name of the "Jochi Ulus." We are not imitators of the Mongol Empire; we are its final form—an empire of steppe and city, of nomad and codex, of East and West. And our treasury shall pave the road to Rome with the gold of the white slave trade.'"
 
-EDG_FEO_annexationaction:0 "Reclaim Territory"
-EDG_FEO_annexationaction_tooltip:0 "Reclaim the territory of §G[From.GetName]§!. This will cost §R-3§! stability and §R-20§! prestige, and directly inherit [From.GetName]."
-EDG_FEO_annexationaction_title:0 "Reclaim Territory"
-EDG_FEO_annexationaction_desc:0 "Are you sure you wish to reclaim the territory of [From.GetName]? This will cost §R-2§! stability and §R-10§! prestige, and directly inherit [From.GetName]."
+ EDG_GLH_ideas_B:0 "Golden Horde Ideas"
+ EDG_GLH_ideas_B_start:0 "Golden Horde Traditions"
+ EDG_GLH_ideas_B_start_desc:0 "We have seen Batu's ashes in the silt of the Volga, and gazed at the shadow of the double-headed eagle on the walls of Constantinople. The steppe taught us to fight; the city taught us to rule. Haci Giray's Khan said: 'An empire on horseback cannot outlive three generations—unless its roots sink into stone and codex.'"
+ EDG_GLH_ideas_B_bonus:0 "Golden Horde Ambitions"
+ EDG_GLH_ideas_B_bonus_desc:0 "When our banners fly simultaneously over Hagia Sophia in Constantinople and Castel Sant'Angelo in Rome, history will redefine the word 'empire.' It will no longer be mere bloodline or conquest, but a hybrid civilization—saddle and codex, curved blade and church, steppe and sea, shackle and gold. This is the dream Haci Giray left to posterity: a 'Mongol Rome' stretching from the Black Sea to the Mediterranean."
 
-EDG_FEO_annexationaction_plus:0 "Force Annexation"
-EDG_FEO_annexationaction_plus_title:0 "Force Annexation"
-EDG_FEO_annexationaction_plus_desc:0 "Forcefully annex the territory of §G[From.GetName]§!. This will cost §R-5§! stability and §R-30§! prestige, and directly inherit [From.GetName]."
-EDG_FEO_annexationaction_plus_tooltip:0 "Forcefully annex the territory of §G[From.GetName]§!. This will cost §R-5§! stability and §R-30§! prestige, and directly inherit [From.GetName]."
-
-EDG_FEO_trade_subject_type:0 "Gothic Trading City-State"
-EDG_FEO_trade_subject_type_title:0 "Gothic Trading City-State"
-EDG_FEO_trade_subject_type_title_plural:0 "Gothic Trading City-States"
-is_EDG_FEO_trade_subject_type:0 "Is a Gothic Trading City-State"
-EDG_FEO_trade_subject_type_long_desc:0 "Established to pursue overseas trade profits, this polity focuses its governance on controlling commodities and economic interests."
-EDG_FEO_trade_subject_type_is_our:0 "$NAME|Y$ is our Gothic Trading City-State"
-
-EDG_FEO_trade_plus_subject_type:0 "Gothic Trade Company Territory"
-EDG_FEO_trade_plus_subject_type_title:0 "Gothic Trade Company Territory"
-EDG_FEO_trade_plus_subject_type_title_plural:0 "Gothic Trade Company Territories"
-is_EDG_FEO_trade_plus_subject_type:0 "Is a Gothic Trade Company Territory"
-EDG_FEO_trade_plus_subject_type_long_desc:0 "Established to pursue overseas trade profits, this polity focuses its governance on controlling commodities and economic interests, and possesses a certain military system to contend in trade rivalries."
-EDG_FEO_trade_plus_subject_type_is_our:0 "$NAME|Y$ is our Gothic Trade Company Territory"
-
-EDG_FEO_vassal:0 "Revoke Subject Status"
-EDG_FEO_vassal_title:0 "Revoke Status"
-EDG_FEO_vassal_desc:0 "Are you sure you wish to revoke the status of [From.GetName]? This will turn it into a regular vassal and increase its liberty desire by §R+25%§!."
-EDG_FEO_vassal_tooltip:0 "Revoke the status of §G[From.GetName]§!, turning it into a regular vassal and increasing its liberty desire by §R+25%§!."
-
-EDG_FEO_trade_subject_type_create:0 "Establish Gothic Trading City-State"
-EDG_FEO_trade_subject_type_create_title:0 "Establish Gothic Trading City-State"
-EDG_FEO_trade_subject_type_create_desc:0 "Are you sure you wish to establish a Gothic Trading City-State in §Y[From.GetName]§!?\n\n§YGothic Trading City-States§! are special subjects used by §Y[FEO.GetName]§!.\n\nEstablishing the §G[From.GetName]§! Gothic Trading City-State costs §R100 ducats§! and §R50 diplomatic power§!. We can only establish them in countries with fewer than 4 cities.\n\nIt will provide us with:\nLand Force Limit: §G+1§!\nTrade Efficiency: §G+0.01§!\nNational Manpower: §G+100§!\nNational Sailors: §G+100§!\nNaval Force Limit: §G+1§!\nGlobal Goods Produced Modifier: §G+0.01§!"
-EDG_FEO_trade_subject_type_create_tooltip:0 "Establishing the §G[From.GetName]§! Gothic Trading City-State costs §R100 ducats§! and §R50 diplomatic power§!. We can only establish them in countries with fewer than 4 cities."
-
-EDG_FEO_trade_plus_subject_type_create:0 "Establish Gothic Trade Company Territory"
-EDG_FEO_trade_plus_subject_type_create_title:0 "Establish Gothic Trade Company Territory"
-EDG_FEO_trade_plus_subject_type_create_desc:0 "Are you sure you wish to establish a Gothic Trade Company Territory in §Y[From.GetName]§!?\n\n§YGothic Trade Company Territories§! are special subjects used by §Y[FEO.GetName]§!.\n\nEstablishing the §G[From.GetName]§! Gothic Trade City-State costs §R100 ducats§! and §R50 diplomatic power§!.\nEstablishing the §G[From.GetName]§! Gothic Trade Company Territory costs §R500 ducats§! and §R100 diplomatic power§!.\n\nIt will provide us with:\nLand Force Limit: §G+1§!\nTrade Efficiency: §G+0.01§!\nNational Manpower: §G+100§!\nNational Sailors: §G+100§!\nNaval Force Limit: §G+1§!\nGlobal Goods Produced Modifier: §G+0.01§!.\n\nEffects are enhanced when the company territory reaches 10 cities."
-EDG_FEO_trade_plus_subject_type_create_tooltip:0 "Establishing the §G[From.GetName]§! Gothic Trade Company Territory costs §R500 ducats§! and §R100 diplomatic power§!.\n\nIt will provide us with:\nLand Force Limit: §G+1§!\nTrade Efficiency: §G+0.01§!\nNational Manpower: §G+100§!\nNational Sailors: §G+100§!\nNaval Force Limit: §G+1§!\nGlobal Goods Produced Modifier: §G+0.01§!.\n\nEffects are enhanced when the company territory reaches 10 cities."
-EDG_FEO_trade_subject_type_create_1_tooltip:0 "Only one capital of this subject type can exist in a given region."
-
-EDG_FEO_all_power:0 "Submit Tribute"
-EDG_FEO_all_power_title:0 "Submit Tribute"
-EDG_FEO_all_power_desc:0 "Are you sure you want §Y[From.GetName]§! to submit tribute?\nWe will increase tariffs on the subject by §G+10§!, and §Y[From.GetName]§! will gain a §R+10% liberty desire§! modifier lasting one year."
-EDG_FEO_all_power_tooltip:0 "We will increase tariffs on the subject by §G+10§!, and §Y[From.GetName]§! will gain a §R+10% liberty desire§! modifier lasting one year."
-
-EDG_FEO_DIP_tariff:0 "Diplomatic Coercion"
-EDG_FEO_DIP_tariff_title:0 "Diplomatic Coercion"
-EDG_FEO_DIP_tariff_desc:0 "Are you sure you want to diplomatically coerce §Y[From.GetName]§! into submitting additional tribute?\nWe will increase tariffs on the subject by §G+10§!, and §Y[From.GetName]§! will gain a §R+10% liberty desire§! modifier lasting one year."
-EDG_FEO_DIP_tariff_tooltip:0 "We will increase tariffs on the subject by §G+10§!, and §Y[From.GetName]§! will gain a §R+10% liberty desire§! modifier lasting one year."
-
-EDG_FEO_MIL_tariff:0 "Military Protection"
-EDG_FEO_MIL_tariff_title:0 "Military Protection"
-EDG_FEO_MIL_tariff_desc:0 "Are you sure you want to impose military protection to force §Y[From.GetName]§! into submitting additional tribute?\nWe will increase tariffs on the subject by §G+10§!, and §Y[From.GetName]§! will gain a §R+10% liberty desire§! modifier lasting one year."
-EDG_FEO_MIL_tariff_tooltip:0 "We will increase tariffs on the subject by §G+10§!, and §Y[From.GetName]§! will gain a §R+10% liberty desire§! modifier lasting one year."
-
-EDG_FEO_E2_1_tooltip_1:0 "The mission will be completed by granting citizens the Enforced Religious Dialogue. This event allows us to either retain our current religion or convert to another."
-EDG_FEO_E2_2_tooltip_1:0 "Choose the Tolerance Path"
-EDG_FEO_E2_2_tooltip_2:0 "Choose the Missionary Path"
-
-EDG_FEO_D2_1_tooltip_1:0 "Activate the monument §YSarai§!."
-EDG_FEO_D2_1_tooltip_2:0 "Complete the mission §YEstablish the Yam System§! as @FEO §Y[FEO.GetName]§!."
-
-EDG_FEO_B2_1_tooltip:0 "Enable the subject type §YGothic Trading City-State§!. We can only convert subjects with fewer than 4 provinces to this type."
-EDG_FEO_B2_2_tooltip:0 "Enable the subject type §YGothic Trade Company Territory§!. We can only promote §YGothic Trading City-States§! to become §YGothic Trade Company Territories§!.\nEnabling this unlocks decisions to enhance subject capabilities."
-EDG_FEO_all_power_flag_tooltip:0 "This option is a one-time choice that can increase the number of §YGothic Trade Company Territories§! and §YGothic Trading City-States§!."
-EDG_FEO_trade_subject_type_create_flag_tooltip:0 "This option is a one-time choice that enables trade subjects to provide tribute."
-EDG_FEO_B2_2_decision_title:0 "Discussion on Trade Company Territories and their City-States"
-EDG_FEO_B2_2_decision_desc:0 "Discussion on Trade Company Territories and their City-States"
-EDG_FEO_C2_3_tooltip:0 "Reduces the point cost required for the §YDeploy Overseer§! interaction in the §YAdjust Subject Relations§! menu."
-EDG_FEO_C2_2_tooltip:0 "Increases §YLocal Goods Produced§! for §YTrade Subjects§!."
-EDG_FEO_C4_1_tooltip:0 "Enable the subject type §TGothic Legion§!"
-EDG_FEO_B4_1_tooltip:0 "This option is a one-time choice."
-EDG_FEO_annexationaction_10_flag_tooltip:0 "Reduces annexation time to 10 years."
-EDG_FEO_static_modifiers_B7_tooltip:0 "§GGothic Legions§! will not occupy diplomatic relation slots."
-EDG_FEO_static_modifiers_B2_tooltip:0 "§GGothic Legions§! will not reduce the overlord's land force limit."
-EDG_FEO_static_modifiers_B4_tooltip:0 "§GGothic Legions§! will provide manpower capacity to the overlord."
-EDG_FEO_static_modifiers_B5_tooltip:0 "§GGothic Legions§! will provide manpower recovery speed to the overlord."
-EDG_FEO_static_modifiers_A1_tooltip:0 "Reduces liberty desire for §GGothic Legions§!."
-EDG_FEO_static_modifiers_A3_tooltip:0 "§GGothic Legions§! will receive +5% discipline."
-EDG_FEO_static_modifiers_B3_tooltip:0 "§GGothic Legions§! will provide army tradition to the overlord."
-EDG_FEO_static_modifiers_B6_tooltip:0 "§GGothic Legions§! will provide reinforcement efficiency to the overlord."
-EDG_FEO_annexationaction_stability_flag_tooltip:0 "Annexing a legion grants an additional +1 stability."
-EDG_FEO_B4_1_tooltip_1_1:0 "§TEvent Preview:§!\nThese events allow us to strengthen our subjects from different dimensions, or utilize subjects to benefit ourselves."
-
-EDG_FEO_A4_2_decision_title:0 "Strengthen Control over Gothic Legions"
-EDG_FEO_A4_2_decision_desc:0 "Strengthen Control over Gothic Legions"
-
-EDG_FEO_B4_3_decision_title:0 "Grant Privileges to Gothic Legions"
-EDG_FEO_B4_3_decision_desc:0 "Grant Privileges to Gothic Legions"
-
-FEO_dip_power_mechanic_tooltip:0 "Increase tariffs for all subjects by §G+10§!"
-EDG_FEO_C4_2_tooltip:0 "Expand legion recruitment capacity to §G15§!"
-EDG_FEO_E2_3_flag_tooltip:0 "We will significantly increase the probability of natural cultural conversion."
-EDG_FEO_E2_2_flag_tooltip:0 "We will further increase the probability of natural cultural conversion."
-EDG_FEO_empire_1:0 "Greater Gothia"
-EDG_FEO_empire_1_ADJ:0 "Greater Gothian"
-
-EDG_FEO_C1_5_decision_1_title:0 "Restore the Eastern Roman Empire"
-EDG_FEO_C1_5_decision_1_desc:0 "Restore the Eastern Roman Empire"
-
-EDG_FEO_C1_5_decision_2_title:0 "Establish Greater Gothia"
-EDG_FEO_C1_5_decision_2_desc:0 "Establish Greater Gothia"
-
-EDG_FEO_subject_type_upgrades_1:0 "Absolute Loyalty"
-EDG_FEO_subject_type_upgrades_2:0 "Increase Tribute"
-EDG_FEO_subject_type_upgrades_3:0 "Expand Manpower Supply"
-EDG_FEO_subject_type_upgrades_4:0 "Deploy Overseer"
-EDG_FEO_subject_type_upgrades_5:0 "Allow Expanded Production"
-
-EDG_FEO_static_modifiers_B1:0 "Reduce Overlord's Force Limit"
-EDG_FEO_static_modifiers_B2:0 "Increase Overlord's Force Limit"
-EDG_FEO_static_modifiers_B3:0 "Increase Overlord's Army Tradition"
-EDG_FEO_static_modifiers_B4:0 "Increase Overlord's Manpower Modifier Capacity"
-EDG_FEO_static_modifiers_B5:0 "Increase Overlord's Manpower Recovery Speed"
-EDG_FEO_static_modifiers_B6:0 "Increase Overlord's Reinforcement Speed"
-EDG_FEO_static_modifiers_B7:0 "Subjects No Longer Occupy Relations"
-
-EDG_FEO_static_modifiers_C1:0 "Trading City-States Allowed to Expand Goods Production"
-EDG_FEO_static_modifiers_C2:0 "Inherent Values of Trading City-States"
-EDG_FEO_static_modifiers_C3:0 "Inherent Values of Trade Company Territories"
-
-EDG_FEO_static_modifiers_D1:0 "Base Modifiers Granted by Trading City-States"
-EDG_FEO_static_modifiers_D2:0 "Base Modifiers Granted by Trade Company Territories"
+ EDG_GLH_ideas_B_1:0 "Council of the Three Ordas"
+ EDG_GLH_ideas_B_1_desc:0 "The Khan's orda, the Greeks' scriptorium, the Rus' counting house—the three great uluses (court, letters, and treasury) convene before the Khan's tent each dawn. This is not an ancient repetition of the kurultai, but the nerve center of a new empire. Haci Giray decreed: major decisions must bear three signatures; no single party may decide alone. This is both a reform of the Mongol 'kurultai' tradition and an imitation of the Byzantine 'co-emperor' system."
+ EDG_GLH_ideas_B_2:0 "Revision of the Yassa"
+ EDG_GLH_ideas_B_2_desc:0 "Genghis Khan's Yassa was written in blood: 'Whoever divides the Great Khanate shall have nine generations exterminated.' Yet the Mongol Empire's division was not due to lax succession law, but because every successor saw only his own ulus, not the whole steppe. Haci Giray revised the Yassa, adding: 'All succession to the Khanate must be confirmed by the Three Ordas; no ulus fief may grant full military authority; all border nobles must annually attend the Crimean court and leave hostages.'—We will not forget how our ancestors lost the empire, nor let the same rift appear again."
+ EDG_GLH_ideas_B_3:0 "Greek Fire and Codex"
+ EDG_GLH_ideas_B_3_desc:0 "When the Byzantine Empire was reduced to a single city, Haci Giray's envoys brought back two treasures from Constantinople: a fragment of the Corpus Juris Civilis, and a copy of the 'Greek Fire' formula (though they never figured out how to ignite it). The former was translated into Tatar and became a reference for the khanate's courts; the latter was locked in an iron chest labeled 'Do Not Attempt Lightly.' The Khan said: 'The Roman Empire survived a thousand years because of its codex, and collapsed because of military arrogance. We want both."
+ EDG_GLH_ideas_B_4:0 "The Thriving White Slave Market"
+ EDG_GLH_ideas_B_4_desc:0 "In the old Golden Horde system, the Rus principalities collected tribute, but the accounts only ever went in, never out. Haci Giray hired bankrupt bankers from Genoese colonies to manage the khanate's finances alongside Rus officials. Every silver coin's flow had three records: one for the Khan, one for the Greek scribe, one sent back to Genoa as collateral. Yet the khanate's richest source was not grain or fur, but captives and slaves. Ports along the Crimean coast—Kaffa, Sudak—shipped thousands of Rus, Caucasians, and Greeks to the Mediterranean world each year—they were called 'white slaves.' The Khan established special 'slave customs,' levying a fixed sum per head, and allowed Genoese and Venetian merchants to bid openly. 'Those captives who do not shed our blood are the best gold,' Haci Giray proclaimed. This trade chain not only filled the khanate's treasury, but ensured Italian city-states' galleys never lacked oarsmen. With slaves' chains, we bought the Western world's gold and loyalty."
+ EDG_GLH_ideas_B_5:0 "Roman Ambition"
+ EDG_GLH_ideas_B_5_desc:0 "Haci Giray's expedition plans were never written on parchment—they were repeatedly rehearsed only in the sand table of the map room. Step one: consolidate Crimea, bringing the Genoese colonies and the Principality of Theodoro into the khanate. Step two: cross the Danube, make Wallachia and Moldavia pay tribute again. Step three... the Khan's forefinger slowly moved from the Black Sea coast toward the Adriatic: 'Here, there was once an empire called Rome. Its heirs have long decayed, and we—spiritual descendants of Genghis Khan and Caesar—will build a new universal empire on this land.'"
+ EDG_GLH_ideas_B_6:0 "Kipchak, Greek, and Latin"
+ EDG_GLH_ideas_B_6_desc:0 "Walk into the Khan's palace at Bakhchisarai, and you will hear three languages issuing commands in turn: Kipchak directing cavalry charges, Greek writing diplomatic letters, Latin recording legal judgments. Haci Giray himself spoke three languages—Kipchak, Greek, and Latin—but his favorite quote was from Latin: 'Si vis pacem, para bellum'—'If you want peace, prepare for war.' On his shelf sit side by side the Alexander Romance and the Jami' al-tawarikh, and turning page by page, one seems to see how two world empires converge in the same dream."
+ EDG_GLH_ideas_B_7:0 "The Western Kurultai"
+ EDG_GLH_ideas_B_7_desc:0 "When Haci Giray climbed the cliff on Crimea's southern shore on his sixtieth birthday and saw the Dnieper flowing into the Black Sea in the distance, he turned to his Greek advisor and said: 'A century ago, Batu Khan's iron hooves halted on the Adriatic coast because he received news of Ögedei Khan's death. Had he continued west then, European history would be entirely different. Now, we need no longer bow to distant Karakorum—we are the center of the world. From the Danube to the Dnieper, from Constantinople to Rome, all this will be reunified in the name of the "Jochi Ulus." We are not imitators of the Mongol Empire; we are its final form—an empire of steppe and city, of nomad and codex, of East and West. And our treasury shall pave the road to Rome with the gold of the white slave trade.'"
 
 
-EDG_FEO_all_power_modifier:0 "Submitted Tribute"
-EDG_FEO_all_power_modifier_dip:0 "Diplomatically Coerced"
-EDG_FEO_all_power_modifier_mil:0 "Under Military Protection"
-EDG_FEO_E1_5_modifier:0 "Conquest of the Turkmen States"
-EDG_FEO_E1_4_modifier:0 "Atop the Kremlin"
-EDG_FEO_C1_6_modifier:0 "Rome"
-EDG_FEO_D1_2_modifier:0 "Heart of the Steppe"
-EDG_FEO_A1_5_modifier_1:0 "Invasion of the Empire"
-EDG_FEO_C1_1_modifier:0 "Like a Mirage"
-EDG_FEO_B1_4_modifier:0 "Crushing Poland"
-EDG_FEO_A1_4_modifier:0 "Intervention in Carpathia"
-EDG_FEO_B1_3_modifier:0 "The Ruthenian Plains"
-EDG_FEO_B1_2_modifier:0 "Crossing the Dnieper"
-EDG_FEO_A1_1_modifier:0 "Latin Merchants"
-EDG_FEO_B2_1_modifier:0 "Established Trading City-States"
-EDG_FEO_B2_2_modifier:0 "Discussion Held"
-EDG_FEO_D3_2_modifier:0 "Restored Caravanserais"
-EDG_FEO_E3_1_modifier:0 "Accelerated Urbanization"
-EDG_FEO_E3_2_modifier_1:0 "Tolerance"
-EDG_FEO_E3_2_modifier_2:0 "Assimilation"
-EDG_FEO_C4_1_modifier:0 "Newly Formed Legion"
-EDG_FEO_B4_1_modifier_1:0 "Conscript Vassal Manpower"
-EDG_FEO_B4_1_modifier_2:0 "Promote Vassal Officers"
-EDG_FEO_C4_1_modifier_1:0 "Newly Formed Legion"
-EDG_FEO_annexationaction_plus_modifier:0 "Cost of Forced Annexation"
-EDG_FEO_C1_5_decision_2_modifier:0 "Greater Gothia"
 
-FEO_adm_power_mechanic_1:0 "Internal Governance"
-FEO_dip_power_mechanic_1:0 "Commercial Diplomacy"
-FEO_mil_power_mechanic_1:0 "Military Control"
-FEO_adm_power_1_mechanic_1:0 "Fearless of Death"
-FEO_dip_power_1_mechanic_1:0 "Breaking Through Like a Tidal Wave"
-FEO_mil_power_1_mechanic_1:0 "Unyielding Loyalty"
+
+  EDG_merchant_aristocracy_reform:0 "Gothic Centralized Commercial Empire"
+  EDG_merchant_aristocracy_reform_desc:0 "Many states pursuing commercial profit tend to have a more republican government. But the rulers of the Gothic realm were themselves merchants under the Komnenos dynasty, controlling Crimean settlements and ruling them in a manner close to monarchy.\nNow the Gothic Empire has been reborn, combining the trade policies of steppe Tatars and Turco-Persians to establish its own commercial system—a commercial empire that shall dominate the world."
+  ability_EDG_FEO_mechanic:0 "Imperial Directives"
+  FEO_adm_power:0 "Administrative Power"
+  FEO_dip_power:0 "Diplomatic Power"
+  FEO_mil_power:0 "Military Power"
+  FEO_adm_power_mechanic:0 "Internal Governance"
+  FEO_dip_power_mechanic:0 "Commercial Diplomacy" 
+  FEO_mil_power_mechanic:0 "Military Control"
+  FEO_adm_power_mechanic_desc:0 "Internal Governance"
+  FEO_dip_power_mechanic_desc:0 "Commercial Diplomacy" 
+  FEO_mil_power_mechanic_desc:0 "Military Control"
+
+  EDG_EDG_FEO_mil_Reform:0 "Imperial Council"
+  EDG_EDG_FEO_mil_Reform_desc:0 "The Imperial Council, as an important institution of state governance, gathers representatives from all sides, bearing diverse voices and interests. Here, fierce debate and deliberate decision-making intertwine, shaping the nation's future together. Each council discussion is a profound examination of power and responsibility, reflecting society's expectations and revealing history's traces. In the grand council hall, members from different backgrounds, bearing the people's trust, strive for a more just and prosperous society."
+  ability_EDG_FEO_mil_mechanic:0 "Legion Council"
+  FEO_adm_power_1:0 "Morale" 
+  FEO_dip_power_1:0 "Shock"
+  FEO_mil_power_1:0 "Fire"
+  FEO_adm_power_1_mechanic:0 "Defy Death"
+  FEO_dip_power_1_mechanic:0 "Irresistible"
+  FEO_mil_power_1_mechanic:0 "Utter Loyalty"
+  FEO_adm_power_1_mechanic_desc:0 "Defy Death"
+  FEO_dip_power_1_mechanic_desc:0 "Irresistible"
+  FEO_mil_power_1_mechanic_desc:0 "Utter Loyalty"
+
+
+
+  EDG_FEO_at_least_10_production_income:0 "Monthly income from §YProduction§! is at least §Y25.0§!."
+  FEO_FORMING_BYZANTIUM_GIVES_US_RULER_STATS_1:0 "When we form @FEO§YEastern Rome§!, our ruler gains §G+1§! to all three stats"
+  EDG_FEO_A1_5_tooltip_1:0 "Reached §YEmpire§! rank before completing the mission"
+  EDG_FEO_A1_5_tooltip_2:0 "Did not reach §YEmpire§! rank before completing the mission"
+  EDG_FEO_C1_2_tooltip_1:0 "Before completing the mission, @AZO§YDoukas§! no longer exists"
+  EDG_FEO_C1_2_tooltip_2:0 "If we achieve §G95§! warscore against @AZO§YDoukas§! before completing the mission, we will inherit §YDoukas§!"
+  EDG_FEO_D1_2_tooltip:0 "For each steppe terrain province owned in the §YEastern European Steppe§! region, we gain §G5§! monarch points"
+  EDG_FEO_E1_1_tooltip:0 "§TEvent Preview:§!\nWe may choose to seek Tatar aid, or rely on ourselves"
+
+  EDG_FEO_C1_6_tooltip_1:0 "If we own §YRome§! as a core province"
+  EDG_FEO_C1_6_tooltip_2:0 "If we do not own §YRome§! as a core province"
+
+  EDG_FEO_missions_event_18_tt:0 "§YWe will receive aid from Doukas§!"
+  EDG_FEO_event_3_effect_tt:0 "Deploy 10 §YCossack Infantry§! in the capital"
+  EDG_FEO_event_3_effect_tt_1:0 "Deploy 5 §YCossack Infantry§! in the capital"
+  EDG_FEO_B1_1_tt_1:0 "If we are @AZO§YHistorical Friends§! with Doukas:"
+  EDG_FEO_A1_1_tt:0 "If @BYZByzantium exists and we are @BYZByzantium's overlord:"
+  EDG_FEO_A1_1_tt_1:0 "If @BYZByzantium is our vassal, @BYZByzantium holds the province of Constantinople and has at least two cities, Constantinople will be ceded to us:"
+  EDG_FEO_D4_1_flag_tt:0 "§YNew monarch accession§! grants additional ability improvement"
+  EDG_FEO_D4_2_flag_tt:0 "§YNew monarch accession§! grants additional military ability"
+  EDG_FEO_D1_3_flag_tt:0 "§YGoverning internally§! grants additional §Ggovernment reform progress§!"
+  EDG_FEO_E4_1_flag_tt:0 "§YMilitary Power§! gains §G-20% drill loss and +15% drill gain modifier§!."
+  EDG_FEO_D3_1_flag_tt:0 "Using any §YImperial Directive§! grants §G+1 Innovativeness§!"
+
+
+
+
+
+  EDG_FEO_pronoia_subject_type:0 "Gothic Legion"
+  EDG_FEO_pronoia_subject_type_long_desc:0 "A Gothic Legion represents a contract between a general and the emperor. The emperor grants the general hereditary land, and the general is obligated to raise troops and serve the emperor in war. Legions may be directly reclaimed when necessary."
+  is_EDG_FEO_pronoia_subject_type:0 "is a Gothic Legion"
+  EDG_FEO_pronoia_subject_type_is_our:0 "$NAME|Y$ is our Gothic Legion"
+  EDG_FEO_pronoia_subject_type_title:0 "Gothic Legion"
+  EDG_FEO_pronoia_subject_type_title_plural:0 "Gothic Legions"
+
+  EDG_FEO_pronoia_subject_create:0 "Establish Legion"
+  EDG_FEO_pronoia_subject_create_tooltip:0 "Establish §G[From.GetName]§! Legion\n\nWe will grant the subject a §YNew Legion§! modifier lasting §G10§! years. After the modifier expires, inheriting the subject costs only stability. Completing missions shortens the subsequent modifier to §G5§! years.\n\n§YGothic Legions§! gain powerful military capabilities, but correspondingly have reduced integration ability."
+  EDG_FEO_pronoia_subject_create_title:0 "Establish Legion"
+  EDG_FEO_pronoia_subject_create_desc:0 "Are you sure you want to establish a legion in §Y[From.GetName]§!?\n\n§YGothic Legions§! are a special subject used by §Y[FEO.GetName]§!.\n\nA country may normally establish only 5 relation-occupying Gothic Legions. Completing missions can expand the legion count to §G15§! and they no longer occupy relations.\n\nGothic Legions are subjects born for war. Normally, Gothic Legions reduce their overlord's land force limit by §R-3§!. Completing missions removes this debuff. They also have §R+25%§! liberty desire.\n\nWe will grant the subject a §YNew Legion§! modifier lasting §G10§! years. After the modifier expires, inheriting the subject costs only a certain amount of diplomatic points £dip£. Completing missions shortens the subsequent modifier to §G5§! years.\n\n§Y[From.GetName] Gothic Legion§! gains powerful military capabilities, but correspondingly has reduced integration ability."
+
+  EDG_FEO_annexationaction:0 "Reclaim Territory"
+  EDG_FEO_annexationaction_tooltip:0 "We will consider annexing §G[From.GetName]§!, assessing the point value converted from its development, i.e., 8 points £dip£ per point of development £icon_production_efficiency£, multiplied by §Mdiplomatic annexation cost§!, §Madministrative efficiency§!, and §Mpoint cost§!.\nIf §GAbsolute Loyalty§! was chosen in the §MGrant Legion Privileges§! event, this changes to:\n6 points £dip£ per point of development £icon_production_efficiency£"
+  EDG_FEO_annexationaction_title:0 "Reclaim Territory"
+  EDG_FEO_annexationaction_desc:0 "We will consider annexing §G[From.GetName]§!, assessing the point value converted from its development, i.e., 8 points £dip£ per point of development £icon_production_efficiency£, multiplied by §Mdiplomatic annexation cost§!, §Madministrative efficiency§!, and §Mpoint cost§!.\nIf §GAbsolute Loyalty§! was chosen in the §MGrant Legion Privileges§! event, this changes to:\n6 points £dip£ per point of development £icon_production_efficiency£"
+
+  EDG_FEO_annexationaction_plus:0 "Forced Annexation"
+  EDG_FEO_annexationaction_plus_title:0 "Forced Annexation"
+  EDG_FEO_annexationaction_plus_desc:0 "We will consider annexing §G[From.GetName]§!, assessing the point value converted from its development, i.e., 8 points £dip£ per point of development £icon_production_efficiency£, multiplied by §Mdiplomatic annexation cost§!, §Madministrative efficiency§!, and §Mpoint cost§!.\nIf §GAbsolute Loyalty§! was chosen in the §MGrant Legion Privileges§! event, this changes to:\n6 points £dip£ per point of development £icon_production_efficiency£"
+  EDG_FEO_annexationaction_plus_tooltip:0 "We will consider annexing §G[From.GetName]§!, assessing the point value converted from its development, i.e., 8 points £dip£ per point of development £icon_production_efficiency£, multiplied by §Mdiplomatic annexation cost§!, §Madministrative efficiency§!, and §Mpoint cost§!.\nIf §GAbsolute Loyalty§! was chosen in the §MGrant Legion Privileges§! event, this changes to:\n6 points £dip£ per point of development £icon_production_efficiency£"
+
+  EDG_FEO_trade_subject_type:0 "Enfeoffed Territory"
+  EDG_FEO_trade_subject_type_title:0 "Enfeoffed Territory"
+  EDG_FEO_trade_subject_type_title_plural:0 "Enfeoffed Territories"
+  is_EDG_FEO_trade_subject_type:0 "is an Enfeoffed Territory"
+  EDG_FEO_trade_subject_type_long_desc:0 "A territory established to pursue profits from overseas trade. This system's governance focuses on controlling goods and economic rights."
+  EDG_FEO_trade_subject_type_is_our:0 "$NAME|Y$ is our Enfeoffed Territory"
+
+  EDG_FEO_trade_plus_subject_type:0 "Gothic Trade Company Territory"
+  EDG_FEO_trade_plus_subject_type_title:0 "Gothic Trade Company Territory"
+  EDG_FEO_trade_plus_subject_type_title_plural:0 "Gothic Trade Company Territories"
+  is_EDG_FEO_trade_plus_subject_type:0 "is a Gothic Trade Company Territory"
+  EDG_FEO_trade_plus_subject_type_long_desc:0 "§YTrade Company Territories§! are a special subject of the Goths, providing manpower and economy to the overlord and able to join the overlord's wars. They can purchase diplomatic relations through §Gsubject interactions§!. They gain additional bonuses when they hold 5 provinces."
+  EDG_FEO_trade_plus_subject_type_is_our:0 "$NAME|Y$ is our Gothic Trade Company Territory"
+
+  EDG_FEO_vassal:0 "Strip Subject Status"
+  EDG_FEO_vassal_title:0 "Strip Status"
+  EDG_FEO_vassal_desc:0 "Are you sure you want to strip [From.GetName]'s status? Doing so will turn it into an ordinary subject and give it §R+25% liberty desire§!"
+  EDG_FEO_vassal_tooltip:0 "Strip §G[From.GetName]§!'s status, turning it into an ordinary subject and giving it §R+25% liberty desire§!"
+
+  EDG_FEO_trade_subject_type_create:0 "Establish Enfeoffed Territory"
+  EDG_FEO_trade_subject_type_create_title:0 "Establish Enfeoffed Territory"
+  EDG_FEO_trade_subject_type_create_desc:0 "Are you sure you want to establish an Enfeoffed Territory in §Y[From.GetName]§!?\n\n§YEnfeoffed Territories§! are a special subject used by §Y[FEO.GetName]§!."
+  EDG_FEO_trade_subject_type_create_tooltip:0 "Establish §G[From.GetName]§! Enfeoffed Territory\nWe can transform §Yordinary subjects§! into §TEnfeoffed Territories§! through §Ydiplomatic interactions§!.\nWe can inherit this subject through §Ydiplomatic interactions§! at a certain cost.\nThis subject §Tprovides us with substantial economy and manpower§!, but §Rcannot join any of our wars§!.\nAs a special Gothic subject, the Enfeoffed Territory provides manpower and economy to the overlord, but §Rdoes not join the overlord's wars§!. It §Gdoes not occupy a diplomatic relation§! but occupies our §Ydiplomatic reputation§!. They gain additional bonuses when they hold 5 provinces"
+
+  EDG_FEO_trade_plus_subject_type_create:0 "Establish Gothic Trade Company Territory"
+  EDG_FEO_trade_plus_subject_type_create_title:0 "Establish Gothic Trade Company Territory"
+  EDG_FEO_trade_plus_subject_type_create_desc:0 "Are you sure you want to establish a Gothic Trade Company Territory in §Y[From.GetName]§!?\n\n§YGothic Trade Company Territories§! are a special subject used by §Y[FEO.GetName]§!.\n\nEstablishing §G[From.GetName]§! Gothic Trade Company Territory costs §R250 gold§!, §R25 diplomatic points§!£dip£\n\nIt provides powerful economic bonuses.\n\nEffects are enhanced when the company territory reaches 10 cities."
+  EDG_FEO_trade_plus_subject_type_create_tooltip:0 "Establish §G[From.GetName]§! Gothic Trade Company Territory costs §R250 gold§!, §R25 diplomatic points§!£dip£\n\nIt provides powerful economic bonuses.\n\nEffects are enhanced when the company territory reaches 10 cities."
+  EDG_FEO_trade_subject_type_create_1_tooltip:0 "Only one capital of this subject type may exist per region."
+
+ EDG_FEO_cede_trade_plus_subject:0 "§YGrant Company Capital Region Rule§!"
+ EDG_FEO_cede_trade_plus_subject_title:0 "Grant Company Capital Region Rule"
+ EDG_FEO_cede_trade_plus_subject_desc:0 "Grant §G[From.GetName]§! rule over its company capital region. Provinces in the region where §G[From.GetName]§!'s capital is located, if held by §Y[Root.GetName]§! or §Y[Root.GetName]§!'s subjects, will be ceded to §G[From.GetName]§! and granted an autonomous core."
+ EDG_FEO_cede_trade_plus_subject_tooltip:0 "Grant rule over the company capital region. Provinces in the region where §G[From.GetName]§!'s capital is located, if held by §Y[Root.GetName]§! or §Y[Root.GetName]§!'s subjects, will be ceded to §G[From.GetName]§! and granted an autonomous core."
+ 
+ EDG_FEO_merge_pronoia:0 "§YGrant Legion Regional Jurisdiction§!"
+ EDG_FEO_merge_pronoia_title:0 "Grant Legion Regional Jurisdiction"
+ EDG_FEO_merge_pronoia_desc:0 "Grant §G[From.GetName]§! legion regional jurisdiction. Provinces in the region where §Y[From.GetName]§!'s capital is located, if at least one is held by another §MGothic Legion§!, will be ceded to the §G[From.GetName]§! Legion and granted an autonomous core"
+ EDG_FEO_merge_pronoia_tooltip:0 ""
+
+  EDG_FEO_all_power:0 "Submit Tribute"
+  EDG_FEO_all_power_title:0 "Submit Tribute"
+  EDG_FEO_all_power_desc:0 "Are you sure you want §Y[From.GetName]§! to submit tribute?\nWe will increase tariffs on the subject by §G+25%§!. §Y[From.GetName]§! gains §R+10% liberty desire§! for one year"
+  EDG_FEO_all_power_tooltip:0 "We will increase tariffs on the subject by §G+10§!. §Y[From.GetName]§! gains §R+10% liberty desire§! for one year"
+
+
+  EDG_FEO_E2_1_tooltip_1:0 "Granting citizens mandatory religious dialogue completes the mission. This event allows us to keep our current religion or convert to another"
+  EDG_FEO_E2_2_tooltip_1:0 "Choose the tolerance path"
+  EDG_FEO_E2_2_tooltip_2:0 "Choose the missionary path"
+
+  EDG_FEO_D2_1_tooltip_1:0 "Enable the monument §YSarai§!"
+  EDG_FEO_D2_1_tooltip_2:0 "Is @FEO§Y[FEO.GetName]§! completing the mission §YEstablish the Yam System§!"
+
+  EDG_FEO_trade_subject_type_create_flag_tt:0 "Enable subject §YEnfeoffed Territory§!. We can transform §Yordinary subjects§! into §TEnfeoffed Territories§! through §Ydiplomatic interactions§!.\nWe need at least §G+1 diplomatic reputation§! to convert. Initially we may hold §G5§! §TEnfeoffed Territories§!, increased to 10 after mission enhancement.\nWe can inherit this subject through §Ydiplomatic interactions§! at a certain cost.\nThis subject §Tprovides us with substantial economy and manpower§!, but §Rcannot join any of our wars§!."
+
+  EDG_FEO_trade_subject_type_10_tt:0 "Increase §YEnfeoffed Territories§! from 5 to 10."
+
+
+  EDG_FEO_B2_2_tooltip:0 "Enable subject §YGothic Trade Company Territory§!. We may promote §Yvassals, client states, Gothic Legions§! to §YGothic Trade Company Territories§!.\nWe can inherit this subject through §Ydiplomatic interactions§! at a certain cost.\nEnables decisions to upgrade subject capabilities."
+  EDG_FEO_all_power_flag_tooltip:0 "This option is a one-time choice\n§YDiplomatic interaction to convert to Enfeoffed Territory§! and §YPromote to Trade Company Territory§! will §Ggrant additional administrative points§!\nIn §Ysubject interactions§!, the §YAdjust Relations with Subject§! interaction's §GPurchase Relations§! will grant additional diplomatic points.§!"
+  EDG_FEO_B2_2_decision_title:0 "Discussion on Trade Company Territories and Their City-States"
+  EDG_FEO_B2_2_decision_desc:0 "Discussion on Trade Company Territories and Their City-States"
+  EDG_FEO_C2_3_tooltip:0 "Reduces the points required for the §YDeploy Inspector§! interaction in §YAdjust Relations with Subject§!."
+  EDG_FEO_C2_2_tooltip:0 "Increases §Ylocal goods produced§! of §Ytrade subjects§!."
+  EDG_FEO_C4_1_tooltip:0 "Enable subject §TGothic Legion§!. We can transform §Yordinary subjects§! into §TGothic Legions§! through §Ydiplomatic interactions§!.\nWe can inherit this subject through §Ydiplomatic interactions§! at a certain cost."
+  EDG_FEO_B4_1_tooltip:0 "This option is a one-time choice"
+  EDG_FEO_annexationaction_5_flag_tooltip:0 "Reduces annexation time to 5 years"
+  EDG_FEO_static_modifiers_B7_tooltip:0 "§GGothic Legions§! will not occupy diplomatic relations"
+  EDG_FEO_static_modifiers_B2_tooltip:0 "§GGothic Legions§! will not deduct the overlord's land force limit, and each legion additionally provides the overlord with §Yland force limit§!"
+  EDG_FEO_static_modifiers_B4_tooltip:0 "§GGothic Legions§! will provide the overlord with manpower limit"
+  EDG_FEO_static_modifiers_B5_tooltip:0 "§GGothic Legions§! will provide the overlord with manpower recovery speed"
+  EDG_FEO_static_modifiers_A1_tooltip:0 "Reduces §GGothic Legion§! liberty desire, and each legion gives the overlord §Y-1% shock damage received§!"
+  EDG_FEO_static_modifiers_A3_tooltip:0 "§GGothic Legions§! will gain §G+5 discipline§!, and each legion gives the overlord §G+1 discipline§!"
+  EDG_FEO_static_modifiers_B3_tooltip:0 "§GGothic Legions§! will provide the overlord with morale modifier for unengaged units"
+  EDG_FEO_static_modifiers_B6_tooltip:0 "§GGothic Legions§! will provide the overlord with reinforcement efficiency"
+  EDG_FEO_annexationaction_stability_flag_tooltip:0 "§YReclaim Territory§! and §YForced Annexation§! change from 8 points £dip£ per point of development £icon_production_efficiency£ to\n6 points £dip£ per point of development £icon_production_efficiency£"
+  EDG_FEO_B4_1_tooltip_1_1:0 "§TEvent Preview:§!\nThese events allow us to strengthen subjects from different dimensions, or use subjects to feed back into ourselves."
+
+  EDG_FEO_A4_2_decision_title:0 "Strengthen Control Over Gothic Legions"
+  EDG_FEO_A4_2_decision_desc:0 "Strengthen Control Over Gothic Legions"
+
+  EDG_FEO_B4_3_decision_title:0 "Grant Privileges to Gothic Legions"
+  EDG_FEO_B4_3_decision_desc:0 "Grant Privileges to Gothic Legions"
+
+  FEO_dip_power_mechanic_tooltip:0 "Grants §G+10§! tariffs to all subjects"
+  EDG_FEO_C4_2_tooltip:0 "Expand military districts to §G15§!"
+  EDG_FEO_E2_3_flag_tooltip:0 "We will increase the probability of natural culture conversion"
+  EDG_FEO_E2_2_flag_tooltip:0 "We will further increase the probability of natural culture conversion"
+
+
+
+  EDG_FEO_empire_1_tooltip:0 "We will form the §YGothic Empire§!, and £mil£§GIdeas§! will be enhanced."
+  EDG_FEO_empire_1:0 "Gothic Empire"
+  EDG_FEO_empire_1_ADJ:0 "Gothic Empire"
+
+  EDG_FEO_C1_5_decision_1_title:0 "@AZOThe Fate of Doukas"
+  EDG_FEO_C1_5_decision_1_desc:0 "The Fate of Doukas"
+
+  EDG_FEO_subject_type_upgrades_1:0 "Absolute Loyalty"
+  EDG_FEO_subject_type_upgrades_2:0 "Increase Tribute"
+  EDG_FEO_subject_type_upgrades_3:0 "Expand Manpower Supply"
+  EDG_FEO_subject_type_upgrades_4:0 "Deploy Inspector"
+  EDG_FEO_subject_type_upgrades_5:0 "Allow Expanded Output"
+
+  EDG_FEO_static_modifiers_B1:0 "Deducts Overlord Limit"
+  EDG_FEO_static_modifiers_B2:0 "Increases Overlord Limit"
+  EDG_FEO_static_modifiers_B3:0 "Increases Overlord Army Tradition"
+  EDG_FEO_static_modifiers_B4:0 "Increases Overlord Manpower Modifier Limit"
+  EDG_FEO_static_modifiers_B5:0 "Increases Overlord Manpower Recovery Speed"
+  EDG_FEO_static_modifiers_B6:0 "Increases Overlord Reinforcement Speed"
+  EDG_FEO_static_modifiers_B7:0 "Subject No Longer Occupies Relation"
+
+  EDG_FEO_static_modifiers_C1:0 "Enfeoffed Territory Allows Expanded Goods Output"
+  EDG_FEO_static_modifiers_C2:0 "Enfeoffed Territory Inherent Values"
+  EDG_FEO_static_modifiers_C3:0 "Trade Company Territory Inherent Values"
+  EDG_FEO_static_modifiers_C4:0 "Enfeoffed Territory Enhanced Values"
+
+  EDG_FEO_static_modifiers_D1:0 "Enfeoffed Territory Base Granted Modifier"
+  EDG_FEO_static_modifiers_D2:0 "Trade Company Territory Base Granted Modifier"
+
+
+  EDG_FEO_all_power_modifier:0 "Submit Tribute"
+  EDG_FEO_all_power_modifier_dip:0 "Diplomatic Coercion"
+  EDG_FEO_all_power_modifier_mil:0 "Military Protection"
+  EDG_FEO_E1_5_modifier:0 "Conquer the Turkmen States"
+  EDG_FEO_E1_4_modifier:0 "Atop the Kremlin"
+  EDG_FEO_C1_6_modifier:0 "Rome"
+  EDG_FEO_D1_2_modifier:0 "Heart of the Steppe"
+  EDG_FEO_A1_5_modifier_1:0 "Invade the Empire" 
+  EDG_FEO_C1_1_modifier:0 "Like a Fleeting Shadow"
+  EDG_FEO_B1_4_modifier:0 "Raze Poland"
+  EDG_FEO_A1_4_modifier:0 "Intervene in Carpathia"
+  EDG_FEO_B1_3_modifier:0 "Ruthenian Plain" 
+  EDG_FEO_B1_2_modifier:0 "Legitimate Conquest"
+  EDG_FEO_A1_1_modifier:0 "Latin Merchants"
+  EDG_FEO_B2_1_modifier:0 "Establish Enfeoffed Territory"
+  EDG_FEO_B2_2_modifier:0 "Discussion Held"
+  EDG_FEO_D3_2_modifier:0 "Restore Caravanserais"
+  EDG_FEO_E3_1_modifier:0 "Accelerate Urbanization"
+  EDG_FEO_E3_2_modifier_1:0 "Tolerance"
+  EDG_FEO_E3_2_modifier_2:0 "Assimilation"
+  EDG_FEO_C4_1_modifier:0 "New Legion"
+  EDG_FEO_B4_1_modifier_1:0 "Conscript Subject Manpower"
+  EDG_FEO_B4_1_modifier_2:0 "Promote Subject Officers"
+  EDG_FEO_C4_1_modifier_1:0 "New Legion"
+  EDG_FEO_D1_1_modifier:0 "Claimant to the Golden Horde"
+  EDG_FEO_B1_a_3_modifier:0 "Migration Road"
+  EDG_FEO_A1_1_modifier_1:0 "Landing in Thrace"
+  EDG_FEO_C1_2_modifier_1:0 "Surprise Attack on Zaporizhzhia"
+
+
+  EDG_FEO_D4_1_modifier:0 "Theater Commander"
+  EDG_FEO_E4_1_modifier:0 "Command the Praetorian Legions"
+  EDG_FEO_D1_5_modifier:0 "Seljuk Legacy"
+  EDG_FEO_D4_3_modifier:0 "Wings of Freedom"
+  EDG_FEO_E4_2_modifier:0 "The Four Mastiffs Return"
+
+
+  EDG_FEO_annexationaction_plus_modifier:0 "Cost of Forced Annexation"
+  EDG_FEO_C1_5_decision_2_modifier:0 "Greater Gothia"
+
+  EDG_FEO_B1_c_6_flag_tt:0 "§YDiplomatic Power§! gains §G+20% improve relations speed and +10% trade efficiency§!."
+  EDG_FEO_B1_c_7_flag_tt:0 "§YMilitary Power§! gains §G+5% land morale and +10% manpower recovery speed§!."
+
+  EDG_FEO_C1_b_3_flag_tt:0 "§YAdministrative Power§! gains §G-10% governance cost and -15% advisor cost§!."
+
+
+  FEO_adm_power_mechanic_1:0 "Internal Governance"
+  FEO_dip_power_mechanic_1:0 "Commercial Diplomacy"
+  FEO_mil_power_mechanic_1:0 "Military Control"
+  FEO_adm_power_1_mechanic_1:0 "Defy Death"
+  FEO_dip_power_1_mechanic_1:0 "Irresistible"
+  FEO_mil_power_1_mechanic_1:0 "Utter Loyalty"
+
+
+ EDG_cb_gothic_invasion:0 "@FEOGothic Invasion"
+ EDG_cb_gothic_invasion_desc:0 "£cb_gothic_invasion£The Gothic nation has been reborn through fire, yet the £cb_gothic_invasion£Gothic way of life has not. The homeland has not yet been returned. Those occupiers have not yet bent the knee to us, and they shall ultimately fall beneath our blades."
+
+
+ EDG_FEO_test_tt:0 "Required point cost is [EDG_FEO_total_var.GetValue]£dip£\nRemaining diplomatic points: [EDG_FEO_power_var.GetValue]£dip£"
+
+ EDG_FEO_test_tt_1:0 "Required point cost is [EDG_FEO_total_var.GetValue]£adm£\nRemaining administrative points: [EDG_FEO_power_var.GetValue]£adm£"
+
+ EDG_FEO_test_tt_2:0 "Gold required: [EDG_FEO_treasury_cost.GetValue]¤"
+
+ EDG_FEO_missions_event_21_tool:0 "No scholar currently selected"
+ EDG_FEO_missions_event_21_flag_tt:0 "§YWe can now freely gain scholar modifiers through decisions, ignoring diplomatic relations.§!"
+ EDG_FEO_missions_event_20_flag_tt:0 "§YWe can now freely choose a school through decisions.§!"
+
+
+ EDG_FEO_missions_event_20_decision_title:0 "Rechoose Our School"
+ EDG_FEO_missions_event_20_decision_desc:0 "Rechoose Our School"
+
+ EDG_FEO_missions_event_21_decision_title:0 "Grant Scholar Local Residency"
+ EDG_FEO_missions_event_21_decision_desc:0 "Can invite scholars ignoring diplomatic relations"
+
+
+ EDG_FEO_C1_R1_2_tt:0 "All §YChristian§! provinces under you and your non-tributary subjects that are not £icon_EDG_Nestorianism£§YNestorian§! convert to £icon_EDG_Nestorianism£§YNestorian§!."
+ EDG_FEO_B1_R1_1_tt:0 "Missionary work from now on grants §G+2§! §YChurch Power§!£icon_EDG_Nestorianism£"
+
+
+ EDG_FEO_C1_R2_1_modifier:0 "Muslims on the Steppe"
+ EDG_FEO_E2_1_modifier:0 "Our Faith"
+ EDG_FEO_missions_event_20_modifier:0 "Changed School"
+ EDG_FEO_B4_1_modifier:0 "Establish Legion System"
+
+ EDG_FEO_A1_b_2_tt:0 "§YReclaim Territory§! and §YForced Annexation§! additionally reduce 100 annexation points £dip£, only effective when the target country's point value exceeds 150 points £dip£."
+
+ EDG_FEO_E1_R1_1_tooltip:0 "§YNote:§!§MUnlocks subsequent special decisions§!"
+
+ EDG_FEO_missions_event_23_decision_title:0 "@FEO The Dusty Records in the House of Wisdom"
+ EDG_FEO_missions_event_23_decision_desc:0 "The Dusty Records in the House of Wisdom"
+
+ EDG_FEO_missions_event_24_decision_title:0 "@FEO The Jingjiao Afterglow at Herat Ruins"
+ EDG_FEO_missions_event_24_decision_desc:0 "The Jingjiao Afterglow at Herat Ruins"
+
+ EDG_FEO_missions_event_25_decision_title:0 "@FEO The Temples by the Indus"
+ EDG_FEO_missions_event_25_decision_desc:0 "The Temples by the Indus"
+
+ EDG_FEO_missions_event_26_decision_title:0 "@FEO The Prosperity of Gujarat Port"
+ EDG_FEO_missions_event_26_decision_desc:0 "The Prosperity of Gujarat Port"
+
+ EDG_FEO_missions_event_27_decision_title:0 "@FEO The Jingjiao City-States of Malabar"
+ EDG_FEO_missions_event_27_decision_desc:0 "The Jingjiao City-States of Malabar"
+
+ EDG_FEO_missions_event_28_decision_title:0 "@FEO The Dusty Secrets of Rome"
+ EDG_FEO_missions_event_28_decision_desc:0 "The Dusty Secrets of Rome"
+
+ EDG_FEO_missions_event_29_decision_title:0 "@FEO The Legend's Afterglow at Talas"
+ EDG_FEO_missions_event_29_decision_desc:0 "The Legend's Afterglow at Talas"
+
+ EDG_FEO_missions_event_30_decision_title:0 "@FEO Secret History of the Scripture Repository"
+ EDG_FEO_missions_event_30_decision_desc:0 "Secret History of the Scripture Repository"
+
+ EDG_FEO_missions_event_32_tt:0 "§RNote: Will have different effects on subsequent routes§!"
+
+
+ EDG_FEO_cede_trade_plus_subject_tt:0 "§YTranslation§!:\nRequires provinces in the region where §Y[From.GetName]§!'s capital is located:\n1. Held by yourself or any of your subjects\n2. Not considering those held by §Y[From.GetName]§!\n3. Not the capital province of §Y[Root.GetName]§!"
+ EDG_FEO_merge_pronoia_tt:0 "At least one province in the region where §Y[From.GetName]§!'s capital is located is held by another §MGothic Legion§!."
+
+
+ EDG_FEO_A1_1_tooltip:0 "Enables decision §YClaim the @FEOEastern Empire Title§!"
+ EDG_FEO_A1_1_name:0 "Eastern Empire"
+ EDG_FEO_A1_1_name_ADJ:0 "Eastern Empire"
+ EDG_FEO_A1_1_decision_title:0 "Claim the @FEOEastern Empire Title"
+ EDG_FEO_A1_1_decision_desc:0 "Claim the @FEOEastern Empire Title"
+
+ monthly_FEO_adm_power:0 "Monthly Administrative Power"
+ monthly_FEO_dip_power:0 "Monthly Diplomatic Power"
+ monthly_FEO_mil_power:0 "Monthly Military Power"
+
+ EDG_FEO_C1_b_3_flag_tt_1:0 "Enable §YGreek Cultural Identity§! mechanic"
+ EDG_FEO_E1_b_3_tt:0 "§YGreek Cultural Identity§! efficiency doubled"
+ EDG_FEO_B1_b_6_flag_tt_1:0 "§YGreek Cultural Identity§! will §Mconvert one state's culture at a time§!"
+ EDG_FEO_missions_event_1_b_tt:0 "Enable §YGothic Cultural Assimilation§! mechanic"
+ EDG_FEO_D1_c_4_tt:0 "§YGothic Cultural Assimilation§! efficiency doubled"
+ EDG_FEO_B1_c_6_flag_tt_1:0 "§YGothic Cultural Assimilation§! will §Mconvert one state's culture at a time§!"
+ EDG_FEO_D1_b_5_tt:0 "Mediterranean Trade"
+ EDG_FEO_D1_b_5_modifier:0 "The Tragedy of Antioch"
+ EDG_FEO_D1_b_6_modifier:0 "The Lighthouse of Alexandria"
+ EDG_FEO_D1_b_7_modifier:0 "Traces of the Vandals"
+
+ EDG_RMG_reform_1:0 "Feudalized Jochi Ulus"
+ EDG_RMG_reform_1_desc:0 "Inheriting the golden bloodline of the steppe and embracing the glory of Mediterranean civilization, the Rum Ulus has broken free from the shackles of a single nomadic tribe. This land blends Greek institutions, Latin rule of law, Rus valor, and the commercial acumen of the色目. Tatar cavalry and Western noble order merge into one. We abandon narrow tribal prejudice, forge a co-rule covenant with Greek patrician families, and with diverse peoples as the cornerstone and a universal khanate as the program, forge a new power spanning Eurasia and bridging East and West. The glory of the Mongol Empire lies not in pure steppe slaughter, but in the grand pattern of all peoples united under one rule." 
+
+ ability_EDG_RMG_mechanic_1:0 "§YJourney of Conquest§!"
+ RMG_adm_power:0 "Administrative Value"
+ RMG_dip_power:0 "Diplomatic Value"
+ RMG_mil_power:0 "Military Value"
+ RMG_adm_power_desc:0 "Administrative Value changes based on the monarch's administrative ability and own development"
+ RMG_dip_power_desc:0 "Diplomatic Value changes based on the monarch's diplomatic ability and own development"
+ RMG_mil_power_desc:0 "Military Value changes based on the monarch's military ability and own development"
+ monthly_RMG_adm_power:0 "Monthly Administrative Value"
+ monthly_RMG_dip_power:0 "Monthly Diplomatic Value"
+ monthly_RMG_mil_power:0 "Monthly Military Value"
+ EDG_RMG_mechanic_2_power:0 "Authority Value"
+ EDG_RMG_mechanic_2_power_desc:0 "Authority Value is changed by the following factors\n-At peace §R-0.25§!\n-At war §G+0.25§!\n-Using Administrative Centralization, Commercial Strategy, or Military Reorganization increases it\n"
+ RMG_adm_power_mechanic:0 "Administrative Centralization"
+ RMG_dip_power_mechanic:0 "Commercial Strategy"
+ RMG_mil_power_mechanic:0 "Military Reorganization"
+ RMG_adm_power_mechanic_desc:0 "Administrative Centralization"
+ RMG_dip_power_mechanic_desc:0 "Commercial Strategy"
+ RMG_mil_power_mechanic_desc:0 "Military Reorganization"
+ monthly_EDG_RMG_mechanic_2_power:0 "Monthly Authority Value"
+
+ EDG_RMG_reform_2:0 "Kurultai of All Nations"
+ EDG_RMG_reform_2_desc:0 "The traditional kurultai was a gathering where steppe princes sat around a fire arguing over pastures and spoils—noisy, simple, occasionally bloody. However, an empire stretching from the Black Sea to the Adriatic cannot make decisions solely by tribal elders striking the ground with the backs of their blades.\nThe Khan's new decree shook the entire court: 'Bring the Greeks' rhetoric, the Latins' jurisprudence, and the色目's arithmetic into our tents.' From then on, each autumn equinox, the new council hall at Bakhchisarai would open its doors—the Orthodox Patriarch's scribes, Genoese商会 accountants, Persian astrologers, even converted Rus nobles, would sit alongside the princes of the White and Blue Ordas.\nThe council's round table was formed of three concentric rings: the inner ring for the Khan and ulus chiefs, the middle ring for civil officials and scholar representatives of all peoples, the outer ring for observers from merchants, craftsmen, and religious figures. Any issue must be discussed separately by the three rings, voted on twice, and finally signed by the Khan to take effect.\nBut this was no utopia. Every council session was a battlefield filled with smoke: Greeks demanded revising criminal law according to Roman law, Latins advocated halving the slave trade tax to stimulate trade routes, Rus representatives wept over their people being sold, and princes pounded tables, angrily denouncing 'foreigners defiling the purity of the Yassa.' Words flew like arrows, parchment was torn and pasted back together, allies became opponents overnight.\nThe Khan sat on the highest golden seat, overlooking this permitted chaos—he understood that true power lay not in quelling arguments, but in distilling the empire's will from them. As a Genoese consul wrote in his diary: 'The Tatars did not kill their council; they turned it into a furnace. Either it forges gold, or it explodes into fragments.'"
+ ability_EDG_RMG_mechanic_2:0 "§GWinds of Change§!"
+ RMG_adm_power_mechanic_1:0 "Administrative Reform"
+ RMG_dip_power_mechanic_1:0 "Economic Reform"
+ RMG_mil_power_mechanic_1:0 "Military Reform"
+ RMG_adm_power_mechanic_1_desc:0 "Administrative Reform"
+ RMG_dip_power_mechanic_1_desc:0 "Economic Reform"
+ RMG_mil_power_mechanic_1_desc:0 "Military Reform"
+
+ EDG_FEO_D1_4_tooltip:0 "@FEO§RCompleting the mission will trigger a disaster. Disaster difficulty changes dynamically based on story route choices.§!"
+ EDG_FEO_exploison_1_end_tooltip:0 "§RComplete all event chains, or finish the pacification decisions§!"
+ EDG_FEO_exploison_1_end_tooltip_1:0 "Chose Haci Giray as regent and Haci Giray has not died"
+
+EDG_FEO_missions_event_23_modifier:0 "The Legend of the East"
+EDG_FEO_missions_event_24_modifier:0 "The Dusty Records in the House of Wisdom"
+EDG_FEO_missions_event_25_modifier:0 "The Jingjiao Afterglow at Herat Ruins"
+EDG_FEO_missions_event_26_modifier:0 "The Temples by the Indus"
+EDG_FEO_missions_event_27_modifier:0 "The Prosperity of Gujarat Port"
+EDG_FEO_missions_event_28_modifier:0 "The Land of St. John"
+EDG_FEO_missions_event_29_modifier:0 "Secret History of the Scripture Repository"
+EDG_FEO_missions_event_31_modifier:0 "Secret History of the Scripture Repository"
+
+EDG_FEO_missions_event_5_a_modifier:0 "Son of the Wild Hunt"
+EDG_FEO_exploison_1_modifier_1:0 "Provincial Rebellion"
+EDG_FEO_missions_event_40_modifier:0 "Loyal Provinces"
+EDG_FEO_missions_event_40_modifier_1:0 "Provincial Loyalty"
+EDG_FEO_missions_event_36_modifier:0 "Decay as His Punishment"
+EDG_FEO_missions_event_44_modifier:0 "Claim the Golden Horde"
+EDG_FEO_missions_event_45_modifier_1:0 "Successor of the Golden Horde"
+EDG_FEO_missions_event_45_modifier_2:0 "Claimant to the Roman Empire"
+EDG_FEO_missions_event_45_modifier_3:0 "Death as His Name"
+EDG_FEO_missions_event_46_modifier_1:0 "Destroyer of the Golden Horde"
+EDG_FEO_missions_event_46_modifier_2:0 "Successor of the Roman Empire"
+EDG_FEO_missions_event_46_modifier_3:0 "The Successor"
+
+EDG_FEO_exploison_1_decision_title:0 "@FEO Disaster-Exclusive Decision - Pacify Kiev"
+EDG_FEO_exploison_1_decision_desc:0 "@FEO Disaster-Exclusive Decision - Pacify Kiev"
+EDG_FEO_exploison_2_decision_title:0 "@FEO Disaster-Exclusive Decision - Pacify Sarai"
+EDG_FEO_exploison_2_decision_desc:0 "@FEO isaster-Exclusive Decision - Pacify Sarai"
+EDG_FEO_exploison_3_decision_title:0 "@FEO Disaster-Exclusive Decision - Pacify Azov"
+EDG_FEO_exploison_3_decision_desc:0 "@FEO Disaster-Exclusive Decision - Pacify Azov"
+
+EDG_FEO_missions_event_15_tt_1:0 "§YWe will prioritize expanding our own strength, which may cause a disaster.§!"
+EDG_FEO_missions_event_15_tt_2:0 "§YWe will focus on the affairs of recovering Rome, avoiding the disaster.§!"
+
+
+EDG_FEO_exploison_1:0 "The Wild Hunt"
+desc_EDG_FEO_exploison_1:0 "Internal contradictions from rapid expansion are growing daily. Unforeseeable turmoil is about to erupt."
+
+EDG_FEO_D1_4_flag:0 "Completed the mission §YChoose Our Path§!"
+
+RMH:0 "Roman Caliphate"
+RMH_ADJ:0 "Roman Caliphate"
+
+EDG_FEO_C1_R2_2_tt:0 "When §YRome§! is held by us or our subjects, §Menables decision§!:\n§YProclaim the Birth of the @RMH Roman Caliphate§!"
+
+EDG_FEO_C1_R2_2_decision_title:0 "Proclaim the Birth of the @RMH§YRoman Caliphate§!"
+EDG_FEO_C1_R2_2_decision_desc:0 "Proclaim the Birth of the @RMH§YRoman Caliphate§!"
+
+
+
+string_start_theodoro:0 "§YTheodoro§! may have become an independent state in the early fifteenth century. Its predecessor was possibly the Roman Empire's Cherson theme, established as early as 840. It was later seized by the Gavras family, who became rulers of the Chaldia theme after 1081, continued serving in the §YSeljuk§! court after 1126, and some decided to serve the §YByzantine Empire§!. Many of them held high positions in different realms, such as Giovanni de Gavras, who represented §YRum§! Sultan Kaykubad I on a mission to Europe, and Michael Gavras, who served as a general under Manuel I of the §YByzantine Empire§!, fighting Hungarians and Seljuks.\n\nIn 1204, after §YConstantinople§! was sacked, a minor branch of the family ruled the §YGothic§! region, where their domain was fully independent of various §YByzantine§! courts, sometimes submitting to the §YRepublic of Genoa§!, sometimes to the §YGolden Horde§!.\n\nThis small state is surrounded by many powers, such as the §YOttomans§!, §YTatars§!, and §YItalian merchant republics§!. If they wish to become the legitimate heirs of §YRome§!, or expand into §YRus§!, or build a new state independent of Russian and Byzantine influence, they must play their cards as effectively as possible.\n\nIn 1443, Nikephoros and Theodoros of the Doukas family also led troops to occupy the Republic of Genoa's territories along the Black Sea coast."
+
+
+EDG_FEO_annexationaction_1:0 "Strip Subject Territory"
+EDG_FEO_annexationaction_1_tooltip:0 "We will consider stripping §G[From.GetName]§! territory and establishing an autonomous core, assessing the point value converted from its development, i.e., 5 points £adm£ per point of development £icon_production_efficiency£, or 20 gold, multiplied by §Mcore creation cost§!, §Madministrative efficiency§!, and §Mpoint cost§!, capped at §G-87.5% cost§!.\nAfter authority reform, each point of development costs only 10 gold"
+EDG_FEO_annexationaction_1_title:0 "Strip Subject Territory"
+EDG_FEO_annexationaction_1_desc:0 "We will consider stripping §G[From.GetName]§! territory and establishing an autonomous core, assessing the point value converted from its development, i.e., 5 points £adm£ per point of development £icon_production_efficiency£, or 20 gold, multiplied by §Mcore creation cost§!, §Madministrative efficiency§!, and §Mpoint cost§!, capped at §G-87.5% cost§!.\nAfter authority reform, each point of development costs only 10 gold"
+
+
+EDG_RMG_mechanic_2_power_on_min_tt:0 "When Authority Value reaches §R-100§!, an unforeseeable disaster will erupt, and our Khan's authority will be questioned."
+
+EDG_RMG_D1_1_flag_tt:0 "§YWhen we pillage land, it reduces local separatism by 10§!\n§YWhen we pillage land, it increases Authority Value by 1§!"
+EDG_RMG_B1_1_tt:0 "When the Ruthenian region is fully held by us or our subjects"
+
+00EDG_RMG_C1_3_tt:0 "If the Nomadic idea group is not enabled"
+
+EDG_RMG_A1_2_flag_tt:0 "§MWhen we culture convert, the current province randomly gains +1 to any development\nWhen we culture convert, Authority Value increases by 1§!"
+
+
+EDG_FEO_missions_event_49_tt:0 "Khanbaliq Rûm"
+EDG_RMG_A1_2_flag_tt_1:0 "§MWhen Constantinople is held by ourselves§!"
+EDG_RMG_B1_2_tt:0 "Strengthen Administrative Value gains §G+1 noble privilege slot§!"
+
+EDG_RMG_B1_4_tt:0 "§YWhen we strip subject territory and choose not to establish an autonomous core, half the administrative points are refunded§!\n§GStrengthen Administrative Value gains -10% core creation cost§!"
+
+EDG_RMG_C1_3_flag_tt:0 "Enable mechanic: §GWhen we strip subject territory, we may choose to spend £adm£100 administrative points and some gold to directly purchase without establishing an autonomous core§!"
+
+EDG_RMG_C1_1_tt_1:0 "While this modifier exists, completing the mission §YIs This Rome?§! turns this modifier permanent"
+EDG_RMG_C1_1_tt_2:0 "While this modifier exists, completing the mission §YJochi Ulus§! turns this modifier permanent"
+
+EDG_RMG_C1_6_tt:0 "We can perform the §YStrip Subject Territory§! diplomatic interaction on §Yany subject type§!"
+
+EDG_RMG_A1_2_modifier_tt:0 "§YRefreshes modifier on mission completion§! §GRoman Ambition§! duration. Completing the mission §MCrown the Laurel§! turns it permanent"
+
+EDG_RMG_D1_3_tt:0 "Strengthen Diplomatic Value §Ygains -10% province warscore cost§!\nStrengthen Administrative Value §Ygains +10% provincial governing capacity§!"
+
+EDG_RMG_D1_4_tt:0 "Strengthen Government Ability - §YAdministrative Centralization§!:\n1. Automatically complete the next parliamentary debate\n2. Gain 1 stability or 50 administrative points\n3. Gain 1 Innovativeness\n4. Gain 10 Authority Value"
+
+EDG_RMG_E1_3_tt:0 "Strengthen Government Ability - §YCommercial Strategy§!:\n1. Gain one year's income\n2. Gain +25 government reform points\n3. Gain 1 Innovativeness\n4. Gain 10 Authority Value\n5. All subjects' liberty desire reduced by -15%"
+
+EDG_RMG_E1_1_tt:0 "Strengthen Government Ability - §YMilitary Reorganization§!:\n1. Reduce 1 war exhaustion\n2. Gain 10 Army Tradition\n3. Gain 5% Army Professionalism\n4. Gain 10 Authority Value\n5. Confiscate 5% of all estates' land"
+
+EDG_RMG_A1_3_tt:0 "Strengthen Military Value §Ygains -15% culture conversion point and time cost§!"
+
+EDG_FEO_government_names_A_1:0 "Caesar"
+EDG_FEO_government_names_B_1:0 "Caesar Khan"
+EDG_FEO_government_names_A_2:0 "Gothic Empire"
+EDG_FEO_government_names_B_2:0 "Exalted Caesar Khanate"
+
+EDG_FEO_subject_type_upgrades_6:0 "Establish Horse Farms"
+EDG_FEO_missions_event_55_flag_a:0 "Establish Horse Farms"
+EDG_FEO_missions_event_54_flag_b:0 "Privileged Trade Rights"
+
+EDG_FEO_missions_event_55_flag_a_tt:0 "Strengthen Subject - §YEnfeoffed Territory§!:\n§RSubject Interaction Interface§!—find the §GAdjust Subject Relations button§!,\n§Yslide the slider to the bottom§!—there is §MEstablish Horse Farms§!; this is the enabled content\n\nStrengthen §YGothic Legions§!—each legion provides us 5% cavalry combat ability"
+
+EDG_FEO_missions_event_55_flag_b_tt:0 "Strengthen §YEnfeoffed Territory§!—each territory provides us -1% fire damage received, but reduces shock damage by 1.5%."
+
+EDG_FEO_missions_event_55_flag_c_tt:0 "Strengthen §YEnfeoffed Territory§!—each territory provides us 0.2% discipline."
+
+EDG_FEO_missions_event_54_flag_b_tt:0 "Strengthen §YEnfeoffed Territory§!—when the maximum Enfeoffed Territory limit is 10, add 5 more to the limit\n\nStrengthen §YEnfeoffed Territory§!:—§RSubject Interaction Interface§!—find the §GAdjust Subject Relations button§!,\n§Yslide the slider to the bottom§!\nthere is §MPrivileged Trade Rights§!; this is the enabled content"
+
+EDG_FEO_subject_type_upgrades_7:0 "Privileged Trade Rights"
+
+EDG_FEO_missions_event_53_flag_a_tt:0 "Strengthen diplomatic interaction §YStrip Subject Territory§!: when only stripping provinces without establishing a core, each point of development costs only 10 gold."
+
+EDG_FEO_missions_event_53_flag_c_tt:0 "Strengthen §YAuthority Value§!:\n1. -15% advisor cost\n2. -25% state maintenance\n3. -10% state governing cost\n4. +25% effect modifier from maximum absolutism"
+
+
+
+
+EDG_FEO_missions_event_55_e_modifier:0 "Mobilization and Conscription"
+EDG_FEO_missions_event_54_flag_a_modifier:0 "Nomadic Economics"
+EDG_FEO_missions_event_54_flag_c_modifier:0 "Currency Reform"
+EDG_FEO_missions_event_54_e_modifier:0 "Economic Strengthening" 
+EDG_FEO_missions_event_53_b_modifier:0 "Focus on Urban Development"
+EDG_FEO_missions_event_53_e_modifier:0 "Reduce Administrative Redundancy"
+
+EDG_RMG_C1_7_modifier:0 "Scourge of God"
+EDG_RMG_E1_2_modifier:0 "Conqueror of the Celestial Empire"
+EDG_RMG_E1_4_modifier:0 "Land of Milk and Honey"
+EDG_RMG_C1_1_modifier_2:0 "Haci Giray's Dream" 
+EDG_FEO_missions_event_50_modifier:0 "Avenging the Shame of Damascus"
+EDG_RMG_A1_2_modifier:0 "Roman Ambition"
+EDG_FEO_D4_3_modifier_1:0 "Wings of Freedom"
+EDG_FEO_missions_event_49_modifier:0 "Khanbaliq Rûm"
+RMG_mil_power_mechanic_modifier:0 "Military Reorganization"
+RMG_dip_power_mechanic_modifier:0 "Commercial Strategy"
+RMG_adm_power_mechanic_modifier:0 "Administrative Centralization"
+EDG_FEO_D2_2_modifier:0 "Revive the Silk Road"
+EDG_RMG_C1_1_modifier:0 "The Long Journey"
+EDG_RMG_B1_1_modifier:0 "Raze Poland"
+
+EDG_RMG_altaic:0 "Rûmi"
+
+RMG:0 "Rûmi Empire"
+RMG_ADJ:0 "Rûmi"
+
+EDG_FEO_missions_event_58_a_tt:0 "All provinces held by us or our subjects whose culture is in the Tatar, Altaic, or Byzantine groups will all become Rum culture."
+
+EDG_RMG_A1_1_tt:0 "After Haci Giray's death, ensure the khan's seat is secure."
+
+
+EDG_RMG_D1_2_modifier:0 "Lion of Persia"
+EDG_FEO_missions_event_66_modifier:0 "Win the Khan's Seat"
+
+
+EDG_FEO_country_decision_1_title:0 "@FEO Route Guide"
+desc_EDG_FEO_country_decision_1:0 " "
+EDG_FEO_country_decision_1_tt:0 "Theodoro is a multi-route nation with three current routes.\n\nI. §YGreek§! Route (Satisfy any one of the following):\n   1. In the 'Mother and Queen' event, choose the option 'A Thousand Sails Race Forth, Returning to the Queen No Longer Resplendent'\n   2. In the 'Crossroads' event, choose the option 'The Black Sea Awaits, the Queen of Cities Waves to Her Children'\n   3. Around 1450 after Alexios dies, in the triggered event do not choose Haci Giray as regent. Survive the disaster.\n\nII. §YGerman§! Route:\n   1. First, do not choose any options of the Greek route. Second, around 1450 after Alexios dies, in the triggered event do not choose Haci Giray as regent. Survive the disaster.\n\nIII. §YRoman Khanate§! Route:\n   1. First, do not choose any options of the Greek route. In every event, choose options beneficial to Haci Giray as much as possible. Second, around 1450 after Alexios dies, in the triggered event you must choose Haci Giray as regent. Survive the disaster.\n\nIV. §YEaster Egg§! Route:\n   1. Without choosing Haci Giray as regent, choose the Muslim group in the religious route to form the §YRoman Caliphate§!.\n\n\n\n\nHow to survive the disaster: see the pacification decisions."
+
+00EDG_RMG_E1_R0_1_title:0 "Crossroads of Faith"
+00EDG_RMG_E1_R0_1_desc:0 "Crossroads of Faith"
+
+EDG_RMG_C1_7_tt:0 "§YMonthly Authority Value permanently +1§!"
+
+EDG_RMG_E1_2_tt:0 "§YMonthly Authority Value permanently +0.5§!"
+
+EDG_FEO_missions_event_66_modifier_desc:0 "§YMonthly Authority Value +0.25 while the modifier lasts§!"
+
+EDG_RMG_mechanic_1_A_tt:0 "§YMonthly Authority Value +0.1 while the modifier lasts§!"
+
+EDG_FEO_missions_event_53_e_modifier_tt:0 "§YMonthly Authority Value permanently +0.25§!"
+
+EDG_RMG_C1_1_modifier_tt:0 "§YMonthly Authority Value +0.1 while the §GThe Long Journey§! modifier lasts§!"
+
+EDG_FEO_C1_1_modifier_1:0 "The Dust Settles"

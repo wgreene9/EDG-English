@@ -1,43 +1,152 @@
-EDG_FEO_add_heir = {
-	define_heir = {
-		female = yes
-		dynasty = ROOT
-		name = "Yekaterina Alekseyevna"
-		claim = 100
-		age = 1
-		adm = 6
-		dip = 5
-		mil = 6
-	}
-	add_heir_personality = legendary_conqueror_personality
-}
-EDG_FEO_general = {
+EDG_FEO_general = {#??·????
 	define_general = {
-	name = "Shoigu Borjigin"
-	
-			shock = 5
-			fire = 0
-			manuever = 3
-			siege = 3
-			trait = defensive_planner_personality
+		name = "Haci Giray"
+		fire = 0
+		shock = 5
+		manuever = 2
+		siege = 3
+		trait = defensive_planner_personality
 	}
-
 }
 
+EDG_FEO_ruler_1 = {#??·????
+	define_ruler = {
+		name = "Haci"
+		dynasty = "Giray"
+		adm = 4
+		dip = 4
+		mil = 4
+		#birth_date = 1397.1.1
+		age = 49
+		claim = 70
+		culture = crimean
+	}
+	add_ruler_personality = careful_personality
+	add_ruler_personality = bold_fighter_personality
+}
 
+EDG_FEO_ruler_2 = {#?? ???·????
+	define_ruler = {
+		name = "Nur Devlet"
+		dynasty = "Giray"
+		adm = 0
+		dip = 0
+		mil = 2
+		age = 28
+		culture = crimean
+		claim = 70
+	}
+}
 
+EDG_FEO_ruler_3 = {#?????
+	define_ruler = {
+		name = "Isaakios"
+		adm = 3
+		dip = 3
+		mil = 4
+		age = 48
+		male = yes
+		dynasty = root
+		religion = ROOT
+		culture = ROOT
+	}
+}
 
+EDG_FEO_heir_1 = {#?? ???·????
+	define_heir = {
+		name = "Nur Devlet"
+		dynasty = "Giray"
+		adm = 0
+		dip = 0
+		mil = 3
+		age = 36
+		culture = crimean
+		claim = 100
+	}
+}
 
+EDG_FEO_ruler_4 = {#?? ???·????
+	define_ruler = {
+		name = "Nur Devlet"
+		dynasty = "Giray"
+		adm = 0
+		dip = 0
+		mil = 3
+		age = 38
+		culture = crimean
+		claim = 100
+	}
+}
 
+EDG_FEO_ruler_5 = {#??·????
+	define_ruler = {
+		name = "Meñli"
+		dynasty = "Giray"
+		adm = 4
+		dip = 4
+		mil = 5
+		age = 24
+		culture = crimean
+		claim = 80
+	}
+}
 
+EDG_FEO_rebels_1 = {#??·????
+	capital_scope = {
+		spawn_rebels = {
+			type = pretender_rebels
+			size = 2
+			win = yes
+			unrest = 5
+			leader = "Meñli"
+			leader_dynasty = "Giray"
+		}
+	}
+}
 
+EDG_FEO_rebels_2 = {#??·????
+	capital_scope = {
+		spawn_rebels = {
+			type = pretender_rebels
+			size = 3
+			win = yes
+			unrest = 5
+			leader = "Meñli"
+			leader_dynasty = "Giray"
+		}
+	}
+}
 
+EDG_FEO_rebels_3 = {#?? ???·????
+	random_owned_province = {
+		limit = {
+			owner = { tag = root }
+		}
+		spawn_rebels = {
+			type = pretender_rebels
+			size = 1
+			
+			unrest = 5
+			leader = "Nur Devlet"
+			leader_dynasty = "Giray"
+		}
+	}
+}
 
-
-
-
-
-
-
+EDG_FEO_rebels_4 = {#???·????
+	random_owned_province = {
+		limit = {
+			owner = { tag = root }
+		}
+		spawn_rebels = {
+			type = pretender_rebels
+			size = 1
+			
+			unrest = 5
+			leader = "Hayder"
+			leader_dynasty = "Giray"
+		}
+	}
+}
 
 

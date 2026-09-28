@@ -1,0 +1,4 @@
+EDG_FEO_missions_event_49_effect = {
+	change_province_name = "Khanbaliq Rûm"
+	rename_capital = "Khanbaliq Rûm"
+}

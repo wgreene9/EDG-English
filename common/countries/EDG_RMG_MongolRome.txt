@@ -1,0 +1,189 @@
+graphical_culture = asiangfx
+color = {
+  139
+  55
+  207
+}
+historical_idea_groups = {
+  
+  humanist_ideas
+  trade_ideas
+  quantity_ideas
+  offensive_ideas
+  expansion_ideas
+  economic_ideas
+  defensive_ideas
+  administrative_ideas
+}
+historical_units = {
+  steppe_riders
+  steppe_lancers
+  steppe_mounted_raiders
+  steppe_cavalry
+  steppe_uhlans
+  steppe_raiders
+  steppe_footmen
+  steppe_musketeers
+  steppe_infantry
+  steppe_rifles
+  reformed_steppe_rifles
+}
+monarch_names = {
+	"Agbarjin #0" = 20
+	"Adai #0" = 20
+	"Altan #0" = 20
+	"Arigaba #1" = 10
+	"Arugtai #0" = 10
+	"Ayurparibhadra #1" = 10
+	"Bodi #0" = 20
+	"Bek #0" = 20
+	"Bahamu #0" = 20
+	"Bars #0" = 20
+	"Buyan #0" = 20
+	"Biligtü #1" = 10
+	"Dayan #0" = 20
+	"Darayisung #0" = 20
+	"Delbeg #0" = 20
+	"Ejei #1" = 10
+	"Elbeg #1" = 10
+	"Engke #1" = 10
+	"Güyük #1" = 10
+	"Gün #0" = 20
+	"Gulichi #0" = 20
+	"Irinchibal #1" = 10
+	"Jorightu #1" = 10
+	"Kublai #1" = 10
+	"Köke #0" = 10
+	"Ligdan #0" = 20
+	"Markörgis #0" = 10
+	"Möngke #1" = 10
+	"Mulan #0" = 20
+	"Manduulun #0" = 20
+	"Öljei #0" = 20
+	"Örüg #0" = 15
+	"Oyiradai #0" = 20
+	"Ögödei #1" = 10
+	"Qayshan #1" = 10
+	"Qoshila #1" = 10
+	"Sayn #0" = 20
+	"Suddhipala #1" = 10
+	"Tayisung #0" = 20
+	"Temujin #1" = 10
+	"Temür #1" = 10
+	"Toghun #1" = 10
+	"Tümen #0" = 10
+	"Tolui #1" = 10
+	"Toq #1" = 10
+	"Uskhal #1" = 10
+	"Yesün #1" = 10
+	"Ariq #0" = 0
+	"Batu #0" = 0
+	"Eljigidei #0" = 0	
+	"Joichi #0" = 0
+
+	"Temülen #0" = -1
+	"Börte #0" = -1
+	"Mandukhai #0" = -1
+	"Samar #0" = -1
+	"Zaufishan #0" = -1
+
+	"Alexios #3" = 20
+	"Ioannes #3" = 20
+	"Manuel #2" = 20
+	"David #0" = 20
+	"Basileios #1" = 15
+	"Skantarios #0" = 15
+	"Andronikos #3" = 10
+	"Michael #1" = 10
+	"Georgios #1" = 10
+	"Aineias #0" = 0
+	"Alexandros #0" = 0
+	"Ambrosios #0" = 0
+	"Aristoteles #0" = 0
+	"Bartholomaios #0" = 0
+	"Chrysanthos #0" = 0
+	"Diogenes #0" = 0
+	"Dionysos #0" = 0
+	"Eirenaios #0" = 0
+	"Elpidios #0" = 0
+	"Gregorios #0" = 0
+	"Hektor #0" = 0
+	"Herakles #0" = 0
+	"Hermes #0" = 0
+	"Iason #0" = 0
+	"Iosephos #0" = 0
+	"Kastor #0" = 0
+	"Kreon #0" = 0
+	"Matthaios #0" = 0
+	"Nestor #0" = 0
+	"Nikolaos #0" = 0
+	"Nikomedes #0" = 0
+	"Orestes #0" = 0
+	"Palaemon #0" = 0
+	"Pavlos #0" = 0
+	"Pelagios #0" = 0
+	"Petros #0" = 0
+	"Philemon #0" = 0
+	"Philippos #0" = 0
+	"Prokopios #0" = 0
+	"Stefanos #0" = 0
+	"Theodoros #0" = 0
+	"Timotheos #0" = 0
+	
+	"Agape #0" = -1
+	"Photine #0" = -1
+	"Sotiria #0" = -1
+}
+leader_names = {
+	Borjigin Borjigin Borjigin Borjigin Borjigin Borjigin Borjigin Borjigin Borjigin Borjigin # Ghengisid supremacy among the Mongols
+	Khalkha Chakhar Uriankhai Ordos Tümed Yungshiyebu
+	Yingchang Karakorum Hohhot Chagaan
+	Noyan Darqan Wang Khorchin Onriut Abaga Abaganar Ast Kharachin
+	Jurim Xilingol Ulanqab
+	Kamil
+	Akyel
+	Atan
+	Yattara
+	Cimsir
+	Sungur
+	Bulut
+	Riza
+	Zengin
+	Said
+	Akropolites Angelos Aoinos Apokaukos Argyros
+	Basileous Batatzes Botaneiates Boumbalis
+	Choniates Choumnos
+	Diasorenos Diogenes Doukas
+	Gabras
+	Iagaris
+	Kantakuzenos Kaukadenos Komnenos
+	Laskaris
+	Melissinos Melisurgos Mikrulakes Monomakos Mouzalon
+	Nestongos
+	Palaiologos Paraspondylos Phocas Phouskarnaki Phrangopoulos Psellos
+	Rhadinos Rhangabe Rhodocanakis Romanos
+	Syropoulos
+	Tornikes
+	Zarides Zimisces
+}
+ship_names = {
+	Yingchang Karakorum Hohhot Chagaan
+	"Ghengis Khan" Jöchi Ögödei Tolui
+	Möngke Qubilai Hülegü Böke
+	Jinggim Kamala Dharmapala "Örüg Temür"
+	Adai Elbeg Batu Mugali "Bo'orchu" Borokhula Chilaun
+	Khubilai Jelme Jebe Subutai
+	"Yelü Chucai" Shikhikhutug "Sorqan Shira" "Khar Khiruge"
+	"Dörben Külü'üd" "Dörben Noyas"
+	Amisus Anna "Alexios I" "Andronikos I" 
+	Basileios
+	Chersonesos
+	"Heraclea Pontica"
+	Irene
+	"Ioannes I" "Ioannes II"
+	Kersh
+	"Manouel I"
+	Perateia Paphlagonia
+	Sinope Sougdeia
+	Trebizond "Theodora"
+}

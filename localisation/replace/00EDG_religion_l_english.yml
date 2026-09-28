@@ -302,12 +302,18 @@ EDG_Krstjani_religion_desc:0 "Known characteristics of the Krstjani, or the Bosn
 EDG_Krstjani_blessings:0 "Church Blessings"
 pick_EDG_Krstjani_blessing:0 "Select Blessing"
 EDG_Krstjani_blessing_1:0 "Autonomous Church"
-EDG_Krstjani_blessing_2:0 "Slavic Liturgy"
+EDG_Krstjani_blessing_2:0 "Pastoral Monasticism" # Slavic Liturgy
 EDG_Krstjani_blessing_3:0 "Itinerant Priests (Gosti)"
 EDG_Krstjani_blessing_4:0 "Twelve-Member Council"
 EDG_Krstjani_blessing_5:0 "Hval's Codex"
 EDG_Krstjani_blessing_6:0 "Call for Holy War"
+
+HOLY_SITE_140_DESC:0 "Bosna lies in the upper valley of the Bosna River, a tributary of the Sava, at an elevation of 530 metres. Unlike other traditional European cities, Bosna has long been famous for the coexistence of multiple traditional religions, and the city's culture is likewise highly diverse, earning it the name 'Jerusalem of the Balkans'."
+HOLY_SITE_151_DESC:0 "Hagia Sophia in New Rome was founded in 325 AD by Emperor Constantine the Great to honour Jesus. It was the original and most orthodox seat of the Patriarch of Constantinople, and as a court church of Christianity it endured for nine centuries. From the mid-fourth century to the early thirteenth century, Constantinople was the largest and most prosperous city in all of Europe."
+HOLY_SITE_118_DESC:0 "In 64 AD Saint Peter preached in Rome and was martyred there, and his body was buried outside the square. Peter's tomb was initially a simple red rock marked to symbolise his name. Some years later a shrine was built here. Nearly three hundred years afterward, Old St. Peter's Basilica was built on this site and became the centre of Christianity in the Roman Empire."
+
 EDG_COP_blessing_6:0 "Alexandrian Rite"
+EDG_ZOR_blessing_6:0 "Ahura Mazda"
 #Nestorianism
 EDG_Nestorianism:0 "Nestorian"
 EDG_Nestorianism_religion:0 "Nestorian"

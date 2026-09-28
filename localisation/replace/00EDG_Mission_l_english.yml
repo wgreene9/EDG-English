@@ -1365,7 +1365,7 @@ EDG_TTS_mission_3_8_2_tt_yes:0 "£yes£If our state religion is §YCatholic§!, 
 EDG_TTS_mission_3_8_2_tt_no:0 "£no£If our state religion is §YCatholic§!, then"
 
 EDG_Legally_holding_Rome_tt:0 "We will be able to legally hold §YRome§!."
-EDG_Legally_holding_Rome_flag:0 "We will be able to legally hold Rome."
+EDG_Legally_holding_Rome_flag:0 "We will be able to legally hold §YRome§!."
 
 EDG_TTS_mission_2_10_a_tt_yes:0 "£yes£If we complete the mission via §YAlliance§!, then"
 EDG_TTS_mission_2_10_a_tt_no:0 "£no£If we complete the mission via §YAlliance§!, then"
@@ -1443,7 +1443,7 @@ EDG_Balti_province_decision_tt:0 "Unlock decision §YEstablish the Baltic Provin
 
 EDG_TTS_2_mission_5_23_tt:0 "Any §Y10§! of our provinces will gain the following modifier"
 
-EDG_can_Ignoring_technology_form_two_sicilies_nation_tt:0 "Because we have completed specific missions, we will be able to form §YTrinacria§! regardless of Administrative technology."
+EDG_can_Ignoring_technology_form_two_sicilies_nation_tt:0 "Because we have completed specific missions, we will be able to form @TTS§YTrinacria§! regardless of Administrative technology."
 
 EDG_flavor_TTS_15_tt:0 "We will be able to unlock more mercenaries from §YGermany§!."
 
@@ -1481,7 +1481,7 @@ EDG_TTS_decision_Anti_Reformation_Center_title:0 "Catholic Counter-Reformation C
 EDG_TTS_decision_Anti_Reformation_Center_desc:0 "The Reformation is blazing; we must counterattack."
 EDG_TTS_decision_Relocate_capital_to_121_title:0 "Relocate Capital to Napoli"
 EDG_TTS_decision_Relocate_capital_to_121_desc:0 "Napoli has long been one of Southern Italy's economic centers. Now that we have pacified the surrounding regions and expanded our influence, we should move the capital to Napoli to govern."
-EDG_TTS_decision_EDG_TTS_mission_2_3_title:0 "Crowned King of Naples"
+EDG_TTS_decision_EDG_TTS_mission_2_3_title:0 "Crowned King of @NAPNaples"
 EDG_TTS_decision_EDG_TTS_mission_2_3_desc:0 "We shall don the crown of Naples and rule in the capacity of King of Naples."
 
 #Sacred Poland

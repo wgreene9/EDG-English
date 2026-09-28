@@ -1,0 +1,235 @@
+﻿l_english:
+ EDG_RAG_1_2_mission_title:0 "Fort St. Lawrence"
+ EDG_RAG_1_2_mission_desc:0 "Fort St. Lawrence is a fortress outside the western walls of Ragusa. Built in the eleventh century, it was an important defensive work of the Republic of Ragusa against Venice. It sits on a cliff 37 metres above sea level, overlooking both the sea route and the land route into the city."
+
+ EDG_RAG_1_4_mission_title:0 "Independent Arsenal"
+ EDG_RAG_1_4_mission_desc:0 "The Venetian Arsenal is larger and more formidable, while our navy and army are alike entities that operate independently beyond it. We have signed agreements with the Venetians to protect the coast from pirates, but now we have gained autonomy from the Republic. We must not only rely on ourselves to defend the coast, but also exert influence across the entire Adriatic and even farther afield!"
+ EDG_RAG_1_4_effect_tt:0 "Unlocks government reform §YGrand Arsenal§!"
+
+ EDG_RAG_1_6_mission_title:0 "Dominate the Adriatic Coast"
+ EDG_RAG_1_6_mission_desc:0 "We should control the vast trade of the Adriatic Sea. Reasserting our position in the Adriatic will require force, but if we succeed, we will prosper."
+
+ EDG_RAG_1_8_mission_title:0 "Expel the Venetians"
+ EDG_RAG_1_8_mission_desc:0 "The Adriatic and Aegean seas are flooded with Venetian merchants profiteering from the troubles in the Balkans. We must drive these profiteers out of these places and expand our territory."
+ EDG_RAG_1_8_effect_yes_tt:0 "£yes£Venetian culture has been accepted"
+ EDG_RAG_1_8_effect_tt:0 "Unlocks local organisation §OGrand Council§!"
+ EDG_RAG_1_8_effect_no_tt:0 "£no£Venetian culture has been accepted"
+
+ EDG_RAG_1_10_mission_title:0 "New Roman Era"
+ EDG_RAG_1_10_mission_desc:0 "Italy should be unified, and the only way is for us to unify it."
+ EDG_RAG_1_10_effect_tt:0 "§OTrade attraction§! bonus:\nAt maximum §T+5 administrative efficiency§!"
+
+ EDG_RAG_2_2_mission_title:0 "Reclaim Dalmatia"
+ EDG_RAG_2_2_mission_desc:0 "Opportunistic Venetian merchants control the Adriatic coast. We must reclaim Dalmatia for [Root.GetName]."
+
+ EDG_RAG_2_3_mission_title:0 "Complete Military Integration"
+ EDG_RAG_2_3_mission_desc:0 "Even during the Venetian occupation, our military administration remained independent and was always an important component of the Venetian army. Now that the government has also gained independence from the Venetians, we should gather the loose armies of the local principalities into a united force."
+
+ EDG_RAG_2_4_mission_title:0 "Feast of Wolves"
+ EDG_RAG_2_4_mission_desc:0 "While the Balkans descend into bloody strife, the Turkic beyliks of Anatolia also wait in the shadows for their chance to strike, like wolves eyeing this rich land. But we have already secured their support through excellent diplomacy. It is time to make a great commotion."
+ EDG_RAG_2_4_effect_yes_tt:0 "£yes£@MHM Rumelia or @TUR Ottomans is our ally"
+ EDG_RAG_2_4_effect_no_tt:0 "£no£@MHM Rumelia or @TUR Ottomans is our ally"
+
+ EDG_RAG_2_6_mission_title:0 "Chartered Trade"
+ EDG_RAG_2_6_mission_desc:0 "We have not only been granted tax reductions within our territory, but also many commercial privileges, including permission to send ships to trade in Crimea and other places in the Black Sea. Since the Genoese were driven out many years ago, Ragusan merchants have become one of the few European groups able to enter the region."
+ EDG_RAG_2_6_trigger_tt:0 "Complete the decision: Merge with the Ah Brotherhood"
+ EDG_RAG_3_6_effect_tt:0 "Gain one point of trade capacity, currently §Y[Root.EDG_RAG_TRADE_var.GetValue]§!."
+
+ EDG_RAG_2_7_mission_title:0 "Pearl of the Adriatic"
+ EDG_RAG_2_7_mission_desc:0 "Supported by the city's wealth and outstanding diplomatic skill, our city has developed to an unusual height. Our manufactories mainly produce processed wool, dyes, soap, gold and silver jewellery, and leather, and we also mint our own copper and silver coins. At the same time, commercial organisations and guilds have emerged."
+
+ EDG_RAG_2_9_mission_title:0 "Homecoming Travellers"
+ EDG_RAG_2_9_mission_desc:0 "The former Norman dukes repeatedly waged war to control Ragusa, but these wars achieved nothing. Now the situation has reversed, and we must crush their resistance."
+
+ EDG_RAG_3_1_mission_title:0 "Humble Beginnings"
+ EDG_RAG_3_1_mission_desc:0 "In 1358, the growing Hungarians moved south and, through the Treaty of Zadar signed on 27 June 1358, forced the Venetian authorities to cede jurisdiction over Ragusa. This was also the first time the city became tied to a great continental power, giving its elites more strategic considerations. Having tasted the benefits, they soon cooperated with rising powers such as Serbia and Bosnia, making themselves the indispensable choice for those seeking to develop shipping. As the territory of the Republic of Venice had already covered almost the entire region, even extending east to Crete and the Aegean, Ragusa was fortunate enough to become a breach, serving as a maritime hub for the inland powers of Central Europe or the Balkans."
+
+ EDG_RAG_3_3_mission_title:0 "Pragmatic Diplomacy"
+ EDG_RAG_3_3_mission_desc:0 "The Turks swarm in from the Anatolian peninsula, once again creating a harsh situation extremely unfavourable to Ragusa's development. What was originally a battlefield of many contenders rapidly became a final struggle between Venetian sea power and Ottoman land power. The former strives to maintain its Eastern Mediterranean shipping system, seeking to lock down its opponent's room for development from the outer lines. The latter continually annexes more territory on land, advancing toward the Adriatic coast in a more direct manner. Whichever side ultimately prevails, Ragusa, caught in the crevice, is likely to suffer heavy losses."
+ EDG_RAG_3_3_trigger_tt:0 "No Muslim country with Turkish as its primary culture exists"
+ EDG_RAG_3_3_effect_tt:0 "Can use the §Yeconomic§! diplomatic action §T'Become Trade Partner'§! on heretic and heathen countries"
+ EDG_RAG_3_3_effect_yes_tt:0 "£yes£Complete the mission by befriending @MHM Rumelia or @TUR Ottomans"
+ EDG_RAG_3_3_effect_no_tt:0 "£no£Complete the mission by befriending @MHM Rumelia or @TUR Ottomans"
+ EDG_RAG_3_3_effect_2_yes_tt:0 "£yes£No Muslim country with Turkish as its primary culture exists"
+ EDG_RAG_3_3_effect_2_no_tt:0 "£no£No Muslim country with Turkish as its primary culture exists"
+ EDG_RAG_mission_event_1_qz_tt:0 "§GEvent preview:§!\nAlliance with @RAG Ragusa (tag switching does not affect normal event triggers)"
+
+ EDG_RAG_3_5_mission_title:0 "Window of the Padishah"
+ EDG_RAG_3_5_mission_desc:0 "As an inevitable reward, the city itself also became an important window for the Turks to absorb European technology."
+ EDG_RAG_mission_event_2_qz_tt:0 "§GEvent preview:§!\nMake @RAG Ragusa your trade protectorate (tag switching does not affect normal event triggers)"
+
+ EDG_RAG_3_6_mission_title:0 "Repair Relations"
+ EDG_RAG_3_6_mission_desc:0 "Ragusa needs to maintain its European-style institutions and continue to stay connected with the whole of Western Europe in order to better demonstrate its own value. This is also a valuable opportunity for us to repair relations with the Catholic world."
+
+ EDG_RAG_3_7_mission_title:0 "Darkest Under the Lamp"
+ EDG_RAG_3_7_mission_desc:0 "No devout Christian would permit Ottoman covetousness toward Christian lands, even if these Turks are our overlord. Before the break, we must do something."
+ EDG_RAG_3_7_effect_else_tt:0 "Reduce the corresponding country's spy network size by 30"
+ EDG_RAG_3_7_effect_tt:0 "Unlocks decision: Corrupt the Legion\nUnlocks decision: Bribe Officials\nUnlocks decision: Support Local Forces\n§YOnly takes effect while @TUR Ottomans exists§!"
+
+ EDG_RAG_3_8_mission_title:0 "Day of Parting"
+ EDG_RAG_3_8_mission_desc:0 "It is time to go to war with our overlord. This means the beginning of a holy war that will unite the peoples of the Balkans against our common enemy."
+ EDG_RAG_TUR_disater_start_flag:0 "Disaster triggered: §RParting of the Ways§!"
+ EDG_RAG_3_8_effect_tt:0 "Unlocks decision: Encourage Defection\nUnlocks decision: Support Rebels\nUnlocks decision: Find Gaps in the City Defences\n§YOnly takes effect while @TUR Ottomans exists§!"
+ EDG_RAG_remove_d_tt:0 "Remove this modifier when the disaster ends"
+ EDG_RAG_mission_event_3_qz_tt:0 "§GEvent preview:§!\nDeclare war on @TUR Ottomans. If the decisions Encourage Defection / Support Rebels / Find Gaps in the City Defences are completed before the event triggers, additional rewards will be provided."
+
+ EDG_RAG_3_9_mission_title:0 "Freedom Over Gold"
+ EDG_RAG_3_9_mission_desc:0 "We have waited long for this day of rebirth, just as Ragusa's motto says: 'Freedom over gold.'"
+ EDG_RAG_TUR_disater_end_flag:0 "Disaster ended: §RParting of the Ways§!"
+ EDG_RAG_mission_event_4_qz_tt:0 "§GEvent preview:§!\nGain splendour and switch to tier 2 government reform §YLand Council§!"
+
+ EDG_RAG_3_10_mission_title:0 "Mediterranean Dream"
+ EDG_RAG_3_10_mission_desc:0 "The Mediterranean may not yet be our duck pond, but we can rule it as a trade empire. This route provides fresh blood for our trade empire, and we must ensure that no one can challenge our control of the Mediterranean."
+ EDG_RAG_3_10_effect_tt:0 "Allows us to form the Mediterranean Federation even when not Italy"
+ EDG_RAG_3_10_effect_yes_tt:0 "£yes£When we have the country modifier §YExpanded Trade Town§!"
+ EDG_RAG_3_10_effect_no_tt:0 "£no£When we have the country modifier §YExpanded Trade Town§!"
+
+ EDG_RAG_4_2_mission_title:0 "Preserve Bosnia"
+ EDG_RAG_4_2_mission_desc:0 "Bosnia needs guidance, and we shall be that guide."
+
+ EDG_RAG_4_3_mission_title:0 "Form a United Church"
+ EDG_RAG_4_3_mission_desc:0 "The Christian church in the highlands of Bosnia has long been forgotten by both Catholicism and Orthodoxy. They are more tolerant than their compatriots, but lack a formal structure. They have preserved ancient elements of Christianity and are often treated with contempt by fellow believers, if anyone remembers them at all."
+ EDG_RAG_4_3_effect_tt:0 "All §YBosnian§! culture provinces §G-100§! local autonomy and reduce separatism by §G-20§! years"
+ EDG_RAG_mission_event_5_qz_tt:0 "§GEvent preview:§!\nDetermine the republic's church affiliation, whether to continue following the Pope or establish an autonomous church, and gain different rewards based on the choice."
+
+ EDG_RAG_4_4_mission_title:0 "Legacy of the Ancient Ones"
+ EDG_RAG_4_4_mission_desc:0 "The most famous work of the Bosnian Church is the 1404 Manuscript of Hval, written entirely in Bosnian Cyrillic and Glagolitic script. It is an important source for the study of Glagolitic, and the theological symbolism in the manuscript differs greatly from that of the orthodox church."
+ EDG_RAG_4_3_effect_yes_tt:0 "£no£When our primary faith is §YChristiani§!"
+
+ EDG_RAG_4_6_mission_title:0 "Obtain Investment"
+ EDG_RAG_4_6_mission_desc:0 "We will send our fleet to major European ports in search of markets, earning rewards from allies and overlords to invest in our city."
+
+ EDG_RAG_4_7_mission_title:0 "Balkan Power"
+ EDG_RAG_4_7_mission_desc:0 "Even without considering our fearsome overlord, the Dalmatians are already a power in the Balkans that cannot be ignored."
+ EDG_RAG_4_7_effect_tt:0 "§OTrade attraction§! bonus:\nAt maximum §T+10% land force limit§!"
+
+ EDG_RAG_4_9_mission_title:0 "Weaken the Empire"
+ EDG_RAG_4_9_mission_desc:0 "Peace with the Holy Roman Empire cannot last long; they must be coveting our enticing lands. As long as the Holy Roman Empire stands, we shall never have peace."
+ EDG_RAG_4_9_effect_tt:0 "Each province we control but do not own that belongs to the §y+10% Holy Roman Empire§! will receive §R25 devastation§!, and provide us with a local §Ypermanent claim§! and §T2§! points of §Yprestige§!. Every point of overflowing prestige will be converted into one point of monarch power."
+
+ EDG_RAG_5_2_mission_title:0 "Loot in the Chaos"
+ EDG_RAG_5_2_mission_desc:0 "The once mighty Serbian Empire has fallen into an unprecedented crisis. We will seize their last remaining coastline and end the ambitions of these fanatics."
+ EDG_RAG_mission_event_6_qz_tt:0 "§GEvent preview:§!\nSign a peace agreement with Ragusa and release @MON Montenegro; @MON Montenegro will become a member of @RAG Ragusa's trade league (tag switching does not affect the effect)."
+
+ EDG_RAG_5_4_mission_title:0 "Expand Church Influence"
+ EDG_RAG_5_4_mission_desc:0 "Our political and cultural influence over the republic is strong, but we severely lack influence in the religious sphere. Whether we choose to establish an autonomous church or repair relations with the Pope, we should gather strength so that we can influence every aspect of our people's lives while raising our international standing."
+ EDG_RAG_5_4_effect_tt:0 "All qualifying provinces +2 base tax and upgrade church buildings"
+
+ EDG_RAG_5_6_mission_title:0 "Secure the Sava"
+ EDG_RAG_5_6_mission_desc:0 "The Sava River flows through Slovenia and Croatia, converging with the Danube at Belgrade. It is one of the most important waterways in the Balkans, second only to the Danube itself. We cannot leave this vital army and trade route to the enemy. We must secure it ourselves!"
+
+ EDG_RAG_5_8_mission_title:0 "Defeat the Germans"
+ EDG_RAG_5_8_mission_desc:0 "The Germans have long threatened our lands. Their so-called 'Empire' has once again interfered in Balkan affairs, and their kings, dukes, and counts are coveting our lands. This ends now! We should drive them home and tell them that Dalmatians are not to be trifled with."
+ EDG_RAG_5_8_effect_tt:0 "We gain cores on all provinces of the Holy Roman Empire located in the Balkan region, and each province provides us with 10 administrative points"
+
+ EDG_RAG_5_10_mission_title:0 "Fall of the False Emperor"
+ EDG_RAG_5_10_mission_desc:0 "The Holy Roman Empire is neither holy, nor Roman, nor an empire. Such a buffoonish existence yet claims to inherit the glory of Rome. The barbaric deeds of these bandits constantly defile the noble traditions of the Romans. How can such a false dynasty deserve to exist, a monkey wearing a crown?"
+ EDG_RAG_5_10_effect_tt:0 "Unlocks decision: Revise the Danube Charter"
+
+ EDG_RAG_1_11_mission_title:0 "Conquer Tunis"
+ EDG_RAG_1_11_mission_desc:0 ""
+
+ EDG_RAG_1_12_mission_title:0 "Greed of Gibraltar"
+ EDG_RAG_1_12_mission_desc:0 ""
+
+ EDG_RAG_1_13_mission_title:0 "Atlantic Ambition"
+ EDG_RAG_1_13_mission_desc:0 ""
+
+ EDG_RAG_1_14_mission_title:0 "Sail Farther"
+ EDG_RAG_1_14_mission_desc:0 ""
+
+ EDG_RAG_1_16_mission_title:0 "Winds of Change"
+ EDG_RAG_1_16_mission_desc:0 ""
+
+ EDG_RAG_1_17_mission_title:0 "Wine Empire"
+ EDG_RAG_1_17_mission_desc:0 ""
+
+ EDG_RAG_1_19_mission_title:0 "Latin Dawn"
+ EDG_RAG_1_19_mission_desc:0 ""
+
+ EDG_RAG_2_11_mission_title:0 "Mediterranean Islands"
+ EDG_RAG_2_11_mission_desc:0 ""
+
+ EDG_RAG_2_12_mission_title:0 "Blue Coast"
+ EDG_RAG_2_12_mission_desc:0 ""
+
+ EDG_RAG_2_13_mission_title:0 "Sunset of the Mediterranean"
+ EDG_RAG_2_13_mission_desc:0 ""
+
+ EDG_RAG_2_15_mission_title:0 "Wealth of the West"
+ EDG_RAG_2_15_mission_desc:0 ""
+
+ EDG_RAG_2_16_mission_title:0 "Sugar and Spices"
+ EDG_RAG_2_16_mission_desc:0 ""
+
+ EDG_RAG_2_17_mission_title:0 "Golden Century"
+ EDG_RAG_2_17_mission_desc:0 ""
+
+ EDG_RAG_2_18_mission_title:0 "Shining in the Sand"
+ EDG_RAG_2_18_mission_desc:0 ""
+
+ EDG_RAG_3_11_mission_title:0 "Consolidate the Coast"
+ EDG_RAG_3_11_mission_desc:0 ""
+
+ EDG_RAG_3_13_mission_title:0 "Stars of the Mediterranean"
+ EDG_RAG_3_13_mission_desc:0 ""
+
+ EDG_RAG_3_14_mission_title:0 "Our Sea"
+ EDG_RAG_3_14_mission_desc:0 ""
+
+ EDG_RAG_3_15_mission_title:0 "From Sea to Land"
+ EDG_RAG_3_15_mission_desc:0 ""
+
+ EDG_RAG_3_17_mission_title:0 "Creation from Nothing"
+ EDG_RAG_3_17_mission_desc:0 ""
+
+ EDG_RAG_3_18_mission_title:0 "Sacred Path"
+ EDG_RAG_3_18_mission_desc:0 ""
+
+ EDG_RAG_3_19_mission_title:0 "Giving Form to Shape"
+ EDG_RAG_3_19_mission_desc:0 ""
+
+ EDG_RAG_3_20_mission_title:0 "Returning the Heart to Destiny"
+ EDG_RAG_3_20_mission_desc:0 ""
+
+ EDG_RAG_4_11_mission_title:0 "Alexandrian Trade Dispute"
+ EDG_RAG_4_11_mission_desc:0 ""
+
+ EDG_RAG_4_12_mission_title:0 "Control the Levant"
+ EDG_RAG_4_12_mission_desc:0 ""
+
+ EDG_RAG_4_13_mission_title:0 "Morning Sun of the Mediterranean"
+ EDG_RAG_4_13_mission_desc:0 ""
+
+ EDG_RAG_4_15_mission_title:0 "Wealth of the East"
+ EDG_RAG_4_15_mission_desc:0 ""
+
+ EDG_RAG_4_16_mission_title:0 "Establish the Nile Granary"
+ EDG_RAG_4_16_mission_desc:0 ""
+
+ EDG_RAG_4_17_mission_title:0 "Steeds Reappear"
+ EDG_RAG_4_17_mission_desc:0 ""
+
+ EDG_RAG_4_18_mission_title:0 "Nurture the People"
+ EDG_RAG_4_18_mission_desc:0 ""
+
+ EDG_RAG_5_11_mission_title:0 "Control Greece"
+ EDG_RAG_5_11_mission_desc:0 ""
+
+ EDG_RAG_5_12_mission_title:0 "Reclaim the Latin Heritage"
+ EDG_RAG_5_12_mission_desc:0 ""
+
+ EDG_RAG_5_13_mission_title:0 "Black Sea Ambition"
+ EDG_RAG_5_13_mission_desc:0 ""
+
+ EDG_RAG_5_14_mission_title:0 "Revival of the Vashi Road"
+ EDG_RAG_5_14_mission_desc:0 ""
+
+ EDG_RAG_5_16_mission_title:0 "Restore the Levant"
+ EDG_RAG_5_16_mission_desc:0 ""
+
+ EDG_RAG_5_17_mission_title:0 "Advance into Persia"
+ EDG_RAG_5_17_mission_desc:0 ""
+
+ EDG_RAG_5_19_mission_title:0 "Revival of the Silk Road"
+ EDG_RAG_5_19_mission_desc:0 ""

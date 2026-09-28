@@ -10,9 +10,9 @@ EDG_DEBUG_decision_price_revolution_desc:0 "The purpose of the Price Revolution 
 EDG_DEBUG_decision_price_revolution_ban_flag_tt:0 "We will disable the §YPrice Revolution§! event group.\nThis event group will become active for countries that have at least one colonist or whose capital is on the Atlantic coast, once one of the following conditions is met:\n- All Western European countries collectively own 25 provinces in the New World\n- The year §G1521§! has been reached\n\nThis event group will have the following effects:\n- European §Ydevelopment§! will change dynamically; §Gbase tax§! will be converted to §Gbase production§!\n- European nations will experience a §Rsharp increase in inflation§! (Note: inflation of 50% or even 100% will be common)\n- Development and development cost changes for emerging cities\n- Various other engaging events"
 
 EDG_TUR_nation_title:0 "@TUR Rebuild the Ottoman Empire"
-EDG_TUR_nation_desc:0 "The Turks are a Turkic people, originally a small Turkic tribe under the Seljuk Sultanate of Rum. This tribe gradually settled on the Anatolian peninsula in Turkey, initially engaging in frequent integration and warfare with the Byzantine-Greek peoples. Through maneuvering and conflict among the Byzantine Empire and other Anatolian Turkic peoples, the Turks gradually flourished, giving rise to the modern Turkish nation. After the collapse of the Sultanate of Rum in 1308, Anatolia between the Black Sea and the Mediterranean fragmented into multiple independent states, collectively known as the Anatolian Beyliks. In 1299, the Turks took advantage of the division of the Seljuk Sultanate of Rum to formally declare independence, adopting the title 'Ghazi' and laying the foundation for the Turkish state. In 1402, at the Battle of Ankara, the Ottoman army suffered a crushing defeat at the hands of Timur's forces, and Sultan Bayezid was captured. This led to a war of succession among Bayezid's four sons, and due to various interferences, the empire remained fragmented. However, all this will soon come to an end."
+EDG_TUR_nation_desc:0 "The Turks are a Turkic people, originally a small Turkic tribe under the Seljuk Sultanate of Rum. This tribe gradually settled on the Anatolian peninsula, initially engaging in frequent integration and warfare with the Greeks. Through maneuvering and conflict among the Byzantine Empire and other Anatolian Turkic peoples, the Turks gradually flourished, giving rise to the modern Turkish nation. After the collapse of the Sultanate of Rum in 1308, Anatolia between the Black Sea and the Mediterranean fragmented into multiple independent states, collectively known as the Anatolian Beyliks. In 1299, Osman I took advantage of the division of the Seljuk Sultanate of Rum to formally declare independence, adopting the title 'Ghazi' and laying the foundation for the Turkish state.\n\nIn 1402, at the Battle of Sofia, the Ottoman army suffered a crushing defeat at the hands of the Serbian army, and Sultan Bayezid was captured. This led to a war of succession among Bayezid's four sons, and due to various interferences, the empire remained fragmented. However, all this will soon come to an end."
 
-EDG_GSR_nation_title:0 "Rebuild the Serbian Empire"
+EDG_GSR_nation_title:0 "@GSR Rebuild the Serbian Empire"
 EDG_GSR_nation_desc:0 "We once lost the imperial title, but as the Serbs once again become a power in the Balkans, we shall once again adopt the title 'Emperor of the Serbs, Greeks, Bulgarians, and Albanians'!"
 
 EDG_TUR_cancel_MAM_egy_reform_title:0 "@TUR Revoke Mamluk Autonomy Privileges"
@@ -20,7 +20,7 @@ EDG_TUR_cancel_MAM_egy_reform_desc:0 "The Mamluks have long held power in Egypt,
 
    #Ruthenian Decisions
 EDG_UKR_MORE_merc_tt:0 "Unlocks additional mercenaries of §MEast Slavic§! culture."
-EDG_make_kie_capital_title:0 "Make Kiev the Capital"
+EDG_make_kie_capital_title:0 "@UKR Make Kiev the Capital"
 EDG_make_kie_capital_desc:0 "Kiev, the capital of Ukraine, is hailed as the 'Mother of Rus' Cities.' It is the oldest city founded by the East Slavs, located on a terrace approximately 90 meters high on the right bank of the Dnieper River, surrounded by steep cliffs on three sides, making it a formidable stronghold. The earliest East Slavic chronicle, The Primary Chronicle (compiled in the 12th century), records the origin of 'Kiev City': The Polyanian tribal chieftain brothers—Kyi, Shchek, and Khoryv—jointly 'built a fortress, naming it Kiev after the eldest brother.' This occurred around the turn of the 6th to 7th centuries, forming the core of the later city of Kiev. Kiev has been the political center of Ruthenia. Now that Kiev is under our possession, we can establish it as our new capital."
 EDG_ruthenian_provincial_system_title:0 "Perfect the Ruthenian Feudal System"
 EDG_ruthenian_provincial_system_desc:0 "The rulers of the Ruthenian region have long adhered to the ancient feudal system, an old order constructed by suzerains and powerful vassals, which ultimately led to the outbreak of civil war in Kievan Rus'. After the civil war, no one wishes to repeat the fate of the Grand Prince of Kiev. Therefore, we must prevent the emergence of powerful magnates within our realm."
@@ -28,8 +28,8 @@ EDG_yard_landlord_system_title:0 "Expand the Odnodvortsy Community"
 EDG_yard_landlord_system_desc:0 "Russian landowners and lords are required to provide troops for the state. However, providing soldiers means a reduction in the serfs owned by the landowners, so they typically only supply vagrants and ruffians as soldiers, whose combat effectiveness is very low. The Odnodvortsy are a special class in the Rus' region, essentially acting as the fief agents of the noble landowners. They handle the daily management affairs for their superiors, which is their economic role. Militarily, Odnodvortsy who join the army possess higher quality and are highly effective soldiers. We can rely on them to form the core strength of our military."
 EDG_ruthenian_expand_states_government_system_title:0 "Expand the Rus' State Government"
 EDG_ruthenian_expand_states_government_system_desc:0 "The Rus' region was once fragmented into multiple feudal states but has ultimately been reunified by us into a larger nation. We need a more extensive and powerful state government to manage the vast territory."
-EDG_ruthenian_adm_tech_6_Economic_reform_title:0 "Make Kiev the Capital"
-EDG_ruthenian_adm_tech_6_Economic_reform_desc:0 "Make Kiev the Capital"
+EDG_ruthenian_adm_tech_6_Economic_reform_title:0 "@UKR Make Kiev the Capital"
+EDG_ruthenian_adm_tech_6_Economic_reform_desc:0 "Kiev, the capital of Ukraine, is hailed as the 'Mother of Rus' Cities'. It is the oldest city founded by the East Slavs, located on a terrace approximately 90 meters high on the right bank of the Dnieper River, surrounded by steep cliffs on three sides, making it a formidable stronghold. The earliest East Slavic chronicle, The Primary Chronicle (compiled in the 12th century), records the origin of 'Kiev City': The Polyanian tribal chieftain brothers—Kyi, Shchek, and Khoryv—jointly 'built a fortress, naming it Kiev after the eldest brother.' This occurred around the turn of the 6th to 7th centuries, forming the core of the later city of Kiev. Kiev is the political center of the Rus' lands. Now that Kiev is under our possession, we can establish it as our new capital."
 EDG_ruthenian_adm_tech_6_Economic_reform_title:0 "Embrace Modern Economic Ideas"
 EDG_ruthenian_adm_tech_6_Economic_reform_desc:0 "In 1470, a Ruthenian man named Vladimir Ivanovich Ivanov traveled throughout Kievan Rus'. He was knowledgeable yet held peculiar views, proposing a concept for economic reform, a key component of which was the establishment of workshops. It is said that in his early years, he posted recruitment notices for workshops in Kiev's main square, declaring that working in a workshop was a promising future. He also petitioned local municipal officials to grant certain privileges to local artisans. This man seemed to be speaking nonsense, but our ruler is quite intrigued by his ideas."
 EDG_ruthenian_adm_tech_13_Economic_reform_title:0 "Begin Draining the Swamps"
@@ -37,13 +37,13 @@ EDG_ruthenian_adm_tech_13_Economic_reform_desc:0 "The Rus' region has always bee
 EDG_ruthenian_mil_tech_9_reform_title:0 "Expand the Odnodvortsy Officer Corps"
 EDG_ruthenian_mil_tech_9_reform_desc:0 "On the battlefield, training and combat experience have always held significant value. With the advent of gunpowder and tactical changes due to other infantry weapons, there is a great demand for troops proficient in using new weaponry. When professional armies cannot meet this demand, it can only be addressed by recruiting mercenaries from places like Italy, Switzerland, or Germany. An increasing number of professional mercenary officers have provided substantial personnel support to nations undergoing military transformation. The same is true for the Rus' region, which faces prolonged war threats. The demand for professional officers has always been urgent. Prioritizing the training and recruitment of professional officers on the national agenda can greatly enhance the army's combat effectiveness."
     
-EDG_GRS_nation_title:0 "Found Greater Russia"
+EDG_GRS_nation_title:0 "@GRS Found Greater Russia"
 EDG_GRS_nation_desc:0 "Greater Russian nationalism must be implemented. We shall become the supreme nation!"
     
-EDG_RUF_nation_title:0 "Establish the Russian Federation"
+EDG_RUF_nation_title:0 "@RUF Establish the Russian Federation"
 EDG_RUF_nation_desc:0 "We will establish a federation that unifies all of Russia, maintaining our republican government and implementing a federal system."
 
-EDG_BLR_nation_title:0 "Establish Belarussia"
+EDG_BLR_nation_title:0 "@BLR Establish Belarussia"
 EDG_BLR_nation_desc:0 "The White Ruthenians need a country of their own. We shall unite White Ruthenia and establish the Tsardom of Belarussia."
     
 EDG_TVE_ERS_nation_title:0 "@VRS Found Vladimir's Rus"
@@ -61,11 +61,11 @@ enable_EDG_Cossack_1_modifier_decision_flag_tt:0 "Unlock the decision §YIncreas
 enable_EDG_Cossack_2_modifier_decision_flag_tt:0 "Unlock the decision §YGuarantee Cossack Weapon Supplies§!"
 
     #Volhynia
-    EDG_VOL_decision_1_title:0 "Reform the Council of Nobles"
+    EDG_VOL_decision_1_title:0 "@VOL Reform the Council of Nobles"
     EDG_VOL_decision_1_desc:0 "Historically, the monarchical power in Volhynia has been inherently weak since ancient times. The Boyars seized state authority, leading to an unprecedented rebellion stirred by the domestic nobility. However, we are now poised for dynastic state reform, establishing an estate-based monarchy. The Council of Nobles will become a tool for the monarch rather than a shackle, aiding us in building a new Slavic state on the lands of Eastern Europe."
 
   #Iberian Decisions
-IBR_nation_title:0 "Found Iberia"
+IBR_nation_title:0 "@IBR Found Iberia"
 IBR_nation_desc:0 "The victorious Spaniards and Portuguese, while reclaiming their nations, are in the process of establishing a powerful nation-state. Without this process, they could not later launch large-scale expeditions and colonial activities, nor could they build a vast empire. The formation of a nation-state is not only a process of expelling foreign enemies but also one of resolving internal ethnic conflicts and achieving relative centralization and unity among various domestic political forces. Accomplishing this often requires intense ideological conflict and bloody struggle. Having now expelled the foreign peoples and established a pure Kingdom of Iberia, it is time to be crowned emperor and rule all of Iberia."
 
 EDG_IBR_MSL_Shadhili_invite_decision_title:0 "Order: Employ the Shadhili Order"
@@ -81,13 +81,13 @@ EDG_IBR_MSL_all_invite_decision_desc:0 "We believe mysticism is the better choic
 EDG_POR_make_227_capital_decision_title:0 "Relocate Capital to [227.GetCapitalName]"
 EDG_POR_make_227_capital_decision_desc:0 "Since the Neolithic Age, the region of [Root.GetName] has been inhabited by Iberians. From 205 BC onward, it was ruled by the Romans. The then-ruler Caesar elevated this region to a city and named it 'Felicitas Julia,' meaning 'Hail Caesar.'\n\nHowever, beginning in the 5th century AD, it was successively occupied by barbarian tribes, and in the 8th century, it was seized by the Moors. The Muslim Moors not only constructed many mosques within the city but also built numerous houses and new city walls. Under their rule, the city developed rapidly. At that time, the city was home to people of various religions, such as Christians, Muslims, and Jews."
 
-EDG_AndalusiaChristian_nation_title:0 "Establish Moresco"
+EDG_AndalusiaChristian_nation_title:0 "@ADC Establish Moresco"
 EDG_AndalusiaChristian_nation_desc:0 "Andalusia has long been ruled by Muslims, but we will establish a different Christian Kingdom of Andalusia. To distinguish it from the old Andalusi Caliphate, we shall name it the Kingdom of Moresco."
 
-EDG_IBR_MSL_Convert_to_catholic_decision_title:0 "Convert to Catholicism"
+EDG_IBR_MSL_Convert_to_catholic_decision_title:0 "@ADC Convert to Catholicism"
 EDG_IBR_MSL_Convert_to_catholic_decision_desc:0 "We have been entangled with Christians for too long and are likely to be defeated by them in the near future. If we convert to Christianity, perhaps we can turn the tide."
 
-EDG_UnionSpanish_nation_title:0 "Establish the Spanish Union"
+EDG_UnionSpanish_nation_title:0 "@USP Establish the Spanish Union"
 EDG_UnionSpanish_nation_desc:0 "We will establish a federal republic for the Spanish people, distinct from those nations that allow their monarchies to exploit the populace."
 
 EDG_GreaterSpain_nation_title:0 "Embrace Greater Spanish Nationalism"
@@ -114,10 +114,10 @@ EDG_janisary_1_modifier_decision_desc:0 "The Janissaries are our most crucial mi
 EDG_janisary_2_modifier_decision_desc:0 "The Janissaries are our most crucial military force. Strengthening their capabilities ensures we possess formidable military power."
 
  #China
-EDG_form_Ming_dynasty_title:0 "Establish the Great Ming"
+EDG_form_Ming_dynasty_title:0 "@MNG Establish the Great Ming"
 EDG_form_Ming_dynasty_desc:0 "We, the ruler of the Chinese people, declare that since the Song dynasty's mandate ended, a true sovereign from the deserts was ordained by Heaven to enter China and become master of the realm. His descendants ruled for over a hundred years. Now that mandate too has ended, the land and people are torn by strife among the brave and ambitious. With the aid of talented and virtuous ministers bestowed by Heaven, we have sheathed weapons, brought peace to the people in the fields, and now govern a territory spanning more than twenty thousand li. Our ministers all say: 'The people have no lord; we must honor you with the imperial title.' We dare not refuse. Therefore, this year, at the southern side of Mount Zhong, we have prepared an altar and ceremony to solemnly announce to the Supreme Emperor and the celestial deities that we establish the dynasty's name as the Great Ming!"
 
-EDG_form_YIN_dynasty_title:0 "Establish the Great Yin"
+EDG_form_YIN_dynasty_title:0 "@YIN Establish the Great Yin"
 EDG_form_YIN_dynasty_desc:0 "We shall re-establish a Central Plains dynasty ruled by the Mongols and once again set a new order!"
 
 EDG_flavorMNG.1.t:0 "The 'Edict of Mandate from Heaven'"
@@ -126,17 +126,17 @@ EDG_flavorMNG.1.a:0 "Divinely wise and sagaciously martial, supported by all wit
     
     
     #North African Decisions
-EDG_MGB_Form_nation_title:0 "Reunite the Maghreb"
+EDG_MGB_Form_nation_title:0 "@MGB Reunite the Maghreb"
 EDG_MGB_Form_nation_desc:0 "The term 'Maghreb' means 'Land of the Sunset' or 'the West' in Arabic. During the Middle Ages, Arab expeditions reached North Africa and the Atlantic Ocean, believing they had arrived at the westernmost edge of the world, hence naming the region 'Maghreb,' broadly referring to the North African areas west of present-day Egypt. Traditionally, the Maghreb region primarily includes the three nations of Morocco, Algeria, and Tunisia. In the past, the Maghreb was once under the rule of Islamic rulers. Through the long river of time, it endured wars and invasions by infidel beliefs. Now, we have finally reclaimed sovereignty over the Maghreb."
-EDG_ABS_nation_title:0 "Restore the Abbasid Dynasty"
+EDG_ABS_nation_title:0 "@ABS Restore the Abbasid Dynasty"
 EDG_ABS_nation_desc:0 "The rule of the Mamluk Sultan is intolerable. The backwardness of the Mamluk government's organizational form has continuously cast doubt on the legitimacy of its regime. Perhaps only by reinstating the Caliph of the Abbasid Dynasty to power can the nation be revitalized."
 
-EDG_restore_mamluk_government_title:0 "Reunify the Mamluks"
+EDG_restore_mamluk_government_title:0 "@MAM Reunify the Mamluks"
 EDG_restore_mamluk_government_desc:0 "In the first half of the 15th century, a civil war erupted among the Mamluks in Egypt. The Bahri and Burji dynasties maintained a prolonged state of conflict. Ultimately, this division ended with the complete demise of one side, and the Mamluk Sultanate was reunified under our iron heel."
 
 # Serbia
 EDG_SER_nation_title:0 "Renounce the Title 'Emperor of the Greeks'"
-EDG_GSR_nation_title:0 "Restore the Serbian Empire"
+EDG_GSR_nation_title:0 "@GSR Restore the Serbian Empire"
 
 EDG_SER_nation_desc:0 "We have declined far too much compared to the past. Our institutions are rigid and lack vitality, consistently preventing our central authority from strengthening control over the regions and even inciting rebellions in Bulgaria and Albania. Some stubborn conservatives within the country still believe we should maintain the old system. They revere the title 'Emperor of the Greeks' left by Emperor Stefan, yet fail to realize that it is precisely this title that has prevented us from focusing on mobilizing our own national strength."
 EDG_GSR_nation_desc:0 "In the past, we renounced the title 'Emperor of the Greeks,' thereby declaring to the world and our people that we prioritize the interests of our own nation, advancing our reforms and control. But now, we have once again entered an era of glory and can, on the foundation of existing reforms, become the 'Emperor of the Serbians'!"
@@ -147,7 +147,7 @@ EDG_BUL_make_constantinople_capital_title:0 "Relocate Capital to Tsargrad"
 EDG_BUL_make_constantinople_capital_desc:0 "Byzantium lies on the western shore of the Bosporus Strait, the narrow waterway separating Southeastern Europe from Asia. The city itself is perched on a series of hills, with the Sea of Marmara to the south, the Golden Horn to the north, the entrance to the Hellespont guarded to the east, and overlooking the Thracian Plain from the elevated west. Roman Emperor Constantine the Great rebuilt and expanded Byzantium at the edge of Europe, declaring the relocation of the capital to this strategically positioned city in 330 AD, renaming it Nova Roma, also known as Constantinople, meaning 'City of Constantine.' From then on, the city began its glorious millennium-long history, with Constantine's name forever intertwined with it. On January 17, 395 AD, after the death of Roman Emperor Theodosius I, the Roman Empire officially split into the Eastern and Western Roman Empires. Constantinople, as the capital of the Eastern Roman Empire, became the political, economic, cultural, and religious center of the eastern Mediterranean. The Byzantines further fortified the city with the Theodosian Walls, making the entire urban area a naturally formidable fortress, easy to defend and difficult to attack. Constantinople has long been the most radiant jewel in Eastern Europe. Now it belongs to us, and we rename it 'Tsargrad,' symbolizing the rise of the Tsardom of Bulgaria—more accurately, the Bulgarian Empire."
     
 had_EDG_BUL_adm_tech_6_decision_flag:0 "South Slavs Take Over the Orthodox Church"
-EDG_BUL_adm_tech_6_decision_title:0 "South Slavs Take Over the Orthodox Church"
+EDG_BUL_adm_tech_6_decision_title:0 "@BU1 South Slavs Take Over the Orthodox Church"
 EDG_BUL_adm_tech_6_decision_desc:0 "After the capture of Constantinople, we have successively occupied the entire Greek region. Now we control all key Orthodox sites in Greece and hold authority over the Ecumenical Patriarch. Therefore, we declare that we have taken over the Orthodox Church."
    #Constantinople Decisions
 EDG_constantinople_capital_action_1_title:0 "Hold a Grand Celebration in Constantinople"
@@ -185,15 +185,15 @@ EDG_flavor_constantinople_capital_103_local_modifier:0 "Expanding the Urban Area
 EDG_flavor_constantinople_capital_103_local_modifier_desc:0 "During the prosperous era of Constantinople, nobles and the wealthy built their luxurious mansions alongside the city's main thoroughfares. These grand residences were named after their owners' surnames, such as the Eugenius Mansion, the Rufinianus Mansion, the Probus Mansion, and so on. Isolated from the external streets, these mansions primarily faced inward toward colonnaded courtyards. Floors extended above the street-level colonnades, featuring bay windows, and the interiors included spacious halls, comfortable bedrooms, and baths. As our development of Constantinople deepens, we have expanded the city's urban area."
 
     #Britain
-EDG_britannia_nation_title:0 "Found Britannia"
+EDG_britannia_nation_title:0 "@BTA Found Britannia"
 EDG_britannia_nation_desc:0 "We have long been oppressed by the English. Now that we have finally defeated them, we can establish our own powerful kingdom."
 
 EDG_SCO_decision_1_title:0 "Shift the Center of Governance to Londinium"
-EDG_SCO_decision_1_desc:0 "By the 1st century AD, under Emperor Claudius, the Romans officially conquered the region that would later become England in 43 AD. They established a settlement on the banks of the River Thames, naming it 'Londinium.' Subsequently, the Romans built walls around it and gradually developed a sizable city within the enclosed area. Although 'Londinium' appears to be a Latin name, some scholars believe it originates from the language of the Celts who originally inhabited the area, possibly meaning a wild place or a place where the river flows. Londinium was once a barren land settled by Celts long ago, but it has now transformed into a prosperous city. As our conquest of English lands stabilizes, we can attempt to shift our governance center southward."
-EDG_SCO_decision_2_title:0 "Secondary Capital: Lothian"
+EDG_SCO_decision_1_desc:0 "By the 1st century AD, under Emperor Claudius, the Romans officially conquered the region that would later become England in 43 AD. They established a settlement on the banks of the River Thames, naming it 'Londinium.' Subsequently, the Romans built walls around it and gradually developed a sizable city within the enclosed area. Although 'Londinium' appears to be a Latin name, some scholars believe it originates from the language of the Celts who originally inhabited the area, possibly meaning a wild place or a place where the river flows. Londinium was once a barren land settled by Celts long ago, but it has now transformed into a prosperous city. As our conquest of English lands stabilizes, we can attempt to shift our governance center southward to this location."
+EDG_SCO_decision_2_title:0 "@BTA Secondary Capital: Lothian"
 EDG_SCO_decision_2_desc:0 "Although Lothian is no longer our capital, it remains prosperous and holds significant political importance. We should grant it secondary capital status, allowing it to function as the political and economic hub of the north."
 EDG_SCO_decision_2_modifier:0 "Secondary Capital: Lothian"
-EDG_SCO_decision_3_title:0 "Co-opt New Keltic"
+EDG_SCO_decision_3_title:0 "@BTA Co-opt New Keltic"
 EDG_SCO_decision_3_desc:0 "The New Keltic Republic is growing stronger. They are, after all, our kin. Perhaps we can attempt to incorporate them into our colonial sphere."
 
 EDG_BTA_economic_problem_1_enable_decision_title:0 "@BTA Liberalize Land Transactions"
@@ -374,24 +374,24 @@ EDG_Greek_return_151_decision_title:0 "The Greeks Return to Constantinople"
 EDG_Greek_return_151_decision_desc:0 "Constantinople is the capital of the Roman Empire, the key to its existence. If the empire does not exist, then the emperor should not exist either. In our imagination, the purple phoenix, its eyes now dim, once revived, burning away the grime from its noble wings in flames, crying tears of blood, proudly surveyed the world before vanishing into the fire. Standing at the crossroads of three continents, it endured millennia of warfare and rose from the ashes time and again, serving as a beacon for the entire world—but this time, it has finally perished, never to be reborn. We must reclaim Constantinople, become the rightful successor to the Roman Empire, and fulfill the great aspirations of the Greek nation!"
 
 # Italy
-EDG_Lombard_Venice_nation_title:0 "Establish the Lombard-Venetian Union"
+EDG_Lombard_Venice_nation_title:0 "@LWU Establish the Lombard-Venetian Union"
 EDG_Lombard_Venice_nation_desc:0 "Lombardy and Venice are the two most significant dynasties in Northern Italy. Merging their legal claims will make our power even greater."
 
 # Nomads
-EDG_MOT_nation_title:0 "Proclaim Rule Over Moghulistan"
+EDG_MOT_nation_title:0 "@MOT Proclaim Rule Over Moghulistan"
 EDG_MOT_nation_desc:0 "Moghulistan refers to the Chagatai region, but the weak rulers of Chagatai are unable to govern this vast territory. We shall usurp their rule."
 
-EDG_TAA_nation_title:0 "Found Tartaria"
+EDG_TAA_nation_title:0 "@TAA Found Tartaria"
 EDG_TAA_nation_desc:0 "The Tartars have been oppressed for too long, to the point of nearly forgetting their glorious history and martial traditions. We shall reawaken the strength of our people."
 
-EDG_TAS_nation_title:0 "Found Tartarus"
+EDG_TAS_nation_title:0 "@TAS Found Tartarus"
 EDG_TAS_nation_desc:0 "The Europeans call us 'Tartarus,' believing we are messengers from hell. We shall prove them right."
     
     #Smolensk
-EDG_ROS_nation_title:0 "Establish the Republic of Russia"
+EDG_ROS_nation_title:0 "@ROS Establish the Republic of Russia"
 EDG_ROS_nation_desc:0 "We are dedicated to liberating all the people of Rus!"
 
-EDG_SMO_congress_decision_1_title:0 "Peasant Regime: Convene an Emergency Popular Assembly"
+EDG_SMO_congress_decision_1_title:0 "@ROS Peasant Regime: Convene an Emergency Popular Assembly"
 EDG_SMO_congress_decision_1_desc:0 "The recent political situation is overly complex and severe. We must urgently convene a popular assembly to shift our political orientation."
 
 EDG_SMO_reactionary_decision_1_title:0 "Reactionary: Grant Privileges to Mercenaries"
@@ -418,19 +418,19 @@ EDG_hussite_decision_adm_power_modifier:0 "Conducting Religious Debates"
 EDG_hussite_decision_dip_power_modifier:0 "Promoting Militant Crusadism"
     #Italy
 
-EDG_Latin_decision_ADM_5_title:0 "Improve Guild Organizations"
-EDG_Latin_decision_ADM_6_title:0 "Revise Handicraft Laws"
-EDG_Latin_decision_ADM_8_title:0 "Expand Municipal Institutions"
-EDG_Latin_decision_ADM_12_title:0 "Expand the Civil Service System"
-EDG_Latin_decision_ADM_13_title:0 "Drain Wetlands"
-EDG_Latin_decision_ADM_15_title:0 "Promote Military Administration"
-EDG_Latin_decision_ADM_17_title:0 "Advance University Education"
-EDG_Latin_decision_ADM_18_title:0 "Promote Nationalism"
-EDG_Latin_decision_ADM_20_title:0 "Implement Absolutism"
-EDG_Latin_decision_ADM_21_title:0 "Embrace the Agricultural Revolution"
-EDG_Latin_decision_ADM_22_title:0 "Revive Constitutional Traditions"
-EDG_Latin_decision_ADM_24_title:0 "Establish the Monte di Pietà"
-EDG_Latin_decision_ADM_29_title:0 "Foster Enlightenment Ideals"
+EDG_Latin_decision_ADM_5_title:0 "@ITA£adm£ Improve Guild Organizations"
+EDG_Latin_decision_ADM_6_title:0 "@ITA£adm£ Revise Handicraft Laws"
+EDG_Latin_decision_ADM_8_title:0 "@ITA£adm£ Expand Municipal Institutions"
+EDG_Latin_decision_ADM_12_title:0 "@ITA£adm£ Expand the Civil Service System"
+EDG_Latin_decision_ADM_13_title:0 "@ITA£adm£ Drain Wetlands"
+EDG_Latin_decision_ADM_15_title:0 "@ITA£adm£ Promote Military Administration"
+EDG_Latin_decision_ADM_17_title:0 "@ITA£adm£ Advance University Education"
+EDG_Latin_decision_ADM_18_title:0 "@ITA£adm£ Promote Nationalism"
+EDG_Latin_decision_ADM_20_title:0 "@ITA£adm£ Implement Absolutism"
+EDG_Latin_decision_ADM_21_title:0 "@ITA£adm£ Embrace the Agricultural Revolution"
+EDG_Latin_decision_ADM_22_title:0 "@ITA£adm£ Revive Constitutional Traditions"
+EDG_Latin_decision_ADM_24_title:0 "@ITA£adm£ Establish the Monte di Pietà"
+EDG_Latin_decision_ADM_29_title:0 "@ITA£adm£ Foster Enlightenment Ideals"
 
 EDG_Latin_decision_ADM_5_desc:0 "With the advancement of technology and economy in the Italian region, we will gain deeper insights into state governance and social structures."
 EDG_Latin_decision_ADM_6_desc:0 "With the advancement of technology and economy in the Italian region, we will gain deeper insights into state governance and social structures."
@@ -446,26 +446,26 @@ EDG_Latin_decision_ADM_22_desc:0 "With the advancement of technology and economy
 EDG_Latin_decision_ADM_24_desc:0 "With the advancement of technology and economy in the Italian region, we will gain deeper insights into state governance and social structures."
 EDG_Latin_decision_ADM_29_desc:0 "With the advancement of technology and economy in the Italian region, we will gain deeper insights into state governance and social structures."
 
-EDG_Latin_decision_MIL_10_title:0 "Establish the Latin Pistol Cavalry Corps"
-EDG_Latin_decision_Italian_war_1_title:0 "Respond to the Italian Wars"
-EDG_Latin_decision_Italian_war_2_title:0 "Escalate the Italian Wars"
+EDG_Latin_decision_MIL_10_title:0 "@ITA£mil£ Establish the Latin Pistol Cavalry Corps"
+EDG_Latin_decision_Italian_war_1_title:0 "@ITA£mil£ Respond to the Italian Wars"
+EDG_Latin_decision_Italian_war_2_title:0 "@ITA£mil£ Escalate the Italian Wars"
 EDG_Latin_decision_MIL_10_desc:0 "Pike and shot formations have proven to be a major threat to medieval knights. The initial response of knights was to wear heavier armor to withstand the power of gunpowder weapons, but this slowed the cavalry and reduced their impact. German cavalry, typically armed with two pistols and a sword, allowed them to choose between shooting and charging based on the situation they faced. We can also recruit from the Latins and establish a Latin Pistol Cavalry Corps."
 EDG_Latin_decision_Italian_war_1_desc:0 "The Italian Wars are expanding. We must prepare and actively engage with them."
 EDG_Latin_decision_Italian_war_2_desc:0 "The Italian Wars are expanding. We must prepare and actively engage with them."
 
-EDG_TTS_decision_special_fleet_1_title:0 "Establish the Mediterranean Eagle Fleet"
-EDG_TTS_decision_special_fleet_2_title:0 "Improve Galley Technology"
+EDG_TTS_decision_special_fleet_1_title:0 "@ITA£mil£ Establish the Mediterranean Eagle Fleet"
+EDG_TTS_decision_special_fleet_2_title:0 "@ITA£mil£ Improve Galley Technology"
 EDG_TTS_decision_special_fleet_1_desc:0 "We will establish a large and elite fleet in the Mediterranean and, based on this experience, improve our shipbuilding technology."
 EDG_TTS_decision_special_fleet_2_desc:0 "We will establish a large and elite fleet in the Mediterranean and, based on this experience, improve our shipbuilding technology."
 
-EDG_Latin_decision_Italian_war_freedom_title:0 "Italy Restored to Freedom"
+EDG_Latin_decision_Italian_war_freedom_title:0 "@ITA£mil£ Italy Restored to Freedom"
 EDG_Latin_decision_Italian_war_freedom_desc:0 "We will liberate Italy from the iron heel of foreigners and restore the Goddess of Liberty to Italy."
 
 EDG_IT1_nation_title:0 "@IT1 Establish the Italian Empire"
 EDG_IT1_nation_desc:0 "The influence of the Kingdom of Trinacria has spread throughout Italia. Now is the time, as a Norman monarch, to rise above all of Italia and be crowned Emperor of Italy."
 
 #Sicily
-EDG_TTS_decision_release_AEL_title:0 "Release the Kingdom of Arles"
+EDG_TTS_decision_release_AEL_title:0 "Release the Kingdom of @AELArles"
 EDG_TTS_decision_release_AEL_desc:0 "We shall rule Occitania as the King of Arles."
 
 EDG_TTS_mission_1_8_decision_1_title:0 "Master of the Tyrrhenian Sea"
@@ -506,14 +506,14 @@ EDG_TTS_mission_5_8_decision_3_desc:0 "The application of the printing press bro
 
 
 #Habsburg
-EDG_HAB_decision_capital_134_title:0 "@HAB Relocate Capital to Vienna"
+EDG_HAB_decision_capital_134_title:0 "@HAB£adm£ Relocate Capital to Vienna"
 EDG_HAB_decision_capital_134_desc:0 "Although Vienna is located on the periphery of the Holy Roman Empire, its crucial geographical position and political significance make it the ideal choice for our new capital."
 
-EDG_HAB_decision_Steiermark_Fortification_title:0 "@HAB Restore the Steiermark Fortifications"
+EDG_HAB_decision_Steiermark_Fortification_title:0 "@HAB£mil£ Restore the Steiermark Fortifications"
 EDG_HAB_decision_Steiermark_Fortification_desc:0 "Steiermark is a military stronghold in the Austrian region. Maintaining its military fortifications is essential for safeguarding Vienna and the security of the Empire."
 
 EDG_Catholic_decision_1_modifier:0 "Recognize the Vulgate"
-EDG_Catholic_decision_1_title:0 "Recognize the Vulgate"
+EDG_Catholic_decision_1_title:0 "£icon_EDG_Catholic£ Recognize the Vulgate"
 EDG_Catholic_decision_1_desc:0 "In accordance with the decree of Pope Damasus I, Jerome and others began revising the then-existing Latin texts of the New Testament in 383, and from 390 started translating the Old Testament Hebrew texts with reference to the Greek Septuagint. This translation adopted a 'vulgar' Latin style, distinct from Cicero's oratorical and elegant classical form, hence 'Vulgate,' meaning 'common' or 'vulgar.'\n\nAfter the Reformation, to counter the influence of Protestantism, the Council of Trent in 1546 designated the Vulgate as the authoritative version of the Bible. The council also commissioned the Pope to produce a standard text. With funding from Pope Sixtus V, the first standard text was printed. Unfortunately, this edition contained numerous printing errors. Subsequent Pope Clement VIII ordered corrections and further revisions, resulting in the Clementine Vulgate, also known as the Vulgate of Clement VIII. Until the publication of the New Vulgate in 1979, the Clementine edition of 1592 remained the standard Bible version of the Roman Catholic Church."
 
 EDG_decision_Donaucharta_trigger_tt:0 "All §YDanube§! basin §Mregions§! belong to [Root.GetName]"
@@ -521,7 +521,7 @@ EDG_decision_Donaucharta_title:0 "Revise the 'Danube Charter'"
 EDG_decision_Donaucharta_desc:0 "The Danube flows through vast territories. By integrating the numerous lands along the Danube region and revising a charter to govern it, we can reap substantial benefits."
 EDG_decision_Donaucharta_province_modifier:0 "Danube Charter"
 
-EDG_decision_form_Donaureich_title:0 "Establish the Danube Confederation"
+EDG_decision_form_Donaureich_title:0 "@H06 Establish the Danube Confederation"
 EDG_decision_form_Donaureich_desc:0 "The Danube flows through extensive lands, connecting our many kingdoms and territories, becoming a symbol of the nation. All states shall unite under the name of the Danube Confederation."
 
 
@@ -534,36 +534,36 @@ EDG_HAB_mission_Herzog_von_Schwaben_decision_title:0 "@HAB Crowned as Duke of Sw
 EDG_HAB_mission_Herzog_von_Schwaben_decision_desc:0 "We have already become the most powerful prince in Swabia, and outsiders refer to us as the Duke of Swabia. Now is the time to reclaim the inheritance of the Hohenstaufen family."
 EDG_HAB_mission_Herzog_von_Schwaben_decision_trigger_tt:0 "All §YSwabian§! culture subjects have liberty desire below §M1%§!."
 
-EDG_HAB_Freisetzung_Schwaben_decision_title:0 "@HAB Release the Duchy of Swabia"
+EDG_HAB_Freisetzung_Schwaben_decision_title:0 "@HAB Release the Duchy of @SWASwabia"
 EDG_HAB_Freisetzung_Schwaben_decision_desc:0 "The Habsburg Monarchy has always possessed numerous solutions for achieving effective control over its territories. We can implement control through various means."
 
-EDG_HAB_Freisetzung_Bavaria_decision_title:0 "@HAB Release the Duchy of Bavaria"
+EDG_HAB_Freisetzung_Bavaria_decision_title:0 "@HAB Release the Duchy of @BAVBavaria"
 EDG_HAB_Freisetzung_Bavaria_decision_desc:0 "The Habsburg Monarchy has always possessed numerous solutions for achieving effective control over its territories. We can implement control through various means."
 
-EDG_HAB_Freisetzung_West_Slavic_decision_title:0 "@HAB Release the West Slavic Empire"
+EDG_HAB_Freisetzung_West_Slavic_decision_title:0 "@HAB Release the @WSFWest Slavic Empire"
 EDG_HAB_Freisetzung_West_Slavic_decision_desc:0 "The Habsburg Monarchy has always possessed numerous solutions for achieving effective control over its territories. We can implement control through various means."
 
-EDG_HAB_Freisetzung_Yugoslavia_decision_title:0 "@HAB Release the Yugoslav Empire"
+EDG_HAB_Freisetzung_Yugoslavia_decision_title:0 "@HAB Release the @NSFYugoslav Empire"
 EDG_HAB_Freisetzung_Yugoslavia_decision_desc:0 "The Habsburg Monarchy has always possessed numerous solutions for achieving effective control over its territories. We can implement control through various means."
 
 EDG_Depose_pope_decision_title:0 "Depose the Pope"
 EDG_Depose_pope_decision_desc:0 "The current Pope does not align with our will. As the permanent protector of the Papacy, we can choose to depose the reigning Pope."
 
-EDG_HRE_decision_Imperial_Inquisition_title:0 "Request the Emperor's Aid in Resolving Heresy"
+EDG_HRE_decision_Imperial_Inquisition_title:0 "£icon_EDG_icon_hre_emperor£ Request the Emperor's Aid in Resolving Heresy"
 EDG_HRE_decision_Imperial_Inquisition_desc:0 "The heresy issue within our country is too severe. We must request the Emperor's assistance to resolve it."
 
 EDG_Changing_the_Type_of_Elector_decision_HAB_title:0 "@HAB Change the Subject Type of Electors"
 EDG_Changing_the_Type_of_Elector_decision_HAB_desc:0 "If we have illegal elector subjects, we can legalize the vassal relationship by changing their subject type."
 
 EDG_Obtain_support_from_Hungarian_nobles_decision_HAB_tt:0 "All eligible provinces will grant us §Gyearly production income§! for §M10§! years and §M250§! manpower."
-EDG_Obtain_support_from_Hungarian_nobles_decision_HAB_title:0 "@HAB Secure Support from Hungarian Nobles"
+EDG_Obtain_support_from_Hungarian_nobles_decision_HAB_title:0 "@HAB Secure Support from @HUNHungarian Nobles"
 EDG_Obtain_support_from_Hungarian_nobles_decision_HAB_desc:0 "The Hungarian nobles are our steadfast supporters. We can solicit resources from them."
 
 EDG_HAB_decision_austria_proper_manufactory_title:0 "@HAB Industrialize Austria Proper"
 EDG_HAB_decision_inner_austria_manufactory_title:0 "@HAB Industrialize Inner Austria"
 EDG_HAB_decision_tirol_manufactory_title:0 "@HAB Industrialize Tyrol"
 
-EDG_claim_H02_decision_HAB_title:0 "@HAB Claim the Margraviate of Austria"
+EDG_claim_H02_decision_HAB_title:0 "@HAB Claim the Margraviate of @H01Austria"
 EDG_claim_H02_decision_HAB_desc:0 "We are the rightful heirs to the Margraviate of Austria. It is only fitting that we claim its title."
 
 
@@ -574,7 +574,7 @@ EDG_MRK_decision_move_capital_to_361_title:0 "@MGB Relocate Capital to Cairo"
 EDG_MRK_decision_move_capital_to_410_title:0 "@MGB Relocate Capital to Baghdad"
 EDG_MRK_decision_move_capital_to_382_title:0 "@MGB Relocate Capital to Damascus"
 EDG_MRK_decision_move_capital_to_341_title:0 "@MGB Relocate Capital to Tunis"
-EDG_MRK_decision_vassalizeIFZ_title:0 "@MGB Release the Emirate of Ifriqiya"
+EDG_MRK_decision_vassalizeIFZ_title:0 "@MGB Release the Emirate of @IFZIfriqiya"
 
 EDG_MRK_decision_move_capital_to_225_enable_flag_tt:0 "Unlock the decision §YRelocate Capital to Córdoba§!"
 EDG_MRK_decision_move_capital_to_361_enable_flag_tt:0 "Unlock the decision §YRelocate Capital to Cairo§!"
@@ -594,10 +594,10 @@ EDG_CN_Frontier_Command_D03_decision_title:0 "Establish the Heishui Protectorate
 EDG_CN_Frontier_Command_D03_decision_desc:0 "The Protectorate was a military institution established by Central Plains dynasties to oversee border ethnic groups. The Protector-General's duties were to 'pacify the various tribes and pacify foreign invaders,' encompassing all matters concerning 'appeasement, campaigns, rewarding merit, and punishing offenses' towards neighboring peoples. Its emergence was an objective necessity driven by the development of ethnic relations in the frontier regions during the early Tang dynasty. Many tribes voluntarily submitted from the Wude period onward."
 
 #Bulgaria
-EDG_BUL_decision_declare_war_to_MHM_title:0 "Declare War on Rumelia"
-EDG_MISSION_BUL_3_3_a_decision_title:0 "Liberate the Kingdom of Thessalonika"
-EDG_MISSION_BUL_3_3_b_decision_title:0 "Liberate the Kingdom of Nicaea"
-EDG_MISSION_BUL_4_2_decision_title:0 "Demand Turtucaia"
+EDG_BUL_decision_declare_war_to_MHM_title@BUL Declare War on §YRumelia§!"
+EDG_MISSION_BUL_3_3_a_decision_title:0 "@BUL Liberate the Kingdom of §YThessalonika§!"
+EDG_MISSION_BUL_3_3_b_decision_title:0 "@BUL Liberate the Kingdom of §YNicaea§!"
+EDG_MISSION_BUL_4_2_decision_title:0 "@BUL Demand Turtucaia"
 
 EDG_BUL_decision_declare_war_to_MHM_desc:0 "The accursed spawn of the Ottoman Empire have long controlled the lands on both sides of the Aegean Sea. Now, as the legitimate successor to the Roman Empire, we must drive them out!"
 EDG_MISSION_BUL_3_3_a_decision_desc:0 "The Kingdom of Thessalonika has long been under the control of the Ottoman dynasty in Rumelia. It is our duty to liberate the empire's territory from the hands of the Turks."
@@ -714,7 +714,7 @@ EDG_MLO_decision_Concentration_development_desc:0 "We shall relocate the populat
 
 #France
 
-EDG_FRA_decision_control_SPA_title:0 "Secure Spain"
+EDG_FRA_decision_control_SPA_title:0 "@FRA£dip£ Secure Spain"
 EDG_FRA_decision_control_SPA_desc:0 "The monarch of all France has finally secured Spain through diplomatic means. Now we must consolidate our rule over Spain!"
 EDG_the_decision_could_check_only_once_tt:0 "§YThis decision can only be used once.§!"
 EDG_FRA_decision_control_SPA_flag_tt:0 "We will transform eligible subjects with capitals in §YIberia§! into §YContinental Allies§!. Continental Allies do not occupy diplomatic relations and have minimal liberty desire from development."
@@ -731,7 +731,7 @@ EDG_FRA_Autonomous_appointment_of_cardinal_bishops_decision_desc:0 "Due to our a
 EDG_FRA_Autonomous_appointment_of_cardinal_bishops_enable_flag_tt:0 "Unlock decision §YAutonomous Appointment of Cardinals§!\nThis decision allows us to spend §GPapal Influence§! to acquire cardinals."
 
 EDG_Frankish_nation_title:0 "@FRK Re-establish the Frankish Empire"
-EDG_Frankish_nation_desc:0 "After the death of King Louis V of West Francia in 840, his son Lothair became the sole ruler. However, in 843, his three sons decided to partition the Frankish Empire into three parts through the Treaty of Verdun. The empire was further subdivided multiple times by the Treaty of Prüm in 855, the Treaty of Meerssen in 870, and the Treaty of Ribemont in 880. Thereafter, the Frankish Empire was never reunited. The different parts of the empire developed distinct customs, cultures, and languages, evolving into independent states. For a time, the divided realms were still referred to as East Francia, Middle Francia, and West Francia, but these designations faded away about a century later as the Carolingian dynasty declined. Only the western region of 'France' continued to use the Frankish name, while East Francia evolved into the Holy Roman Empire, maintaining the tradition of the Roman Emperor."
+EDG_Frankish_nation_desc:0 "After the death of King Louis V of West Francia in 840, his son Lothair became the sole ruler. However, in 843, his three sons decided to partition the Frankish Empire into three parts through the Treaty of Verdun. The empire was further subdivided multiple times by the Treaty of Prüm in 855, the Treaty of Meerssen in 870, and the Treaty of Ribemont in 880. Thereafter, the Frankish Empire was never reunited. The different parts of the empire developed distinct customs, cultures, and languages, evolving into independent states. For a time, the divided realms were still referred to as East Francia, Middle Francia, and West Francia, but after about a century, as the Carolingian dynasty gradually declined, only the western Kingdom of France and the Kingdom of Lotharingia, successor to Middle Francia, continued to use the Frankish name, while East Francia was transformed by the Germans into the Holy Roman Empire."
 
 EDG_FRA_decision_0_title:0 "@FRA£adm£ Dissolve the League of the Public Weal"
 EDG_FRA_decision_0_desc:0 "The League of the Public Weal has constrained us for too long. We must dissolve it and strengthen our centralization."
@@ -791,25 +791,25 @@ EDG_FRA_decision_national_army_7_desc:0 "During the reign of Louis XIV, France p
 EDG_FRA_decision_national_boundaries_1_1_modifier_tt:0 "All provinces located in the §YFrench§! region bordering the §MGerman§! region will receive the following modifier:"
 EDG_FRA_decision_national_boundaries_1_2_modifier_tt:0 "All provinces located in the §YFrench§! region bordering the §MLow Countries§! region will receive the following modifier:"
 EDG_FRA_decision_national_boundaries_1_3_modifier_tt:0 "All provinces located in the §YFrench§! region bordering the §MItalian§! region will receive the following modifier:"
-EDG_FRA_decision_national_boundaries_1_1_title:0 "@FRA Consolidate the Rhine Frontier: I"
+EDG_FRA_decision_national_boundaries_1_1_title:0 "@FRA£mil£ Consolidate the Rhine Frontier: I"
 EDG_FRA_decision_national_boundaries_1_1_desc:0 "The concept of 'Natural Frontiers' has slowly formed over the past century. Many believe that [Root.GetName] should, like the Roman Empire, expand its borders to the banks of great rivers and the slopes of mighty mountains to better defend our homeland. However, the definition of 'Natural Frontiers' has never been clearly defined. In [Root.GetName], many insightful individuals believe that the country's boundaries should be marked by natural landmarks. As Richelieu wrote in his 'Political Testament': 'My objective in governance is: to restore to Gaul the frontiers that nature has designated for it, ... to place France in Gaul's position, to establish a new Gaul in all the places that once belonged to ancient Gaul.' We shall reach the four corners of the horizon: the corner of the Rhine, the corner of the sea, the corner of the Pyrenees, and the corner of the Alps. Only by establishing these as [Root.GetName]'s borders can we keep enemies far from our gates, prevent invaders from breaching French boundaries, and protect our great motherland."
-EDG_FRA_decision_national_boundaries_1_2_title:0 "@FRA Consolidate the Leie Frontier: I"
+EDG_FRA_decision_national_boundaries_1_2_title:0 "@FRA£mil£ Consolidate the Leie Frontier: I"
 EDG_FRA_decision_national_boundaries_1_2_desc:0 "The concept of 'Natural Frontiers' has slowly formed over the past century. Many believe that [Root.GetName] should, like the Roman Empire, expand its borders to the banks of great rivers and the slopes of mighty mountains to better defend our homeland. However, the definition of 'Natural Frontiers' has never been clearly defined. In [Root.GetName], many insightful individuals believe that the country's boundaries should be marked by natural landmarks. As Richelieu wrote in his 'Political Testament': 'My objective in governance is: to restore to Gaul the frontiers that nature has designated for it, ... to place France in Gaul's position, to establish a new Gaul in all the places that once belonged to ancient Gaul.' We shall reach the four corners of the horizon: the corner of the Rhine, the corner of the sea, the corner of the Pyrenees, and the corner of the Alps. Only by establishing these as [Root.GetName]'s borders can we keep enemies far from our gates, prevent invaders from breaching French boundaries, and protect our great motherland."
-EDG_FRA_decision_national_boundaries_1_3_title:0 "@FRA Consolidate the Alpine Frontier: I"
+EDG_FRA_decision_national_boundaries_1_3_title:0 "@FRA£mil£ Consolidate the Alpine Frontier: I"
 EDG_FRA_decision_national_boundaries_1_3_desc:0 "The concept of 'Natural Frontiers' has slowly formed over the past century. Many believe that [Root.GetName] should, like the Roman Empire, expand its borders to the banks of great rivers and the slopes of mighty mountains to better defend our homeland. However, the definition of 'Natural Frontiers' has never been clearly defined. In [Root.GetName], many insightful individuals believe that the country's boundaries should be marked by natural landmarks. As Richelieu wrote in his 'Political Testament': 'My objective in governance is: to restore to Gaul the frontiers that nature has designated for it, ... to place France in Gaul's position, to establish a new Gaul in all the places that once belonged to ancient Gaul.' We shall reach the four corners of the horizon: the corner of the Rhine, the corner of the sea, the corner of the Pyrenees, and the corner of the Alps. Only by establishing these as [Root.GetName]'s borders can we keep enemies far from our gates, prevent invaders from breaching French boundaries, and protect our great motherland."
 
-EDG_FRA_decision_national_boundaries_2_1_title:0 "@FRA Consolidate the Rhine Frontier: II"
+EDG_FRA_decision_national_boundaries_2_1_title:0 "@FRA£mil£ Consolidate the Rhine Frontier: II"
 EDG_FRA_decision_national_boundaries_2_1_desc:0 "The concept of 'Natural Frontiers' has slowly formed over the past century. Many believe that [Root.GetName] should, like the Roman Empire, expand its borders to the banks of great rivers and the slopes of mighty mountains to better defend our homeland. However, the definition of 'Natural Frontiers' has never been clearly defined. In [Root.GetName], many insightful individuals believe that the country's boundaries should be marked by natural landmarks. As Richelieu wrote in his 'Political Testament': 'My objective in governance is: to restore to Gaul the frontiers that nature has designated for it, ... to place France in Gaul's position, to establish a new Gaul in all the places that once belonged to ancient Gaul.' We shall reach the four corners of the horizon: the corner of the Rhine, the corner of the sea, the corner of the Pyrenees, and the corner of the Alps. Only by establishing these as [Root.GetName]'s borders can we keep enemies far from our gates, prevent invaders from breaching French boundaries, and protect our great motherland."
-EDG_FRA_decision_national_boundaries_2_2_title:0 "@FRA Consolidate the Leie Frontier: II"
+EDG_FRA_decision_national_boundaries_2_2_title:0 "@FRA£mil£ Consolidate the Leie Frontier: II"
 EDG_FRA_decision_national_boundaries_2_2_desc:0 "The concept of 'Natural Frontiers' has slowly formed over the past century. Many believe that [Root.GetName] should, like the Roman Empire, expand its borders to the banks of great rivers and the slopes of mighty mountains to better defend our homeland. However, the definition of 'Natural Frontiers' has never been clearly defined. In [Root.GetName], many insightful individuals believe that the country's boundaries should be marked by natural landmarks. As Richelieu wrote in his 'Political Testament': 'My objective in governance is: to restore to Gaul the frontiers that nature has designated for it, ... to place France in Gaul's position, to establish a new Gaul in all the places that once belonged to ancient Gaul.' We shall reach the four corners of the horizon: the corner of the Rhine, the corner of the sea, the corner of the Pyrenees, and the corner of the Alps. Only by establishing these as [Root.GetName]'s borders can we keep enemies far from our gates, prevent invaders from breaching French boundaries, and protect our great motherland."
-EDG_FRA_decision_national_boundaries_2_3_title:0 "@FRA Consolidate the Alpine Frontier: II"
+EDG_FRA_decision_national_boundaries_2_3_title:0 "@FRA£mil£ Consolidate the Alpine Frontier: II"
 EDG_FRA_decision_national_boundaries_2_3_desc:0 "The concept of 'Natural Frontiers' has slowly formed over the past century. Many believe that [Root.GetName] should, like the Roman Empire, expand its borders to the banks of great rivers and the slopes of mighty mountains to better defend our homeland. However, the definition of 'Natural Frontiers' has never been clearly defined. In [Root.GetName], many insightful individuals believe that the country's boundaries should be marked by natural landmarks. As Richelieu wrote in his 'Political Testament': 'My objective in governance is: to restore to Gaul the frontiers that nature has designated for it, ... to place France in Gaul's position, to establish a new Gaul in all the places that once belonged to ancient Gaul.' We shall reach the four corners of the horizon: the corner of the Rhine, the corner of the sea, the corner of the Pyrenees, and the corner of the Alps. Only by establishing these as [Root.GetName]'s borders can we keep enemies far from our gates, prevent invaders from breaching French boundaries, and protect our great motherland."
 
-EDG_FRA_decision_national_boundaries_3_1_title:0 "@FRA Consolidate the Rhine Frontier: III"
+EDG_FRA_decision_national_boundaries_3_1_title:0 "@FRA£mil£ Consolidate the Rhine Frontier: III"
 EDG_FRA_decision_national_boundaries_3_1_desc:0 "The concept of 'Natural Frontiers' has slowly formed over the past century. Many believe that [Root.GetName] should, like the Roman Empire, expand its borders to the banks of great rivers and the slopes of mighty mountains to better defend our homeland. However, the definition of 'Natural Frontiers' has never been clearly defined. In [Root.GetName], many insightful individuals believe that the country's boundaries should be marked by natural landmarks. As Richelieu wrote in his 'Political Testament': 'My objective in governance is: to restore to Gaul the frontiers that nature has designated for it, ... to place France in Gaul's position, to establish a new Gaul in all the places that once belonged to ancient Gaul.' We shall reach the four corners of the horizon: the corner of the Rhine, the corner of the sea, the corner of the Pyrenees, and the corner of the Alps. Only by establishing these as [Root.GetName]'s borders can we keep enemies far from our gates, prevent invaders from breaching French boundaries, and protect our great motherland."
-EDG_FRA_decision_national_boundaries_3_2_title:0 "@FRA Consolidate the Leie Frontier: III"
+EDG_FRA_decision_national_boundaries_3_2_title:0 "@FRA£mil£ Consolidate the Leie Frontier: III"
 EDG_FRA_decision_national_boundaries_3_2_desc:0 "The concept of 'Natural Frontiers' has slowly formed over the past century. Many believe that [Root.GetName] should, like the Roman Empire, expand its borders to the banks of great rivers and the slopes of mighty mountains to better defend our homeland. However, the definition of 'Natural Frontiers' has never been clearly defined. In [Root.GetName], many insightful individuals believe that the country's boundaries should be marked by natural landmarks. As Richelieu wrote in his 'Political Testament': 'My objective in governance is: to restore to Gaul the frontiers that nature has designated for it, ... to place France in Gaul's position, to establish a new Gaul in all the places that once belonged to ancient Gaul.' We shall reach the four corners of the horizon: the corner of the Rhine, the corner of the sea, the corner of the Pyrenees, and the corner of the Alps. Only by establishing these as [Root.GetName]'s borders can we keep enemies far from our gates, prevent invaders from breaching French boundaries, and protect our great motherland."
-EDG_FRA_decision_national_boundaries_3_3_title:0 "@FRA Consolidate the Alpine Frontier: III"
+EDG_FRA_decision_national_boundaries_3_3_title:0 "@FRA£mil£ Consolidate the Alpine Frontier: III"
 EDG_FRA_decision_national_boundaries_3_3_desc:0 "The concept of 'Natural Frontiers' has slowly formed over the past century. Many believe that [Root.GetName] should, like the Roman Empire, expand its borders to the banks of great rivers and the slopes of mighty mountains to better defend our homeland. However, the definition of 'Natural Frontiers' has never been clearly defined. In [Root.GetName], many insightful individuals believe that the country's boundaries should be marked by natural landmarks. As Richelieu wrote in his 'Political Testament': 'My objective in governance is: to restore to Gaul the frontiers that nature has designated for it, ... to place France in Gaul's position, to establish a new Gaul in all the places that once belonged to ancient Gaul.' We shall reach the four corners of the horizon: the corner of the Rhine, the corner of the sea, the corner of the Pyrenees, and the corner of the Alps. Only by establishing these as [Root.GetName]'s borders can we keep enemies far from our gates, prevent invaders from breaching French boundaries, and protect our great motherland."
 
 
@@ -1000,10 +1000,10 @@ EDG_PER_war_decision_restore_PER_Shahanshah_target_desc:0 "The Shahanshah system
 
 
 #Piedmont
-EDG_mission_PIT_1_2_decision_title:0 "@AEL Seek Military Aid from Arles"
+EDG_mission_PIT_1_2_decision_title:0 "@PIT Seek Military Aid from @AELArles"
 EDG_mission_PIT_1_2_decision_desc:0 "The war situation around us is complex and varied. As a Cathar nation, we stand isolated on European soil. Perhaps we should seek military aid from Arles, hoping the royal court can help us break free from our military predicament."
 
-EDG_mission_PIT_roma_capital_decision_title:0 "Relocate Capital to Rome"
+EDG_mission_PIT_roma_capital_decision_title:0 "@PIT Relocate Capital to Rome"
 EDG_mission_PIT_roma_capital_decision_desc:0 "Rome has long been the political, economic, and religious center of Italy. Now that we are the masters of Rome, we should move our capital to this Eternal City."
 
 EDG_mission_PIT_reform_decision_1_title:0 "@PIT Government Reform: Reform Parliamentary Institutions"
@@ -1198,7 +1198,7 @@ EDG_FYM_vassal_decision_M23_desc:0 "We shall establish a Province locally to red
 EDG_FYM_vassal_decision_M24_desc:0 "We shall establish a Province locally to reduce the administrative burden on the central government."
 EDG_FYM_vassal_decision_M25_desc:0 "We shall establish a Province locally to reduce the administrative burden on the central government."
 
-# EDG_FYM_youtai_decision_title:0 "@FYM Purge the Jews"
+# EDG_FYM_youtai_decision_title:0 "@FYM£mil£ Purge the Jews"
 # EDG_FYM_youtai_decision_desc:0 "The Jews have poisoned us for too long! We must resolve this issue."
 
 EDG_FYM_diplomatic_upkeep_decision_1_title:0 "@FYM£dip£ Tributary System: Reestablish the Wali System"
@@ -1225,8 +1225,8 @@ EDG_FYM_navy_reform_decision_1_desc:0 "We will conduct a series of naval reforms
 EDG_FYM_navy_reform_decision_2_desc:0 "We will conduct a series of naval reforms to strengthen our maritime power."
 EDG_FYM_navy_reform_decision_3_desc:0 "We will conduct a series of naval reforms to strengthen our maritime power."
 
-EDG_mission_FYM_cio_captial_decision_title:0 "@FYM Relocate Capital to Cairo"
-EDG_mission_FYM_363_captial_decision_title:0 "@FYM Relocate Capital to Dimyat-Mukarramah"
+EDG_mission_FYM_cio_captial_decision_title:0 "@FYM£adm£ Relocate Capital to Cairo"
+EDG_mission_FYM_363_captial_decision_title:0 "@FYM£adm£ Relocate Capital to Dimyat-Mukarramah"
 EDG_mission_FYM_caliph_war_captial_return_decision_title:0 "Return to the Old Capital"
 EDG_FYM_disaster_mission_4_1_decision_1_title:0 "@FMY Enthrone a Caliph"
 EDG_FYM_disaster_mission_4_1_decision_2_title:0 "@FMY Bestow Emir Titles"
@@ -1402,8 +1402,8 @@ EDG_TUR_Regional_development_decision_hidden_flag_tt_no:0 "We have already §Mhi
 EDG_TUR_Regional_development_decision_hidden_title:0 "@TUR£dip£ §GShow§!/§MHide§! Ottoman Urbanization Decisions"
 EDG_TUR_Regional_development_decision_hidden_desc:0 "We will use this decision to show or hide the various decisions for Ottoman urbanization."
 
-EDG_TUR_Regional_development_decision_hudavendigar_area_title:0 "@TUR Ottoman Urbanization: Nicaea"
-EDG_TUR_Regional_development_decision_aydin_area_title:0 "@TUR Ottoman Urbanization: Ionia"
+EDG_TUR_Regional_development_decision_hudavendigar_area_title:0 "@TUR Ottoman Urbanization: Hudavendigar"
+EDG_TUR_Regional_development_decision_aydin_area_title:0 "@TUR Ottoman Urbanization: Aydin"
 EDG_TUR_Regional_development_decision_karaman_area_title:0 "@TUR Ottoman Urbanization: Karaman"
 EDG_TUR_Regional_development_decision_rum_area_title:0 "@TUR Ottoman Urbanization: Rum"
 EDG_TUR_Regional_development_decision_kastamonu_area_title:0 "@TUR Ottoman Urbanization: Kastamonu"
@@ -1591,10 +1591,10 @@ EDG_LOT_vassal_decision_hidden_desc:0 "You can use this decision to determine wh
 EDG_LOT_vassal_decision_hidden_flag_tt_yes:0 "We have already §Gshown§! a series of decisions for establishing subjects"
 EDG_LOT_vassal_decision_hidden_flag_tt_no:0 "We have already §Mhidden§! a series of decisions for establishing subjects"
 
-EDG_mission_LOT_1_26_flag_decision_title:0 "Fund Applied Sciences"
+EDG_mission_LOT_1_26_flag_decision_title:0 "@LOT£adm£ Fund Applied Sciences"
 EDG_mission_LOT_1_26_flag_decision_desc:0 "We should fund the development of applied sciences, which will aid the progress of our nation's technology and ideas."
 
-EDG_HRE_decision_duonaoxuehui_title:0 "Danube Society"
+EDG_HRE_decision_duonaoxuehui_title:0 "£icon_EDG_icon_hre_emperor£ Danube Society"
 EDG_HRE_decision_duonaoxuehui_desc:0 "We will fund the Danube Society."
 EDG_HRE_decision_duonaoxuehui_modifier:0 "Fund the Danube Society"
 
@@ -1608,17 +1608,20 @@ EDG_disable_city_picture_flag_clr_tt:0 "We have currently §Genabled§! province
 EDG_LOT_culture_decision_hidden_flag_tt_yes:0 "We have already §Genabled§! the periodic culture assimilation function"
 EDG_LOT_culture_decision_hidden_flag_tt_no:0 "We have already §Mdisabled§! the periodic culture assimilation function"
 
-EDG_mission_LOT_core_German_decision_title:0 "Establish Cores in §YGermany§!"
-EDG_mission_LOT_core_Italian_decision_title:0 "Establish Cores in §YItaly§!"
+EDG_mission_LOT_core_German_decision_title:0 "@LOT£adm£ Establish Cores in §YGermany§!"
+EDG_mission_LOT_core_Italian_decision_title:0 "@LOT£adm£ Establish Cores in §YItaly§!"
 
 EDG_mission_LOT_core_German_decision_tt:0 "We will establish a core in a random province owned by §Mour subjects§! in §YGermany§!.\nThis means we have established more effective rule over the area; they will not §Rrebel via 'Great Lament'§! against us."
 EDG_mission_LOT_core_Italian_decision_tt:0 "We will establish a core in a random province owned by §Mour subjects§! in §YItaly§!.\nThis means we have established more effective rule over the area; they will not §Rrebel via 'Great Lament'§! against us."
 
-EDG_mission_LOT_2_26_flag_decision_title:0 "Host a Masquerade Ball"
+EDG_mission_LOT_2_26_flag_decision_title:0 "@LOT£adm£ Host a Masquerade Ball"
 EDG_mission_LOT_2_26_flag_decision_desc:0 "You shall not know who I am."
 
 EDG_LOT_culture_decision_hidden_title:0 "@LOT£dip£ §GEnable§!/§MDisable§! Cultural Assimilation"
 EDG_LOT_culture_decision_hidden_desc:0 "We can decide for ourselves whether to proceed with cultural assimilation."
 
-EDG_mission_LOT_move_captial_to_1878_decision_title:0 "@LOT Move Capital to Aachen"
+EDG_mission_LOT_move_captial_to_1878_decision_title:0 "@LOT£adm£ Move Capital to Aachen"
 EDG_mission_LOT_move_captial_to_1878_decision_desc:0 "We will return to Charlemagne's imperial capital."
+
+EDG_DEBUG_decision_city_picture_title:0 "§GEnable§!/§MDisable§! Province City Pictures"
+EDG_DEBUG_decision_city_picture_desc:0 "In response to player requests, this mod adds exclusive city images to many famous cities. To reduce performance impact, these are merely images overlayed on the terrain rather than creating new terrain types. This means that hovering the mouse over the terrain image will not show terrain modifiers. However, you can open the 'Terrain Map' or hover over the development cost increase to view the local terrain, or use this decision to remove the images. Please refrain from further inquiries about why terrain modifiers cannot be seen."
