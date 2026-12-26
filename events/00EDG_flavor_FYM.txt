@@ -3053,7 +3053,7 @@ country_event = {#$YEAR$年税法
 		name = "EDG_flavor_FYM.227.bb"
     add_stability_or_adm_power = yes
 	}
-  hidden_effect = {
+  after = {
     country_event = { id = EDG_flavor_FYM.233 days = 3600 random = 1000 }
   }
 }

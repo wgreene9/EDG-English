@@ -1,214 +1,551 @@
 ﻿l_english:
-EDG_BOH_mission_1_3_title:0 "Pacify the Nobility"
-EDG_BOH_mission_1_3_desc:0 ""
-EDG_BOH_Sigismund_live.tt:0 "§YSigismund Has Not Yet Passed§!"
+ EDG_BOH_mission_1_3_title:0 "Pacify the Nobility"
+ EDG_BOH_mission_1_3_desc:0 "Years of campaigning and religious schism have long since sown disloyalty in the hearts of the lords of Bohemia, who covet the masterless estates of the Church even as they brace themselves against a reckoning with the crown. If the old Emperor's last years are to be steady ones, the nobles must be offered compromises and promises enough to draw their wavering swords back to the side of Prague."
+ EDG_BOH_Sigismund_live.tt:0 "§YSigismund has not yet passed away§!"
+
+ EDG_BOH_mission_2_2_title:0 "War's Aftermath"
+ EDG_BOH_mission_2_2_desc:0 "The long Hussite Wars have drained the kingdom's treasury, and left upon the scorched earth countless able-bodied men whose hands should have held the plough. Rather than go on feeding a vast standing army that the coffers can no longer bear, better to sheathe the sword for a while, send the surplus soldiers home to till the land, reopen the trade routes, and store up some breathing space against the turmoil to come."
+
+ EDG_BOH_mission_3_1_title:0 "Empire's Twilight"
+ EDG_BOH_mission_3_1_desc:0 "The crown of the House of Luxembourg still rests upon Sigismund's head, yet beyond Prague Castle the order of the old Empire is flaking away piece by piece. The ancient grudge between heresy and orthodoxy has never truly died, and the princes wait only for the moment when the old Emperor closes his eyes. While the imperial name still commands some awe, it must be shown once more to every quarter who is master of Bohemia and of the Empire."
+
+ EDG_BOH_mission_3_3_title:0 "Final Preparations"
+ EDG_BOH_mission_3_3_desc:0 "Sigismund knows better than anyone that few days are left to him. Once the throne stands empty, neighbouring Meissen and the states attached to the crown may each go over to the enemy in a single night. While the seal of the Empire is still in his grasp, the last few rivets must be driven home for what comes after him, by diplomacy and by alliance."
+ EDG_BOH_mission_3_3.mei.tt:0 "If @MEI§Y[MEI.GetName]§! has at least §Y190§! opinion of us"
+ EDG_BOH_mission_3_3.mei.keep.tt:0 "@MEI§Y[MEI.GetName]§! will §Ynot become independent§! after §YSigismund's Demise§!"
+ EDG_BOH_mission_3_3.h07.tt:0 "If @H07§Y[H07.GetName]§! has at least §Y190§! opinion of us"
+ EDG_BOH_mission_3_3.h07.keep.tt:0 "@H07§Y[H07.GetName]§! will §Ynot become independent§! after §YSigismund's Demise§!"
+ EDG_BOH_mission_3_3.dip.tt:0 "If we have at least §Y4§! §TDiplomatic Reputation§!"
+
+ EDG_BOH_mission_3_4_title:0 "Last Rites"
+ EDG_BOH_mission_3_4_desc:0 "The bells toll slowly over Saint Vitus Cathedral. The old Emperor has not, after all, outlived this long winter. As the priest finishes the final line of his prayer, the chain that held Central Europe in its delicate balance snaps with a sound. The old age has rung down its curtain, and Bohemia must go alone to meet the judgement of chalice and flame."
+ EDG_BOH_mission_3_4.effect.tt:0 "§RA storm is brewing...§!"
+
+ EDG_BOH_mission_4_2_title:0 "Hussite Embers"
+ EDG_BOH_mission_4_2_desc:0 "Though the open flames of war have for the moment died down, burnt-out villages and deserted mines can still be seen everywhere from the foot of the Ore Mountains to the heart of Bohemia. Beneath those seemingly quiet ashes, the lingering warmth of chalice and hammer still beats in the dark. Only by clearing the ruins and restoring the people's livelihood without delay can the crown hope not to be the first to topple in the next storm."
+
+ EDG_BOH_mission_5_5_title:0 "Stabilize the Realm"
+ EDG_BOH_mission_5_5_desc:0 "Rumour runs through every street and alley, and everyone whispers of who shall wear the crown hereafter. For a kingdom where dark currents run so deep, armed force alone is far from enough. Only with a legitimacy beyond reproach and a steady government to calm the hearts of the people can this tottering edifice be propped up until the last moment, when it must pass into other hands."
+ EDG_BOH_mission_5_5.effect.tt:0 "§YSigismund's Demise§! no longer reduces §YStability§!"
+
+ EDG_BOH_mission_hussites_1_1_title:0 "Seize the Cities"
+ EDG_BOH_mission_hussites_1_1_desc:0 "Only when the bell towers of the towns and the parishes of the countryside have all given their hearts to the chalice will the decrees of Prague truly take effect. Having healed the wounds of civil war and filled the deserted farmsteads once more, a Bohemia now firm upon its feet has already turned its gaze north, to the German states on the banks of the Elbe and the Oder."
+ EDG_BOH_mission_hussites_1_1.effect.tt:0 "All provinces that §Ymeet the mission requirements§! gain the following modifier and effects"
+
+ EDG_BOH_mission_hussites_1_2_title:0 "West Slavic Frontier"
+ EDG_BOH_mission_hussites_1_2_desc:0 "Look east along the northern foot of the Carpathians, and there the states of Poland, West Slavs of the same blood, are sinking into the mire of disintegration. Whether by gathering up the scattered lands with blood and iron, or by winning over the nobles of Kraków with treaty and renown, Bohemia must become the master of the new order in Eastern Europe."
+ EDG_BOH_mission_hussites_1_2.conquer.tt:0 "If the mission is completed by §Rconquering provinces§!"
+ EDG_BOH_mission_hussites_1_2.modifier.tt:0 "All provinces that §Ymeet the mission requirements§! gain the following modifier"
+ EDG_BOH_mission_hussites_1_2.ler.tt:0 "If the mission is completed by §Rdiplomatic means§!"
+
+ EDG_BOH_mission_hussites_1_3_title:0 "From Kraków"
+ EDG_BOH_mission_hussites_1_3_desc:0 "The bells of Wawel Castle once bore witness to the glory of the Piast dynasty, and now they greet a new master beneath the banner of the chalice. Whether we raise up upon Polish soil an order of holy knights bearing the Sword of Hus, or bring the basin of the Vistula directly into the domains of the crown, the vast plains of Ruthenia to the east are now close at hand."
+ EDG_BOH_mission_hussites_1_3.ler.tt:0 "If @LER§Y[LER.GetName]§! is our §Ysubject§!"
+ EDG_BOH_mission_hussites_1_3.cede.tt:0 "§TCede§! all provinces under our rule in the §YPoland§! region, except those in §YSilesia§!, to @LER§Y[LER.GetName]§!"
+
+ EDG_BOH_mission_hussites_1_7_title:0 "Gunpowder Supply"
+ EDG_BOH_mission_hussites_1_7_desc:0 "From the refining of saltpetre to the mixing of black powder, behind every volley lie tons upon tons of material. By drawing upon our reserves of men and money to raise in the capital the first artillery corps that answers to the crown itself, and by enlarging the gun workshops, we ensure that the battle lines of Bohemia shall never again hang upon the mood of foreign arms merchants."
+ EDG_BOH_mission_hussites_1_7.effect.tt:0 "When the §RMilitary Resources Reserve§! reaches its §Ymaximum§!, it provides:\n§G+50%§! Land Fire Damage\n\nUnlocks the ability to build the §YCannon Foundry§!"
+
+ EDG_BOH_mission_hussites_1_8_title:0 "Cannon Founding" # Cannon Founding Industry
+ EDG_BOH_mission_hussites_1_8_desc:0 "A few scattered smithies cannot sustain the losses of great battles in the field. As three full-scale cannon foundries light their fires one after another in the heart of the kingdom, bronze and cast iron are turned in the furnace into barrels of a standard pattern. Once cannon founding has become an established industry, the thunder of Bohemia will never fall silent."
+ EDG_BOH_mission_hussites_1_8.effect.tt:0 "Up to §Y3§! provinces that meet the §Ymission requirements§! gain the following modifier"
+
+ EDG_BOH_mission_hussites_1_10_title:0 "Handicraft Development"
+ EDG_BOH_mission_hussites_1_10_desc:0 "The harvest of the fields alone cannot fill the coffers of a mighty kingdom. As the chimneys of workshops rise one after another in towns throughout the land, scattered village craftsmen begin to flow together into a network of production on a proper scale. From pasture to workshop, Bohemia is step by step laying up the foundations of its prosperity."
+ EDG_BOH_mission_hussites_1_10.effect.tt:0 "Unlocks the ability to build the §YPasture§!"
+
+ EDG_BOH_mission_hussites_1_11_title:0 "Linen Weaving"
+ EDG_BOH_mission_hussites_1_11_desc:0 "The flax fields of Bohemia stretch farther than the eye can see, yet the craft of making cloth has never left the spinning wheels of the farmhouse. Let weavers' guilds spread through every town, and flax be woven into fine linen praised throughout Central Europe, that wealth may come rolling into Bohemia."
+ EDG_BOH_mission_hussites_1_11.effect.tt:0 "Whenever we §Yincrease§! the §Tdevelopment§! of a province under our rule whose §YTrade Good§! is §OCloth§!, that province gains an additional §G1§! §TBase Production§!"
+
+ EDG_BOH_mission_hussites_1_13_title:0 "Guild Reforms"
+ EDG_BOH_mission_hussites_1_13_desc:0 "The roar of looms and blast furnaces has long since broken through the narrow regulations of the old medieval guilds. As the industrial zones of the Czech lands and Silesia take shape, it has become imperative to abolish the rigid barriers between master and apprentice, to break up local monopolies, and to remould the old guilds into a new system of workshops that produces for the whole country."
+ EDG_BOH_mission_hussites_1_13.effect.tt:0 "Of our provinces that have a §YManufactory§! and whose Trade Good is §OCloth§! or §OGlass§!, up to §Y3§! random provinces gain §G+2§! §TBase Production§!"
+ EDG_BOH_mission_hussites_1_13.flag.tt:0 "When the §GProduction Resources Reserve§! reaches its §Ymaximum§!, it provides:\n§G-15%§! Construction Cost\n§G+10%§! Global Goods Produced Modifier"
 
-EDG_BOH_mission_2_2_title:0 "War's Aftermath"
-EDG_BOH_mission_2_2_desc:0 ""
-
-EDG_BOH_mission_3_1_title:0 "Empire's Twilight"
-EDG_BOH_mission_3_1_desc:0 ""
-
-EDG_BOH_mission_3_3_title:0 "Final Preparations"
-EDG_BOH_mission_3_3_desc:0 ""
-EDG_BOH_mission_3_3.mei.tt:0 "If @MEI§Y[MEI.GetName]§! has at least §Y190§! opinion of us"
-EDG_BOH_mission_3_3.mei.keep.tt:0 "@MEI§Y[MEI.GetName]§! will §Ynot declare independence§! after §YSigismund's Demise§!"
-EDG_BOH_mission_3_3.h07.tt:0 "If @H07§Y[H07.GetName]§! has at least §Y190§! opinion of us"
-EDG_BOH_mission_3_3.h07.keep.tt:0 "@H07§Y[H07.GetName]§! will §Ynot declare independence§! after §YSigismund's Demise§!"
-EDG_BOH_mission_3_3.dip.tt:0 "If we have at least §Y4§! §TDiplomatic Reputation§!"
-
-EDG_BOH_mission_3_4_title:0 "Last Rites"
-EDG_BOH_mission_3_4_desc:0 ""
-EDG_BOH_mission_3_4.effect.tt:0 "§RA storm is brewing...§!"
-
-EDG_BOH_mission_4_2_title:0 "Hussite Embers"
-EDG_BOH_mission_4_2_desc:0 ""
-
-EDG_BOH_mission_5_5_title:0 "Stabilize the Realm"
-EDG_BOH_mission_5_5_desc:0 ""
-EDG_BOH_mission_5_5.effect.tt:0 "§YSigismund's Demise§! no longer reduces §YStability§!"
-
-EDG_BOH_mission_hussites_1_1_title:0 "Seize the Cities"
-EDG_BOH_mission_hussites_1_1_desc:0 ""
-EDG_BOH_mission_hussites_1_1.effect.tt:0 "All provinces §Ymeeting the mission requirements§! gain the following modifiers and effects"
-
-EDG_BOH_mission_hussites_1_2_title:0 "West Slavic Frontier"
-EDG_BOH_mission_hussites_1_2_desc:0 ""
-
-EDG_BOH_mission_hussites_1_3_title:0 "From Kraków"
-EDG_BOH_mission_hussites_1_3_desc:0 ""
-
-EDG_BOH_mission_hussites_1_7_title:0 "Gunpowder Supply"
-EDG_BOH_mission_hussites_1_7_desc:0 ""
-
-EDG_BOH_mission_hussites_1_8_title:0 "Cannon Founding Industry"
-EDG_BOH_mission_hussites_1_8_desc:0 ""
-
-EDG_BOH_mission_hussites_1_10_title:0 "Handicraft Development"
-EDG_BOH_mission_hussites_1_10_desc:0 ""
-
-EDG_BOH_mission_hussites_1_11_title:0 "Linen Weaving"
-EDG_BOH_mission_hussites_1_11_desc:0 ""
-
-EDG_BOH_mission_hussites_1_13_title:0 "Guild Reforms"
-EDG_BOH_mission_hussites_1_13_desc:0 ""
-
-EDG_BOH_mission_hussites_1_15_title:0 "Administrative Adaptation"
-EDG_BOH_mission_hussites_1_15_desc:0 ""
-
-EDG_BOH_mission_hussites_2_1_title:0 "Liberate Silesia"
-EDG_BOH_mission_hussites_2_1_desc:0 ""
-EDG_BOH_mission_hussites_2_1.effect.tt:0 "Gain §Ycores§! on provinces in the §YSilesia§! region with the §YHussite§! religion"
-
-EDG_BOH_mission_hussites_2_3_title:0 "To Stargard"
-EDG_BOH_mission_hussites_2_3_desc:0 ""
-
-EDG_BOH_mission_hussites_2_4_title:0 "Light of Kralovec"
-EDG_BOH_mission_hussites_2_4_desc:0 ""
-
-EDG_BOH_mission_hussites_2_6_title:0 "Embrace the Orthodox"
-EDG_BOH_mission_hussites_2_6_desc:0 ""
-
-EDG_BOH_mission_hussites_2_8_title:0 "Arquebus Training"
-EDG_BOH_mission_hussites_2_8_desc:0 ""
-
-EDG_BOH_mission_hussites_2_9_title:0 "Field Artillery"
-EDG_BOH_mission_hussites_2_9_desc:0 ""
-
-EDG_BOH_mission_hussites_2_11_title:0 "Crystal Capital"
-EDG_BOH_mission_hussites_2_11_desc:0 ""
-
-EDG_BOH_mission_hussites_2_12_title:0 "Silesian Industrial Zone"
-EDG_BOH_mission_hussites_2_12_desc:0 ""
-
-EDG_BOH_mission_hussites_2_14_title:0 "National Narrative"
-EDG_BOH_mission_hussites_2_14_desc:0 ""
-
-EDG_BOH_mission_hussites_3_1_title:0 "War Returns"
-EDG_BOH_mission_hussites_3_1_desc:0 ""
-
-EDG_BOH_mission_hussites_3_4_title:0 "Point of Divergence"
-EDG_BOH_mission_hussites_3_4_desc:0 ""
-EDG_BOH_mission_hussites_3_4.trigger.tt:0 "The §YTaborites§! Have Been Revived"
-
-EDG_BOH_mission_hussites_3_5_title:0 "Council of Reconciliation"
-EDG_BOH_mission_hussites_3_5_desc:0 ""
-
-EDG_BOH_mission_hussites_3_6_title:0 "Reform the Moderates"
-EDG_BOH_mission_hussites_3_6_desc:0 ""
-
-EDG_BOH_mission_hussites_3_7_title:0 "Organize the Militia"
-EDG_BOH_mission_hussites_3_7_desc:0 ""
-
-EDG_BOH_mission_hussites_3_10_title:0 "Wagenburg Warfare"
-EDG_BOH_mission_hussites_3_10_desc:0 ""
-
-EDG_BOH_mission_hussites_3_11_title:0 "Self-Sufficient Agriculture"
-EDG_BOH_mission_hussites_3_11_desc:0 ""
-
-EDG_BOH_mission_hussites_3_12_title:0 "Czech Industrial Zone"
-EDG_BOH_mission_hussites_3_12_desc:0 ""
-
-EDG_BOH_mission_hussites_3_13_title:0 "Prague University"
-EDG_BOH_mission_hussites_3_13_desc:0 ""
-
-EDG_BOH_mission_hussites_3_14_title:0 "Education for All"
-EDG_BOH_mission_hussites_3_14_desc:0 ""
-
-EDG_BOH_mission_hussites_3_15_title:0 "Bohemian Rhapsody"
-EDG_BOH_mission_hussites_3_15_desc:0 ""
-
-EDG_BOH_mission_hussites_3_16_title:0 "Kingdom of Heaven on Earth"
-EDG_BOH_mission_hussites_3_16_desc:0 ""
-
-EDG_BOH_mission_hussites_4_1_title:0 "Bring Moravia Home"
-EDG_BOH_mission_hussites_4_1_desc:0 ""
-EDG_BOH_mission_hussites_4_1.mva.tt:0 "If @MVA§Y[MVA.GetName]§! exists and §Yis our subject§!"
-
-EDG_BOH_mission_hussites_4_3_title:0 "From Bavaria"
-EDG_BOH_mission_hussites_4_3_desc:0 ""
-
-EDG_BOH_mission_hussites_4_4_title:0 "Pannonian Fertile Land"
-EDG_BOH_mission_hussites_4_4_desc:0 ""
-
-EDG_BOH_mission_hussites_4_6_title:0 "A Third Option"
-EDG_BOH_mission_hussites_4_6_desc:0 ""
-
-EDG_BOH_mission_hussites_4_8_title:0 "Coordinated Tactics"
-EDG_BOH_mission_hussites_4_8_desc:0 ""
-
-EDG_BOH_mission_hussites_4_9_title:0 "Moving Castles"
-EDG_BOH_mission_hussites_4_9_desc:0 ""
-
-EDG_BOH_mission_hussites_4_11_title:0 "City of Gold"
-EDG_BOH_mission_hussites_4_11_desc:0 ""
-
-EDG_BOH_mission_hussites_4_12_title:0 "Slovak Industrial Zone"
-EDG_BOH_mission_hussites_4_12_desc:0 ""
-
-EDG_BOH_mission_hussites_4_14_title:0 "Religious Function"
-EDG_BOH_mission_hussites_4_14_desc:0 ""
-
-EDG_BOH_mission_hussites_5_1_title:0 "Seek Support"
-EDG_BOH_mission_hussites_5_1_desc:0 ""
-EDG_BOH_mission_hussites_5_1.nobles.tt:0 "If the §YNobility§! estate's loyalty is at least §Y60§!"
-EDG_BOH_mission_hussites_5_1.church.tt:0 "If the §YClergy§! estate's loyalty is at least §Y60§!"
-EDG_BOH_mission_hussites_5_1.burghers.tt:0 "If the §YBurghers§! estate's loyalty is at least §Y60§!"
-EDG_BOH_mission_hussites_5_1.EDG_peasants.tt:0 "If the §YPeasantry§! estate's loyalty is at least §Y60§!"
-EDG_BOH_mission_hussites_5_1.production_income.tt:0 "Gain §Y5§! years of §TProduction Income§! in provinces of the §YBohemia§! and §YErzgebirge§! regions"
-
-EDG_BOH_mission_hussites_5_2_title:0 "Carpathian Barrier"
-EDG_BOH_mission_hussites_5_2_desc:0 ""
-
-EDG_BOH_mission_hussites_5_3_title:0 "To Slovakia"
-EDG_BOH_mission_hussites_5_3_desc:0 ""
-
-EDG_BOH_mission_hussites_5_7_title:0 "Military Engineering"
-EDG_BOH_mission_hussites_5_7_desc:0 ""
-
-EDG_BOH_mission_hussites_5_8_title:0 "Khotyn Military Ordinance"
-EDG_BOH_mission_hussites_5_8_desc:0 ""
-
-EDG_BOH_mission_hussites_5_10_title:0 "Precious Metal Mining"
-EDG_BOH_mission_hussites_5_10_desc:0 ""
-
-EDG_BOH_mission_hussites_5_11_title:0 "Iron and Copper Extraction"
-EDG_BOH_mission_hussites_5_11_desc:0 ""
-
-EDG_BOH_mission_hussites_5_13_title:0 "Mining Regulations"
-EDG_BOH_mission_hussites_5_13_desc:0 ""
-
-EDG_BOH_mission_hussites_5_15_title:0 "Integrated Agriculture and Industry"
-EDG_BOH_mission_hussites_5_15_desc:0 ""
-
-EDG_BOH_mission_tapol_1_18_title:0 "Upon the Danube"
-EDG_BOH_mission_tapol_1_18_desc:0 ""
-
-EDG_BOH_mission_tapol_1_20_title:0 "Swabian Judgment"
-EDG_BOH_mission_tapol_1_20_desc:0 ""
-
-EDG_BOH_mission_hussites_2_19_title:0 "Heart of the Rhine"
-EDG_BOH_mission_hussites_2_19_desc:0 ""
-
-EDG_BOH_mission_tapol_3_17_title:0 "War of the Chalice"
-EDG_BOH_mission_tapol_3_17_desc:0 ""
-
-EDG_BOH_mission_tapol_3_18_title:0 "Beyond the Ore Mountains"
-EDG_BOH_mission_tapol_3_18_desc:0 ""
-
-EDG_BOH_mission_tapol_3_20_title:0 "The Final Piece"
-EDG_BOH_mission_tapol_3_20_desc:0 ""
-
-EDG_BOH_mission_tapol_3_21_title:0 "Millennial Kingdom"
-EDG_BOH_mission_tapol_3_21_desc:0 ""
-
-EDG_BOH_mission_tapol_4_19_title:0 "Journey to the Weser"
-EDG_BOH_mission_tapol_4_19_desc:0 ""
-
-EDG_BOH_mission_tapol_5_18_title:0 "Below the Elbe"
-EDG_BOH_mission_tapol_5_18_desc:0 ""
-
-EDG_BOH_mission_tapol_5_20_title:0 "Flanders Ultimatum"
-EDG_BOH_mission_tapol_5_20_desc:0 ""
-
-
+ EDG_BOH_mission_hussites_1_15_title:0 "Administrative Adaptation"
+ EDG_BOH_mission_hussites_1_15_desc:0 "As the old guilds transform themselves into modern manufactories, and the self-awareness of the Czech nation awakens in countless towns, the bureaucracy inherited from the feudal age is plainly no longer equal to its task. Only when provincial government and the structure of finance have been recast can the machinery of state truly keep pace with this upheaval sweeping the whole realm."
+
+ EDG_BOH_mission_hussites_2_1_title:0 "Liberate Silesia"
+ EDG_BOH_mission_hussites_2_1_desc:0 "The duchies of Silesia have ever sat upon the fence between the crown of Bohemia and the princes of Germany, and no sooner had the civil war broken out than they hastened to profit by the blaze. Take back this rich land on the upper Oder, set the minds of its Hussite faithful at ease, and the gates to the plains of Greater Poland will be flung wide open."
+ EDG_BOH_mission_hussites_2_1.effect.tt:0 "Gain §Tcores§! on provinces in the §YSilesia§! region whose religion is §YHussite§!"
+
+ EDG_BOH_mission_hussites_2_3_title:0 "To Stettin"
+ EDG_BOH_mission_hussites_2_3_desc:0 "Northward all the way down the Oder, and at last the Pomeranian port city of Stettin has fallen into our hands. This coast, once home to the West Slavs of old, has been occupied by German settlers for several centuries. By reviving the old customs of the Kashubs and pressing on with a policy of assimilation, Bohemia gains an outlet that looks straight upon the Baltic Sea."
+
+ EDG_BOH_mission_hussites_2_4_title:0 "Light of Kralovec"
+ EDG_BOH_mission_hussites_2_4_desc:0 "The fortress upon the Prussian coast that bears the name of a king of Bohemia of old, Ottokar II, was once the bridgehead of the Teutonic Order's eastward expansion. As the banner of the black cross departs for good from the stage of history, the chapels of the chalice take the place of the convents of the Order. From Kralovec, the gospel of Hus shall spread on northward along the shores of the Baltic."
+ EDG_BOH_mission_hussites_2_4.effect.tt:0 "The above modifier §Ylasts§! until the province's §Yculture§! changes"
+
+ EDG_BOH_mission_hussites_2_6_title:0 "Embrace the Orthodox"
+ EDG_BOH_mission_hussites_2_6_desc:0 "In the eyes of the men of Tábor, the Utraquists who made their compromise with the old lords have long since betrayed the true meaning of the chalice. Only the commune, equality and a holy war without compromise are the orthodoxy that Hus left behind. To open our gates to the Táborite Commune is to declare war on every feudal privilege, and Bohemia shall burn the covenants of the old world to the last page."
+ EDG_BOH_mission_hussites_2_6.effect.tt:0 "Enter the path of the §RTáborite Commune§!"
+ EDG_BOH_mission_hussites_2_6.auto.tt:0 "This mission is §Yunlocked automatically§! by the course of the §RReversed Arcana§! disaster"
+
+ EDG_BOH_mission_hussites_2_8_title:0 "Arquebus Training"
+ EDG_BOH_mission_hussites_2_8_desc:0 "The heavy handgun is slow to load, and frail before a cavalry charge. Only close ranks and endless drill can turn it into a deadly wall of volley fire. Once the army has been reorganised and the infantry has become its undisputed backbone, every soldier of Bohemia shall learn to pull the trigger with a steady hand amid the smoke."
+ EDG_BOH_mission_hussites_2_8.effect.tt:0 "Unlocks the ability to build the §YFort§!"
+
+ EDG_BOH_mission_hussites_2_9_title:0 "Field Artillery"
+ EDG_BOH_mission_hussites_2_9_desc:0 "No longer is the cannon a siege engine that can only be dragged, slow and clumsy, to the foot of the walls. Lighter carriages and fiercer fire allow the gunners to push the field position forward side by side with the infantry. Before the enemy can so much as make out the battle standards of Bohemia, his line has already crumbled beneath a hail of shot."
+ EDG_BOH_mission_hussites_2_9.effect.tt:0 "When the §RMilitary Resources Reserve§! reaches its §Ymaximum§!, it provides:\n§G+100%§! Artillery Damage from Back Row\n\nUsing §YArtillery Barrage§! to bombard a fortress will immediately increase local §YDevastation§! by §R100%§!"
+
+ EDG_BOH_mission_hussites_2_11_title:0 "Crystal Capital"
+ EDG_BOH_mission_hussites_2_11_desc:0 "The crystal workshops of Litomerice are renowned throughout Bohemia, and with wares clear as water that break the light into seven colours, the craftsmen of its guild have conquered the courts of Europe. So long as this city prospers, our crystal shall shine upon the tables and altars of the whole continent."
+
+ EDG_BOH_mission_hussites_2_12_title:0 "Silesian Industrial Zone"
+ EDG_BOH_mission_hussites_2_12_desc:0 "Silesia hides rich deposits of iron ore and glass sand beneath its soil, and the trading houses of Wroclaw take in gold by the bushel every day. Sink the mines and raise the furnaces, and let Silesia become the most dazzling industrial jewel in the crown of Bohemia."
+ EDG_BOH_mission_hussites_2_12.effect.tt:0 "Unlocks the government interaction §GManufacture Military Supplies§!"
+
+ EDG_BOH_mission_hussites_2_14_title:0 "National Narrative"
+ EDG_BOH_mission_hussites_2_14_desc:0 "The scholars and poets of Bohemia have begun to write chronicles and odes in Czech, telling of the heroic deeds of the Hussite Wars. Passed from mouth to mouth in market and tavern, these tales teach every Bohemian that he belongs to a great nation, and is no longer to be looked upon as an appendage of the German states."
+ EDG_BOH_mission_hussites_2_14.effect.tt:0 "Whenever a §Yprovince's culture is converted to Czech§!, gain §G2§! §TDiplomatic Power§!"
+
+ EDG_BOH_mission_hussites_3_1_title:0 "War Returns"
+ EDG_BOH_mission_hussites_3_1_desc:0 "The old Emperor's body is not yet cold, and already the bells in the streets of Prague have become the clarion of revolt. In haste the Utraquists raise the banner of the Four Articles of Prague, while scheming lords and the vassals of Silesia have unfurled the flag of rebellion. There is no road back. The newborn Hussite regime must find its feet amid blood and fire."
+
+ EDG_BOH_mission_hussites_3_4_title:0 "Point of Divergence"
+ EDG_BOH_mission_hussites_3_4_desc:0 "The tide of the Reformation sweeps across the Continent, and the rift once held together, just barely, by the Four Articles of Prague is torn open anew. The moderate Utraquists are content with things as they are, while the radical Taborites of the hills and wilds cry out for a return to the first vows of Jan Hus. The bells of Prague no longer toll for one and the same prayer. Bohemia has come to the crossroads of its destiny."
+ EDG_BOH_mission_hussites_3_4.trigger.tt:0 "The §YTaborites§! have been revived"
+ EDG_BOH_mission_hussites_3_4.auto.tt:0 "This mission completes automatically when the disaster §RReversed Arcana§! breaks out (around the year 1522)"
+ EDG_BOH_mission_hussites_3_4.effect.tt:0 "Triggers the event §YFirst Cracks§!, and formally opens the choice of factions in §RReversed Arcana§!"
+
+ EDG_BOH_mission_hussites_3_5_title:0 "Reformation Synod" # The Reformation Synod
+ EDG_BOH_mission_hussites_3_5_desc:0 "The cards have been overturned, and the undercurrents between the sects have at last become a storm that sweeps the whole nation. Delegates of every party gather in the hall, yet beneath the tables their hands already rest upon the hilts of their swords. This synod, held in the name of 'reformation', is doomed to leave some rifts unmended. It can only force the kingdom to its final choice, between blood and debate."
+ EDG_BOH_mission_hussites_3_5.auto.tt:0 "This mission is §Yunlocked automatically§! by the course of the §RReversed Arcana§! disaster"
+ EDG_BOH_mission_hussites_3_5.effect.tt:0 "Triggers the event §YThe Reformation Synod of Prague§!. Prepare to meet the final and decisive battle"
+
+ EDG_BOH_mission_hussites_3_6_title:0 "Reform the Moderates"
+ EDG_BOH_mission_hussites_3_6_desc:0 "The flame of fanaticism can indeed burn up the enemy, but it will just as surely devour the kingdom itself. Rather than let the radicals drag the nation into turmoil without end, better to purge the long-festering ills of the Utraquists from within, to mend the old Four Articles, and to walk a steady and lasting road between order and renewal."
+ EDG_BOH_mission_hussites_3_6.effect.tt:0 "Enter the path of the §OUtraquists§!"
+ EDG_BOH_mission_hussites_3_6.auto.tt:0 "This mission is §Yunlocked automatically§! by the course of the §RReversed Arcana§! disaster"
+
+ EDG_BOH_mission_hussites_3_7_title:0 "Organise the Militia"
+ EDG_BOH_mission_hussites_3_7_desc:0 "The army of Bohemia after the civil war is no more than a crowd of parish militias and lords' retinues, each fighting for itself, lax in discipline and deaf to a common command. While the fighting pauses, the scattered men-at-arms must be gathered in by force, and their drill and muster rolls made one. Though the pains of reorganisation may weaken our strength for a time, never again shall a rabble be sent onto the field of battle."
+
+ EDG_BOH_mission_hussites_3_10_title:0 "Wagenburg Warfare"
+ EDG_BOH_mission_hussites_3_10_desc:0 "More than ten times built in the heat of battle, and fitted together again and again, the Wagenburg has closed for good those rifts in the army's organisation that had hung unresolved since the civil war. The volleys of the handguns, the roar of the field guns and the iron walls of the wagon fort lock together without a seam. The war machine of Bohemia is complete at last."
+ EDG_BOH_mission_hussites_3_10.effect.tt:0 "Upgrades the §Yprovince modifier§! granted by the §Yprovince interaction§! §TEstablish Wagenburg Defence§!"
+
+ EDG_BOH_mission_hussites_3_11_title:0 "Principles of the Commune"
+ EDG_BOH_mission_hussites_3_11_desc:0 "When fields and labour are no longer swallowed up by feudal lords, every parish of Bohemia becomes part of a closely knit web of communes. The land belongs to the children of the chalice, and surplus taxes, output and able-bodied men are gathered in good order into the common store, ready at any moment to become the solid strength that upholds the kingdom."
+ EDG_BOH_mission_hussites_3_11.effect.tt:0 "The §Yprovince interaction§! §OCentralise Resources§! may now be used in §Ynon-core§! provinces, but at the §Rcost§! of a certain amount of §Ymonarch power§!\n\nOnce resources have been §ODistributed§! to a §Ynon-core§! province §G15§! times, we §Gimmediately gain§! a §Tcore§! on that province, while §OCentralising§!/§TDistributing§! resources there is §Rdisabled§! for §R5§! years"
+
+ EDG_BOH_mission_hussites_3_12_title:0 "Czech Industrial Zone"
+ EDG_BOH_mission_hussites_3_12_desc:0 "The heartland of Bohemia has the densest towns and the most diligent craftsmen. Bring together the handicraft workshops of the provinces, set up manufactories, and let the industry around Prague surpass in scale all others in Central Europe."
+ EDG_BOH_mission_hussites_3_12.effect.tt:0 "Unlocks the government interaction §GObtain Means of Production§!"
+ EDG_BOH_double_development_effect.effect.tt:0 "All three kinds of development are §Gdoubled§! in the §Yprovinces highlighted by the mission§!. After doubling, §Yeach kind of development§! may not exceed §Y25§!"
+
+ EDG_BOH_mission_hussites_3_13_title:0 "Prague University"
+ EDG_BOH_mission_hussites_3_13_desc:0 "Founded by Karl IV in 1348, Charles University is the oldest university in Central Europe. Jan Hus once studied and taught here, and the reforming ideas he preached within its walls set Bohemia ablaze. Now we shall make this seat of learning once more the beacon of knowledge for all Europe."
+
+ EDG_BOH_mission_hussites_3_14_title:0 "Education for All"
+ EDG_BOH_mission_hussites_3_14_desc:0 "A university should not exist in Prague alone. Led by the example of Prague University, grammar schools and church schools have been founded one after another throughout Bohemia, so that the merchant's son and the farmer's boy alike may enter a classroom and learn to read. The whole country is steeped in a passion for learning."
+ EDG_BOH_mission_hussites_3_14.effect.tt:0 "Whenever we §Yembrace an Institution§!, gain §G100§! §TAdministrative, Diplomatic and Military Power§!"
+
+ EDG_BOH_mission_hussites_3_15_title:0 "Bohemian Rhapsody"
+ EDG_BOH_mission_hussites_3_15_desc:0 "From the lecterns of Charles University to the sound of reading in village schools, from the chronicles written in Czech to the hymns of the chalice sung in the streets, knowledge, nation and faith weave together and resound across this land, and play a golden movement that is Bohemia's own."
+
+ EDG_BOH_mission_hussites_3_16_title:0 "Kingdom of Heaven on Earth"
+ EDG_BOH_mission_hussites_3_16_desc:0 "The ideal to which Jan Hus and the martyrs once lifted their eyes amid the flames is no longer merely a distant promise in the Bible. As a clean and capable government, the plenty born of industry and agriculture helping one another, and a culture and learning handed down like a torch all melt into one, Bohemia, upon the war-ravaged soil of Central Europe, has raised with its own hands a Kingdom of Heaven on Earth that belongs to mortal men."
+
+ EDG_BOH_mission_hussites_4_1_title:0 "Bring Moravia Home"
+ EDG_BOH_mission_hussites_4_1_desc:0 "Moravia is at once the south-eastern wing without which the crown of Bohemia cannot fly, and the first gate against Catholic crusaders coming from the Danube. Only when the unrest has been quelled and this land bound closely once more to the rule of Prague will the kingdom have its hands free to face the threats of the Slovak mountains and of Vienna."
+ EDG_BOH_mission_hussites_4_1.mva.tt:0 "If @MVA§Y[MVA.GetName]§! exists and §Yis our subject§!"
+
+ EDG_BOH_mission_hussites_4_3_title:0 "From Bavaria"
+ EDG_BOH_mission_hussites_4_3_desc:0 "Bavaria under the House of Wittelsbach has always been the most fanatical vanguard of the Holy See's campaigns against the Hussites. Cross the Bohemian Forest, storm Landshut, and trample flat the papal strongholds of the upper Danube. Then the blade once used to slaughter heretics shall be broken, and the heart of southern Germany left with no natural barrier to defend it."
+ EDG_BOH_mission_hussites_4_3.effect.tt:0 "All provinces we own in §YEast Bavaria§!, §YLower Bavaria§! and §YUpper Bavaria§! gain the following modifier and effects"
+
+ EDG_BOH_mission_hussites_4_4_title:0 "Pannonian Fertile Land"
+ EDG_BOH_mission_hussites_4_4_desc:0 "From the Bavarian highlands in the west to the mountains of Transylvania in the east, the broad and fertile Pannonian Plain now lies wholly exposed to the spears of the Hussite host. With the granaries and thoroughfares of the middle Danube all in its grasp, Bohemia has shattered the encirclement from the south, and laid the true foundations of its hegemony over Central Europe."
+ EDG_BOH_mission_hussites_4_4.effect.tt:0 "All provinces we own in §YAlföld§! and §YTransdanubia§! whose Trade Good is §OGrain§!, §OLivestock§! or §OWine§! gain the following modifier"
+
+
+ EDG_BOH_mission_hussites_4_6_title:0 "A Third Option"
+ EDG_BOH_mission_hussites_4_6_desc:0 "The compromise of the Utraquists has long since rotted through, yet is the iron rule of Tábor anything but another kind of shackle? Beyond the quarrel of Prague and Tábor, the preachers of the Picarts are painting the picture of a farther shore, a place without crown or crushing taxes, where only free communes are joined to one another. Since every old road has been walked to its end, why not set foot upon a third, of which no one has ever dreamed?"
+ EDG_BOH_mission_hussites_4_6.effect.tt:0 "Enter the path of the §TPicart Commune§!"
+ EDG_BOH_mission_hussites_4_6.auto.tt:0 "This mission is §Yunlocked automatically§! by the course of the §RReversed Arcana§! disaster"
+
+ EDG_BOH_mission_hussites_4_8_title:0 "Coordinated Tactics"
+ EDG_BOH_mission_hussites_4_8_desc:0 "If pikemen, handgunners and sappers each go their own way, even the finest equipment will only be crushed by the enemy piece by piece. Honed into professional soldiers by the harshest daily drill, every arm has at last learned, at the sound of the horn, to cover the others and to advance and withdraw as one body. The slack ways of the Hussite insurgents of old have been swept clean away."
+ EDG_BOH_mission_hussites_4_8.effect.tt:0 "Allows us to adopt §YProfessional§! ideas"
+
+ EDG_BOH_mission_hussites_4_9_title:0 "Moving Castles"
+ EDG_BOH_mission_hussites_4_9_desc:0 "The great wagon fort that Jan Žižka left behind has evolved, with the aid of cannon and supply depots, into an entirely new form. Once heavy guns and depots have been deployed in many places, every Bohemian column on the march can link itself end to end in moments upon the open field, and raise a moving fortress to drive any cavalry to despair."
+ EDG_BOH_mission_hussites_4_9.effect.tt:0 "Unlocks the §Yprovince interaction§!: §TEstablish Wagenburg Defence§!\n\nThe above §Yinteraction§! allows us to use §Yexisting troops§! to temporarily §Yreinforce the defences of a province§!"
+
+ EDG_BOH_mission_hussites_4_11_title:0 "City of Gold"
+ EDG_BOH_mission_hussites_4_11_desc:0 "The gold mines of Eger yield their precious metal without rest by day or night, and gold coins lie heaped like mountains in the treasury. Let the name of Bohemia be cast in gold, and Prague become the City of Gold on every tongue in Europe."
+ EDG_BOH_mission_hussites_4_11.effect.tt:0 "Whenever we §Yincrease§! the §TBase Production§! of a province under our rule whose §YTrade Good§! is §OGold§!, gain ducats¤ equal to §Ytwice the development§! of that province"
+
+ EDG_BOH_mission_hussites_4_12_title:0 "Slovak Industrial Zone"
+ EDG_BOH_mission_hussites_4_12_desc:0 "The copper and iron mines of Slovakia have nurtured generation upon generation of skilled craftsmen, and the mint of Kremnica is famed far and wide. Develop the industry of Slovakia, and let the wealth of its mountains flow into the treasury of Bohemia."
+ EDG_BOH_mission_hussites_4_12.effect.tt:0 "Unlocks the government interaction §GExtract Basic Supplies§!"
+
+ EDG_BOH_mission_hussites_4_14_title:0 "Religious Function"
+ EDG_BOH_mission_hussites_4_14_desc:0 "With chalice and Bible in hand, the missionaries of the Hussites have walked the length and breadth of Bohemia's villages and towns. They preach in the common tongue, that the faithful may hear the gospel for themselves. By training missionaries of true ardour, we shall carry the teachings of the chalice to the four winds."
+ EDG_BOH_mission_hussites_4_14.effect.tt:0 "Whenever a §Yprovince is successfully converted to Hussite§!, gain §G5§! §TAdministrative Power§!"
+
+ EDG_BOH_mission_hussites_5_1_title:0 "Seek Support"
+ EDG_BOH_mission_hussites_5_1_desc:0 "With foreign foes on every side, a few sheets of decrees from Prague Castle cannot sustain a long holy war. Be it the lords who command the soldiers, the Utraquist clergy who tend to the Church, the wealthy burghers, or the peasant communes that are the bedrock of the kingdom, only by winning the true support of every power in the land can the crown gather strength enough to break the deadlock."
+ EDG_BOH_mission_hussites_5_1.nobles.tt:0 "If the loyalty of the §YNobility§! is at least §Y60§!"
+ EDG_BOH_mission_hussites_5_1.church.tt:0 "If the loyalty of the §YClergy§! is at least §Y60§!"
+ EDG_BOH_mission_hussites_5_1.burghers.tt:0 "If the loyalty of the §YBurghers§! is at least §Y60§!"
+ EDG_BOH_mission_hussites_5_1.EDG_peasants.tt:0 "If the loyalty of the §YPeasantry§! is at least §Y60§!"
+ EDG_BOH_mission_hussites_5_1.production_income.tt:0 "Gain §Y5§! years of §Tproduction income§! from provinces in the §YBohemia§! and §YOre Mountains§! areas"
+
+ EDG_BOH_mission_hussites_5_2_title:0 "Carpathian Barrier"
+ EDG_BOH_mission_hussites_5_2_desc:0 "The lofty mountains of Slovakia and the river valleys and passes of Lower Austria form a natural line of defence about the heartland of Bohemia. By building and strengthening a chain of forts along this curving corridor, we shall not only hold the spears of the Catholic princes fast outside our gates, but also lay out a forward base for our armies' march south to the Danube and southern Germany."
+ EDG_BOH_mission_hussites_5_2.effect.tt:0 "Gain §Tcores§! on provinces with a §YFort§! under our rule in the §Ymission area§!. If the province is §Yalready a core§!, its §YFort§! is §Gupgraded§! instead"
+
+ EDG_BOH_mission_hussites_5_3_title:0 "To Transylvania"
+ EDG_BOH_mission_hussites_5_3_desc:0 "Beyond the eastern end of the Carpathians, ringed about by mountains, Transylvania gazes quietly down upon the whole of the lower Danube. Plant the banner of the chalice upon this strategic highland, so easy to hold and so hard to storm, and not only shall the road by which our eastern foes might bring relief be cut for good, but the Hungarian basin will be caught between the iron jaws of Bohemia."
+ EDG_BOH_mission_hussites_5_3.effect.tt:0 "All provinces we own in §YSouthern Transylvania§! and §YTransylvania§! lose §G20§! §YDevastation§!\n\n§Y2§! random provinces of ours in the above areas gain §G+2§! §TBase Production§!\n\nIf we have a fort in the above areas, it is upgraded free of charge. Otherwise, a §YCastle§! is built free of charge in our province with the §Yhighest development§! there"
+
+ EDG_BOH_mission_hussites_5_7_title:0 "Military Engineering"
+ EDG_BOH_mission_hussites_5_7_desc:0 "Modern war has never been fought with courage alone. It is fought with roads, with workshops, and with a stream of supplies that never runs dry. Whether by buying the master builders of Frankfurt with gold and silver, or by taking the skills of the Rhine and the Main into our own hands, Bohemia must be the first to open the arteries of engineering that radiate from the capital to every part of the realm."
+ EDG_BOH_mission_hussites_5_7.frn.tt:0 "If we complete the mission by befriending @FRN§YFrankfurt§!"
+ EDG_BOH_mission_hussites_5_7.opinion.tt:0 "If we complete the mission by befriending the §Yowner§! of §Y[1876.GetName]§!"
+ EDG_BOH_mission_hussites_5_7.rival.tt:0 "If the §Yowner§! of §Y[1876.GetName]§! regards us as a §Yrival§!"
+ EDG_BOH_mission_hussites_5_7.effect.tt:0 "We can now §Yconstruct buildings§! in provinces under our rule through the §Tspecial interaction§! in the §Yprovince view§!\n\nThis interaction consumes the §Ygovernment ability bar§! instead of §Yducats§!¤, and §Gignores technology level§! when building\n\nMore §Yadvanced§! buildings may be constructed through this §Tinteraction§!, and further §Yspecial buildings§! are unlocked by §Ycompleting missions§!"
+
+ EDG_BOH_mission_hussites_5_8_title:0 "Khotyn Ordinance" # Khotyn Military Ordinance
+ EDG_BOH_mission_hussites_5_8_desc:0 "The old establishment of horse and foot has long since fallen behind the rhythm of the Hussite way of war. An ordinance goes out from the capital, and great numbers of regular troops are disbanded where they stand and formed anew, reborn as a keen new cavalry better suited to a people's army, and a closely ordered system of supply. Wherever the army marches, provisions and ammunition must be there one step ahead."
+ EDG_BOH_mission_hussites_5_8.effect.tt:0 "When the §RMilitary Resources Reserve§! reaches its §Ymaximum§!, it provides:\n§G-50%§! Shock Damage Received\n\n§Y10§! regiments of §YHussite War Wagons§! muster in the capital"
+
+ EDG_BOH_mission_hussites_5_10_title:0 "Precious Metal Mining"
+ EDG_BOH_mission_hussites_5_10_desc:0 "Deep in the valley of the Eger lie veins of precious metal to make any man's mouth water, yet crude tunnels and muddy mountain tracks have always kept the yield small. Sink the shafts deeper, and lay roads from the mines straight into the heartland, and the silver and gold that sleep beneath the earth will pour without end into the coining furnaces of Prague."
+ EDG_BOH_mission_hussites_5_10.effect.tt:0 "Unlocks the ability to build the §YMine§!"
+
+ EDG_BOH_mission_hussites_5_11_title:0 "Iron and Copper" # Iron and Copper Extraction
+ EDG_BOH_mission_hussites_5_11_desc:0 "Gold and silver may buy mercenaries for a season, but they cannot forge spears and gun barrels of our own. By opening mines and their workshops far and wide in the districts rich in iron and copper, and smelting raw ore into wrought iron and bronze on the spot, Bohemia ensures that the lifeblood of its arms and industry shall never again depend upon the breath of another."
+ EDG_BOH_mission_hussites_5_11.effect.tt:0 "Whenever we §Yincrease§! or §YDistribute§! development to a province under our rule whose §YTrade Good§! is §OIron§!, §OCopper§! or §OGold§!, gain ducats¤ equal to §Ytwice§! the province's development\n\n§YDistributing§! development only triggers this effect the §Yfirst time§! it is §YDistributed§!, and §Yonly once§!"
+
+ EDG_BOH_mission_hussites_5_13_title:0 "Mining Regulations"
+ EDG_BOH_mission_hussites_5_13_desc:0 "From the valleys of Slovakia to the heartland of Bohemia, countless shafts are worked by day and night, and disputes over mining rights and the disorder of unlicensed digging have multiplied with them. Only by promulgating one written mining law for the whole realm, setting out clearly the rights and duties of extraction and the rules of work below ground, can the wealth of the depths be locked fast within good order."
+ EDG_BOH_mission_hussites_5_13.effect.tt:0 "All our provinces that have a §YMine§! and whose Trade Good is §OGold§!, §OIron§!, §OCopper§! or §OCoal§! gain the following modifier"
+ EDG_BOH_mission_hussites_5_13.flag.tt:0 "When the §YBasic Resources Reserve§! reaches its §Ymaximum§!, it provides:\n§G+0.15§! Yearly Inflation Reduction\n§G-0.5§! Interest per Annum\n\nThereafter, whenever §TDiplomatic Development§! is increased in a §OGold§!, §OIron§!, §OCopper§! or §OCoal§! province, gain an additional §G1§! §YBasic Resources§!"
+
+ EDG_BOH_mission_hussites_5_15_title:0 "Agriculture and Industry" # Integrated Agriculture and Industry
+ EDG_BOH_mission_hussites_5_15_desc:0 "The hammer of the mine, the loom of the town and the plough of the countryside have always been of one blood. With preaching in the common tongue and the bonds of the commune, we close the gulf between the craftsmen of the towns and the farmers of the villages. The output of the workshops feeds the fields, the grain of the fields sustains the furnaces, and the foundations of the kingdom become one seamless whole."
+ EDG_BOH_mission_hussites_5_15.effect.tt:0 "§Y5§! random §YHussite§! provinces of ours that have a §YManufactory§! or a §YMine§! each gain §G+1§! §TBase Production§! and §G+1§! §TBase Manpower§!"
+ EDG_BOH_mission_hussites_5_15.flag.tt:0 "When the §GProduction Resources Reserve§! reaches its §Ymaximum§!, it provides:\n§G+1§! Monthly §RMilitary Resources§!"
+
+ EDG_BOH_mission_crusade_3_1_title:0 "Save the Kingdom of Heaven"
+ EDG_BOH_mission_crusade_3_1_desc:0 "The vanguard banners of the coalition have appeared at the frontier passes, and the standards of our regular field army have been lowered. Yet Bohemia is by no means a lonely city awaiting its slaughter with bound hands. The Commune draws in haste upon the grain and money, the iron and the labour still left in every region, to raise the ramparts of Prague and count the gun positions on its walls before the enemy's heavy cannon draw near, and to bring the militia of every county into an underground network. So long as the bells of Prague do not fall silent, this land may yet be saved."
+ EDG_BOH_mission_crusade_3_1.unlock.tt:0 "Unlocks the guerrilla missions of the §YSixth Anti-Hussite Crusade§!"
+
+ EDG_BOH_mission_crusade_1_1_title:0 "Scorched Earth, Stout Walls"
+ EDG_BOH_mission_crusade_1_1_desc:0 "Before the main force of the coalition can fully deploy, the militias of the counties work through the night to tear down the wooden bridges over the Elbe and the Sázava, fell pines to choke the mountain passes, and carry all the grain, hay and livestock of the villages along the way deep into the mountains. If there is no field army to meet the charge of the knights, then let mud, broken bridges and bare, empty roadside barns wear down the edge of their spirit."
+ EDG_BOH_mission_crusade_1_1.prov.tt:0 "All our §Tcore§! provinces gain the following modifier"
+ EDG_BOH_mission_crusade_1_1.enemy.tt:0 "All nations currently §Rat war with us§! suffer the following effects:"
+
+ EDG_BOH_mission_crusade_2_1_title:0 "Eyes and Ears of the Countryside"
+ EDG_BOH_mission_crusade_2_1_desc:0 "The coalition may plant its banners on the walls of our towns, but it cannot station soldiers to hold every village and ferry of Bohemia. The carters, millers and shepherds who come and go across the countryside have become the Commune's most trusted eyes and ears. As soon as the enemy's main body breaks camp and departs, the lagging outposts and emptied towns are taken back after nightfall by the country folk who gather from all around."
+ EDG_BOH_mission_crusade_2_1.dec.tt:0 "Unlocks the wartime decision: §GCall Up the Country Folk§!"
+ EDG_BOH_mission_crusade_2_1.prov.tt:0 "All our §Tcore§! provinces gain the following modifier"
+
+ EDG_BOH_mission_crusade_1_2_title:0 "Ambush in the Mountains"
+ EDG_BOH_mission_crusade_1_2_desc:0 "Knights and mercenaries clad in heavy plate are trapped in slippery, muddy siege trenches, able neither to advance nor to withdraw. Huntsmen who know the mountain paths, and scattered bands of militia, steal up to the edge of the camps under cover of morning mist and cold rain. They shoot only at the draught horses and at the gunners taking their measurements, burn the sandbags and fascines heaped before the lines, and force the crusaders' storming columns to fall back and re-form time and again."
+ EDG_BOH_mission_crusade_1_2.upgrade.tt:0 "Improves the province interaction §YGuerrilla Recapture§!: the §RMilitary Resources§! cost falls to §G3§!, and local devastation is additionally reduced by §G5§!"
+ EDG_BOH_mission_crusade_1_2.siege.tt:0 "All our §Tcore§! provinces currently §Runder siege§! gain the following effect and modifier:"
+ EDG_BOH_mission_crusade_1_2.enemy.tt:0 "All nations currently §Rat war with us§! suffer the following effects:"
+
+ EDG_BOH_mission_crusade_1_3_title:0 "Ramparts from the Deep"
+ EDG_BOH_mission_crusade_1_3_desc:0 "The miners of the Ore Mountains and Kutná Hora have always known best the art of digging earth and boring stone. While the enemy's main force is held up on the highroads, several hundred miners and masons move by turns into the surrounding mountain towns, dig deep outer ditches along the old walls, heap up earthen banks to stop the cannonballs, and carry the black powder hidden in the shafts up onto the walls, so that with every mountain town they gnaw through, the crusaders shall break a whole mouthful of teeth."
+ EDG_BOH_mission_crusade_1_3.fort.tt:0 "§GBuild or upgrade a fort free of charge§! in up to §Y2§! non-capital §Tcore§! provinces under our control (provinces without a fort are chosen first)"
+ EDG_BOH_mission_crusade_1_3.garrison.tt:0 "All §Tcore§! provinces that are under our control and have a §YFort§! gain the following modifier"
+ EDG_BOH_mission_crusade_1_3.dec.tt:0 "Unlocks the wartime decision: §GTurn the Workshops to Arms§!"
+
+ EDG_BOH_mission_crusade_2_3_title:0 "Powder Run by Night"
+ EDG_BOH_mission_crusade_2_3_desc:0 "After a few encounters, the guerrillas of the counties have learned by heart when the coalition's batteries change their guard and when they bring up their powder. By night, veterans creep into the forward positions with iron nails, tinder and pistols, spike the guns and touch off the powder wagons. In the rear, several thinly garrisoned towns seize upon the confusion to ring their bells and rush the gates, and the crusaders deep in our heartland cannot look after one end without losing the other."
+ EDG_BOH_mission_crusade_2_3.upgrade.tt:0 "Improves the province interaction §YNight Raid on the Siege§!: the cost falls to §G1.5k§! Manpower and §G15§! of each of the three kinds of monarch power, and the siege progress undone is doubled to §G-10§!"
+ EDG_BOH_mission_crusade_2_3.recapture.tt:0 "Up to §Y2§! random occupied §Tcore§! provinces of ours with no enemy army present are §Gretaken at no cost§! and gain the following modifier"
+
+ EDG_BOH_mission_crusade_2_4_title:0 "Ghost of the Wagenburg"
+ EDG_BOH_mission_crusade_2_4_desc:0 "Mire without end, broken supply and raids by night have at last blunted the edge of the coalition. Even without wagon formations drawn up in the field, the mountains, earthworks and lonely cities of Bohemia still hold the enemy fast by the throat, just as Jan Žižka's great wagon forts did a hundred years ago. Deserters grow in number by the day, the pay chests show their bottoms, and the princes who came on with such fury begin to wonder whether this campaign has any end at all."
+ EDG_BOH_mission_crusade_2_4.siege.tt:0 "§G-10§! siege progress in all our non-capital §Tcore§! provinces currently §Runder siege§!"
+ EDG_BOH_mission_crusade_2_4.prov.tt:0 "All our §Tcore§! provinces gain the following modifier"
+ EDG_BOH_mission_crusade_2_4.enemy.tt:0 "All nations currently §Rat war with us§! suffer the following effects:"
+
+ EDG_BOH_mission_crusade_4_1_title:0 "Grain Hidden among the People"
+ EDG_BOH_mission_crusade_4_1_desc:0 "Before the main body of the coalition can close the ring, the deacons of the Commune have broken up the rye, dried peas and salted meat of the public granaries of every county, and hidden them lot by lot in the cellars of the towns and in stone caves among the woods. So long as the people still have rations to see them through the winter, and the counting house of Prague can still scrape together silver for its needs, the crusaders need not dream of bending Bohemia to its knees by hunger and want."
+ EDG_BOH_mission_crusade_4_1.dec.tt:0 "Unlocks the wartime decision: §GRequisition the Tax Stores§!"
+ EDG_BOH_mission_crusade_4_1.prov.tt:0 "All §Tcore§! provinces under our control §Glose 10 Devastation§!"
+ EDG_BOH_mission_crusade_5_1_title:0 "Manifestos across the Border"
+ EDG_BOH_mission_crusade_5_1_desc:0 "The students of Charles University and the printing houses of the Old Town work through the night to print leaflets by the thousand in German and Latin, and slip them by way of refugees and pedlars into the camps of the coalition and the markets of the borderlands. The sheets sent to the villages say in plain words how Bohemia has done away with the tithe and the privileges of the lords. Those scattered in the camps jab at the sorest places: how the bishops skim the soldiers' pay, and how mercenaries are used to fill up the trenches. The lords may block the mountain roads, but they cannot stop the whispers in the backyards and beside the campfires."
+ EDG_BOH_mission_crusade_5_1.enemy.tt:0 "All nations currently §Rat war with us§! suffer the following effects:"
+ EDG_BOH_mission_crusade_5_2_title:0 "The Common Chest"
+ EDG_BOH_mission_crusade_5_2_desc:0 "The war has dragged on for a whole year. Beyond the walls the fields lie waste, and in the markets silver has grown scarce. Prague and the communes of the counties resolve to throw open the public stores, and share out to every household coarse wheat, firewood and charcoal, and relief for the wounded, while the wares of the workshops are taken in place of military supplies. So long as warmth still rises from the hearth, the craftsmen and women of the city will gladly shoulder rolling stones and powder kegs for its defenders."
+ EDG_BOH_mission_crusade_5_2.dec.tt:0 "Unlocks the wartime decision: §GRelief for the People§!"
+ EDG_BOH_mission_crusade_5_2.prov.tt:0 "All §Tcore§! provinces under our control gain the following modifier"
+ EDG_BOH_mission_crusade_4_3_title:0 "Cut Off Their Silver"
+ EDG_BOH_mission_crusade_4_3_desc:0 "The crusaders seem strong in soldiers and rich in captains, but in truth it is only the mercenaries hired on borrowed money by the rulers of the various states that keep up the show. Bohemia shuts off all export from the silver mines of Kutná Hora and Slovakia, and sends out guerrillas whose sole task is to waylay the pay wagons on their way through the Bohemian Forest. Once payday is put off again and again, nothing will be left in the camps of those haughty mercenaries but curses and idleness."
+ EDG_BOH_mission_crusade_4_3.enemy.tt:0 "All nations currently §Rat war with us§! suffer the following effects:"
+ EDG_BOH_mission_crusade_5_3_title:0 "Divide the Princes"
+ EDG_BOH_mission_crusade_5_3_desc:0 "The princes of Europe have each had schemes of their own from the first. Seeing that Prague holds out, while their own men and horses shed their blood in the valleys for nothing, not a few of the states have long since had a mind to withdraw. By night the secret envoys of the Commune cross the border and carry to a number of debt-ridden German lords the promise of mutual peace: let them be the first to break camp and go home, and Bohemia shall spare the trade routes of their borderlands. Once the crack of suspicion has been torn open, the front of the coalition begins to flake away in sheets."
+ EDG_BOH_mission_crusade_5_3.peace.tt:0 "Force up to §Y3§! secondary enemies who are neither the leader of the crusade, nor the Emperor, nor a vassal to conclude a §Gseparate peace§! with us (if no secondary enemy meets these conditions, the §Yleader of the crusade§! suffers §R+3§! War Exhaustion and §R-20§! Prestige instead)"
+ EDG_BOH_mission_crusade_5_3.discord.tt:0 "All other §Rnations still at war with us§! gain the following modifier"
+ EDG_BOH_mission_crusade_4_4_title:0 "Take the Fuel from beneath the Cauldron"
+ EDG_BOH_mission_crusade_4_4_desc:0 "After several years of manoeuvre, we have both cut off the pay and grain wagons bound for the enemy's camps, and broken up the compacts between the princes with leaflets and secret envoys. Look out now from the walls of Prague, and what you see in the camps beyond is no longer a stern array of banners, but common soldiers scrambling for rations and unpaid mercenaries who will not be stirred to battle. There is no need to stake our lives against theirs on the open field. We have only to hold the walls before us and add one more fire to unsettle the hearts of their men, and this coalition scraped together with silver coin and private gain will fall to pieces from within."
+ EDG_BOH_mission_crusade_4_4.ws_relax.tt:0 "The war score against the §Yleader of the crusade§! required for a victory at the §Y48/72/96§! month stages is eased by §G15%§! each"
+ EDG_BOH_mission_crusade_4_4.enemy.tt:0 "All nations currently §Rat war with us§! suffer the following effects:"
+ EDG_BOH_mission_commune_3_17_title:0 "Statutes of the Commune"
+ EDG_BOH_mission_commune_3_17_desc:0 "The flames of war are gradually dying down, and the towns and parishes that have joined the Commune now extend far beyond the old borders of Bohemia. Old valley customs and spoken agreements alone can no longer hold together so broad a territory. Prague and the delegates of every region gather in council, and write the allotment of granaries, the accounts of the workshops and the self-government of the localities into one set of Statutes of the Commune, that every newly joined town may have rules to go by."
+ EDG_BOH_mission_commune_3_17.effect.tt:0 "Unlocks the decision §YCarry Out Commune Integration§!, at an initial cost per province of §Y6§! §YBasic Resources§! and §Y6§! §GProduction Resources§!"
+ EDG_BOH_mission_commune_3_18_title:0 "Brothers beyond the Mountains"
+ EDG_BOH_mission_commune_3_18_desc:0 "The gospel of the Hussites was never written for the Czechs alone. Across the passes of the Ore Mountains and the Carpathians, the mining towns of the Germans and the villages of the Slavs long no less to be free of the weight of lord and tithe. So long as they are willing to drink of the same chalice and keep the covenant of the Commune together, then whatever their accent, they are equal brothers of the Commune."
+ EDG_BOH_mission_commune_3_18.prov.tt:0 "All §YHussite§! provinces of §Ynon-Czech culture§! under our rule lose §G5§! years of Separatism"
+ EDG_BOH_mission_commune_3_20_title:0 "The United Brethren"
+ EDG_BOH_mission_commune_3_20_desc:0 "In the council halls of the communes, German miners, Polish farmers and Czech craftsmen sit at the same long table, and confer upon next year's ploughing, the mending of roads and the tax of the markets. The high walls that the old lords marked out with blood and fief are falling, and in their stead stands a United Brethren joined by common faith and common labour."
+ EDG_BOH_mission_commune_3_22_title:0 "Self-Government in the Mother Tongue"
+ EDG_BOH_mission_commune_3_22_desc:0 "The schools and town councils of every commune hold firmly to the use of the local mother tongue in expounding the Bible and recording judgements, and under the general Statutes of the Commune each keeps its own market customs and local laws. When the language and dignity of every people's towns have been given their proper place, to join the core of the Commune no longer demands a heavy price."
+ EDG_BOH_mission_commune_3_22.effect.tt:0 "When carrying out §YCommune Integration§!, provinces of an §Yaccepted§! culture or our §Yprimary culture§! are dealt with first\n\nFrom now on, when carrying out §YCommune Integration§!, the §YBasic Resources§! and §GProduction Resources§! cost of provinces of an §Yaccepted§! culture or our §Yprimary culture§! is each reduced by a further §G1§!"
+ EDG_BOH_mission_commune_3_23_title:0 "The Millennial Kingdom"
+ EDG_BOH_mission_commune_3_23_desc:0 "The preachers upon the hill of Tábor once prophesied that Christ's kingdom of a thousand years would descend upon a land without kings and without serfs. Today, from the barns of Bohemia to the banks of the Rhine and the Vistula, the bells of the Commune ring punctually every morning, and workshop and field each have what is theirs. The war clouds of the old world have not yet scattered, but with their own hands the people have built a home worth defending to the death."
+ EDG_BOH_mission_commune_3_23.effect.tt:0 "The §Ybase cost§! of §YCommune Integration§! per province falls by §G1§!, to a minimum of §Y1§!\n\nFor every §Y1§! §Tcore§! gained, §RMilitary Resources§! increase by §Y1§!"
+ EDG_BOH_mission_commune_3_23.tabor.tt:0 "While our nation is at war, an additional §G+5§! Manpower is recovered each month"
+ EDG_BOH_mission_commune_1_19_title:0 "Takeover in the Field"
+ EDG_BOH_mission_commune_1_19_desc:0 "When the troops of the Commune march into a newly occupied town, it is strictly forbidden to let the soldiers loose to plunder as the mercenaries of old did. The clerks who travel with the army take charge of the town hall and the lord's storehouses at once, count the grain, the iron and the surplus goods of the workshops item by item, enter them in the register, and place them all under the wartime allotment of the Commune."
+ EDG_BOH_mission_commune_1_19.seized.tt:0 "Seize a total of at least §Y25§! provinces through §TCommunal Takeover§!\n\nCurrently: §Y[Root.EDG_BOH_commune_seized_provinces_var.GetValue]§!"
+ EDG_BOH_mission_commune_1_19.effect.tt:0 "Upgrades the §TCommunal Takeover§! mechanic: from now on, every §Y1§! province actually taken over adds §G+1§! Basic Resources and §G+1§! Production Resources to our reserves\n\nThe §YAggressive Expansion§! caused by a takeover falls from §Y4§! to §G3§!"
+ EDG_BOH_mission_commune_1_21_title:0 "Field Supply Network"
+ EDG_BOH_mission_commune_1_21_desc:0 "As one trade road and river port after another falls into the hands of the Commune, the provisions, ores and wares counted at the front flow without cease to the rear along with the wagon trains. The victories of the front quickly become raw materials for the workshops behind it and surplus grain for the barns, so that the battle standards of the Commune may press on ever farther."
+ EDG_BOH_mission_commune_1_21.seized.tt:0 "Seize a total of at least §Y50§! provinces through §TCommunal Takeover§!\nCurrently: §Y[Root.EDG_BOH_commune_seized_provinces_var.GetValue]§!"
+ EDG_BOH_mission_commune_1_21.effect.tt:0 "Upgrades the §TCommunal Takeover§! mechanic: from now on, for every §Y1§! province actually taken over, the amount added to our reserves of §YBasic Resources§! and §GProduction Resources§! rises to §G+2§!\n\nThe §YAggressive Expansion§! caused by a takeover falls from §Y3§! to §G2§!"
+ EDG_BOH_mission_commune_2_18_title:0 "Parish Commune Academies"
+ EDG_BOH_mission_commune_2_18_desc:0 "Now that the borders of the Commune have crossed mountains and passed from one family of tongues into another, the scholars of Charles University in Prague alone can no longer bear the burden of so much church business and so many documents. In every newly formed diocese the Commune opens local academies, and in the language of the place trains a new generation of clerks, clergy and keepers of accounts."
+ EDG_BOH_mission_commune_2_20_title:0 "Register of the Whole Realm"
+ EDG_BOH_mission_commune_2_20_desc:0 "By means of the clerks trained in the local academies and the municipal courts, the Commune has for the first time entered the townsfolk, the acres of ploughland and the output of the workshops of peoples of different tongues into one and the same set of books. A clear register has taken the place of the lords' tangled feudal deeds, and so even a vast territory may be run in good order."
+ EDG_BOH_mission_commune_2_22_title:0 "The Joint System of the Communes"
+ EDG_BOH_mission_commune_2_22_desc:0 "From the council halls of country parishes to the great assembly of the Commune in Prague, the courts, academies and counting houses of every region are joined into one by regular post roads and correspondence. However many mountain ranges and rivers may lie between, every town that has joined the Commune can be run smoothly by the same Statutes."
+ EDG_BOH_commune_grant_non_czech_university.tt:0 "Build a §YUniversity§! free of charge in up to §Y3§! §Gcore provinces of non-Czech culture§! under our rule that have no §YUniversity§!, giving preference to those with high development"
+ EDG_BOH_mission_commune_4_18_title:0 "Synod of the Chalice Pastors"
+ EDG_BOH_mission_commune_4_18_desc:0 "The gospel of the Hussites is spreading from the mountains of Bohemia to the four quarters. Pastors of every region and delegates of every parish gather under one roof to make uniform the rites of the chalice and the rules of preaching, that the order of the Commune's church may the more quickly strike root in every newly joined town."
+ EDG_BOH_mission_commune_4_18.effect.tt:0 "From now on the '§YCommune Consolidation§!' modifier lasts only §Y3§! years, all Tier §YI§! '§YCommune Consolidation§!' modifiers under our rule are §Yremoved§! at once, and its effects are improved as follows:"
+ EDG_BOH_mission_commune_4_20_title:0 "Church Lands to the Commune"
+ EDG_BOH_mission_commune_4_20_desc:0 "The manors of the monasteries, the woodlands in the name of the churches and the storehouses of the tithe are all given into the keeping of the Commune, to be used for mending roads, running schools and relieving the poor. Thus the towns and villages that drink of the same chalice may join the system of the Commune at a lighter price."
+ EDG_BOH_mission_commune_4_20.effect.tt:0 "When carrying out §YCommune Integration§!, §YHussite§! provinces are dealt with first\n\nFrom now on, when carrying out §YCommune Integration§!, the §YBasic Resources§! and §GProduction Resources§! cost of §YHussite§! provinces is each reduced by a further §G2§!\n\nUnlocks the §Ypreference for fellow believers§! of §YCommune Integration§!"
+ EDG_BOH_mission_commune_4_22_title:0 "The Law of God"
+ EDG_BOH_mission_commune_4_22_desc:0 "The church synods of Prague and the dioceses have jointly promulgated one Law of the Commune, which restrains officials and local strongmen, and shields townsman and farmer alike. Clear and strict rules quickly smooth away the suspicions and estrangements left behind by the war, and before long the newly taken towns are set safely upon their proper course."
+ EDG_BOH_mission_commune_4_22.effect.tt:0 "From now on the '§YCommune Consolidation§!' modifier lasts only §Y1§! year, §TCommunal Takeover§! removes a further §G5§! years of Separatism, all lower-tier 'Commune Consolidation' modifiers under our rule are §Yremoved§! at once, and its effects are improved as follows:"
+ EDG_BOH_mission_commune_5_19_title:0 "Cadastre of the Commune"
+ EDG_BOH_mission_commune_5_19_desc:0 "Surveyors and deacons of the Commune have walked every field path, mine pit and workshop of the dioceses new and old, measuring the land afresh and drawing up a single cadastre. Once rid of the muddled accounts and repeated levies left behind by the old lords, the cost of integrating each new province has fallen sharply."
+ EDG_BOH_mission_commune_5_19.effect.tt:0 "§G-1§! base cost per province of §YCommune Integration§!"
+ EDG_BOH_mission_commune_5_21_title:0 "Interregional Workshop League"
+ EDG_BOH_mission_commune_5_21_desc:0 "The glassworks of Bohemia, the iron furnaces of Silesia and the mines of Slovakia have formed a league of mutual aid across the regions, and raw materials and finished goods flow freely along the common post roads. As soon as a town newly made a core is joined to this network of workshop and mine, local order and production are quickly set upon their proper course."
+ EDG_BOH_mission_commune_5_21.effect.tt:0 "§G-1§! base cost per province of §YCommune Integration§!\n\nWhenever a province is made a core through §YCommune Integration§!, that province gains §G-15%§! Autonomy"
+
+ EDG_BOH_mission_tapol_3_1_title:0 "The War of the Holy Grail"
+ EDG_BOH_mission_tapol_3_1_desc:0 "After the Sixth Crusade withdrew, Bohemia spent several years putting its city walls and workshops in order again. On the highroad outside Prague, newly built ironclad war wagons and gun trains stand mustered, and the warriors called up from every county are all at hand. The Commune is no longer content to stay within its ring of mountains and wait for the enemy to come. It is time to carry the Manifesto to All Christendom and the banner of the chalice beyond the mountains."
+
+ EDG_BOH_mission_tapol_hub_3_4_title:0 "The Toppled Tower"
+ EDG_BOH_mission_tapol_hub_3_4_desc:0 "From the northern foot of the Ore Mountains to the banks of the Rhine, and on to the seven hills of Rome south of the Alps, the high tower that the old Empire and the Holy See raised upon fiefs, crushing taxes and edicts has stood for hundreds of years. The great army of the Commune marches out of the mountains, to shatter the old order of these lands piece by piece."
+ EDG_BOH_mission_tapol_hub_3_4.auto.tt:0 "Completed automatically by the event '§YManifesto to All Christendom§!'"
+ EDG_BOH_mission_tapol_hub_3_4.effect.tt:0 "Formally opens the first theatre of war, '§YThe Toppled Tower§!', and the casus belli '§YExpedition: The Tower§!'"
+
+ EDG_BOH_mission_tapol_hub_3_5_title:0 "Chariot of Fire"
+ EDG_BOH_mission_tapol_hub_3_5_desc:0 "East of Silesia there is nothing but endless plains and great rivers. In days gone by, the war wagons of a Hussite expedition rolled all the way to the Baltic Sea. Now the wagon trains of the Commune muster once more on the eastern border, ready to carry the Statutes of the Commune to Poland, to the shores of the Baltic and to the boundless plains of Rus'."
+
+ EDG_BOH_mission_tapol_hub_2_6_title:0 "Star of the East"
+ EDG_BOH_mission_tapol_hub_2_6_desc:0 "South-east along the Morava and the Danube, unbroken river valleys and mountains lead to the Balkans and the Bosporus. There lie the domains of the old empire and one toll post upon another, and there too survive the ancient rites of the East, so deeply bound up with Moravia. The barges and foot soldiers of the Commune shall go down with the river, and light the lamps of the East anew."
+
+ EDG_BOH_mission_tapol_hub_3_6_title:0 "Day of Judgement"
+ EDG_BOH_mission_tapol_hub_3_6_desc:0 "The royal court on the banks of the Seine squeezes the countryside with salt tax and land tax, while south of the Pyrenees the Inquisition still locks up men's hearts with secret denunciations and the stake. The Waldensian brethren and the clerks of the Commune who march west with the army carry proclamations in the mother tongue, and will spread open the ledgers of the old order in the broad light of day."
+
+ EDG_BOH_mission_tapol_hub_4_6_title:0 "The Promised World"
+ EDG_BOH_mission_tapol_hub_4_6_desc:0 "A hundred years ago, the manuscripts of John Wycliffe crossed the North Sea to Prague and set the pulpits of Bohemia ablaze. Now the sailing ships of the Commune hoist their canvas in the harbours of the north, to carry the flame of the chalice back to the homeland of the one who went before, and to bring the Commune to the mining towns and fjords of Scandinavia."
+
+ EDG_BOH_mission_tapol_t1_2_1_title:0 "Return to Zwickau"
+ EDG_BOH_mission_tapol_t1_2_1_desc:0 "The spruce woods on the northern slopes of the Ore Mountains are riddled with the galleries of silver mines, and looking down the valleys one sees, set out in turn, the red-brick fortress of Meissen, the book fair of Leipzig and the old forest towns of Thuringia. Zwickau, at the foot of the mountains, still tells of the day when Thomas Müntzer preached to its miners and weavers. Yet the mines, the weaving sheds and the roads out of the mountains all along the northern foothills are still held fast by the lords of Saxony. Cross the ridge, take this gateway to the north, and bring the ironworks and grain roads along the way into the Commune, and the army marching north down the Elbe will have planted its foot upon its first firm stepping stone."
+
+ EDG_BOH_mission_tapol_t1_1_1_title:0 "Below the Elbe"
+ EDG_BOH_mission_tapol_t1_1_1_desc:0 "The sandy plains and pinewoods of Brandenburg stretch ever northward, until at last they sink into the damp, salty sea mists of Hamburg and Lübeck. At the mouth of the Elbe the masts stand like a forest, and red-brick warehouses line the quays, sending the salt, grain and timber of the interior out to the North Sea in a never-ending stream, while the Hanseatic Kontors and the tolls of the princes hold the waterway tight by the throat. Bohemia cannot remain forever landlocked behind its mountains. Go down with the current and take the lower Elbe and the ports of the north, and the timber and dockyards needed for an ocean-going fleet in days to come will be assured."
+
+ EDG_BOH_mission_tapol_t1_1_2_title:0 "Journey to the Weser"
+ EDG_BOH_mission_tapol_t1_1_2_desc:0 "The oak-clad hills of Hesse and the mountain streams of the Harz flow together into the Weser, which runs through the wheat fields of Brunswick and spreads out to the west into the meadows and peat moors of Westphalia. Half-timbered farmsteads and bleaching fields for linen are scattered along its banks, the old usages of the Vehmic courts live on beneath the ancient oaks, and the boundary stones of duchies great and small and of knightly fiefs crowd the highroads. This level corridor lies squarely between the Elbe and the Rhine. Sweep through both banks of the Weser and root out the castles that divide the road among them, and a safe artery of supply will be laid for the main army bound west to the Rhine."
+
+ EDG_BOH_mission_tapol_t1_2_3_title:0 "The End of Lothair"
+ EDG_BOH_mission_tapol_t1_2_3_desc:0 "The Rhine cuts through steep gorges of slate, its slopes on either side crowded with vineyard terraces and stone castles that look down upon the water, while to the west lie the iron-rich heights of Lorraine and the fertile fields of Alsace. In the palace chapel of Aachen the stone pillars that saw Charlemagne crowned are standing still, and beneath the spires of Cologne the old banners of the Carolingians and of Lotharingia still fly. So long as this heartland of the old Middle Francia remains in the hands of the ancient dynasty, the western wing of the Empire will always have some antique title to lean upon for its return. Only when our spears are pushed to both banks of the Rhine can the old dream that Lothair left behind be brought to its end for good."
+
+ EDG_BOH_mission_tapol_t1_1_3_title:0 "Flanders Ultimatum"
+ EDG_BOH_mission_tapol_t1_1_3_desc:0 "Beside the North Sea the Rhine, the Meuse and the Scheldt weave a dense net, sea walls and windmills enclose the low, flat polders, and the bell towers of Ghent, Bruges and Antwerp look down upon canal barges laden with woollens. In the north-east corner, Overijssel holds besides an elector's seat in the old Empire. The Field of the Golden Spurs once saw the weavers of Flanders break the pride of the knights, yet today the workshops and harbours of this land still pump their blood without cease into the courts of the princes. Present the cities of the Low Countries with a last ultimatum, cut off the fattest purse of the old order, and this land of crowded manufactories and fine North Sea harbours will soon become the Commune's fulcrum against Western Europe."
+
+ EDG_BOH_mission_tapol_t1_2_4_title:0 "The Double-Headed Eagle's Broken Wing"
+ EDG_BOH_mission_tapol_t1_2_4_desc:0 "Outside the election chapel of Frankfurt and the council hall of Nuremberg, the double-headed eagle, black upon gold, is still carved upon countless gates and boundary stones. The Golden Bull that Karl IV left behind, with its law of electors and its charters, is still patching together the tottering old order of the Empire for the princes. As long as the imperial crown has not fallen, the lords of Germany will always be able to rally a counter-attack in the Empire's name. Let the army drive straight at the Emperor's seat and tear down that banner of black feathers on gold with its own hands, and the remnants of the old Empire can never be pieced together again."
+ EDG_BOH_mission_tapol_t1_2_4.dismantle_hre.tt:0 "Dissolve the §YHoly Roman Empire§!"
+
+ EDG_BOH_mission_tapol_t1_5_1_title:0 "Upon the Danube"
+ EDG_BOH_mission_tapol_t1_5_1_desc:0 "Beyond the fir woods of the Bohemian Forest, the upper Danube rushes through a wide valley, and the ancient stone bridge of Regensburg joins the wheat fields, hop poles and red-tiled river port of either shore. On the banks of the Isar stand the castles and monasteries of the Wittelsbach states, and this river valley has ever been the springboard where our foreign foes muster to cross the border. Be the first to stride out of the forest and take Bavaria, and we shall both pull out the thorn that has long festered in our south-western frontier, and seize the granaries and crossings for the army that is to march south into the Alps."
+
+ EDG_BOH_mission_tapol_t1_4_1_title:0 "The Judgement of Swabia"
+ EDG_BOH_mission_tapol_t1_4_1_desc:0 "The terraces and half-timbered towns on both banks of the Neckar roll away to the south-west, and once past the limestone heights of the Swabian Jura one may see, on a clear day, the snowy peaks of the south across Lake Constance. Nuremberg, Augsburg and the close-packed fiefs of the imperial knights are scattered among them, and outside the lakeside city of Constance there still remains that patch of grass where once they burned Jan Hus. The lords of southern Germany have always used this land as the outpost where they gather their forces and seal off the mountains. March west and trample flat this hotbed of counter-attack, and settle at the same time the account that has hung open since Constance."
+
+ EDG_BOH_mission_tapol_t1_5_2_title:0 "Oath of the Mountains"
+ EDG_BOH_mission_tapol_t1_5_2_desc:0 "The hills of southern Germany come to an abrupt halt at the foot of the snowy Alps. The deep valley of the Inn in Tyrol is full of silver mines, and the Brenner and Saint Gotthard passes wind their way between sheer cliffs and streams of melted snow. On the Rütli meadow above Lake Lucerne, the mountain folk, with halberd and oath, time and again drove back the governors from without and kept the self-rule of their villages below the snow line. These few high and bitter mule tracks lock fast the throat of all traffic between north and south. Only with the mining valleys of Tyrol and the passes of the Alps in our control will the war wagons and grain trains bound south for Italy be free of all fear for their rear."
+
+ EDG_BOH_mission_tapol_t1_4_3_title:0 "Fire of Lombardy"
+ EDG_BOH_mission_tapol_t1_4_3_desc:0 "Out of the perilous passes on the southern foot of the Alps, poplars and mulberry groves spread along the irrigation canals across the Po Valley, and close behind come the deep-water trading ports of Liguria and the olive-clad hills of Tuscany. Lombardy holds in its grip the power of the electoral archbishopric of Milan, and its crowded weaving sheds and banking houses have for years fed the old order with their blood. Only in the deep valleys of Piedmont do the Waldensian villages still quietly tend the faint fire of reading the scriptures in their mother tongue. Let the army stride on into the heart of northern Italy and take these wealthy workshops and trading houses, and the sparks hidden in the valleys will spread with the battle standards of the Commune over both banks of the Po."
+
+ EDG_BOH_mission_tapol_t1_5_3_title:0 "The Verdict of Saint Mark"
+ EDG_BOH_mission_tapol_t1_5_3_desc:0 "The silt of the lower Po spreads out salt flats and pale green lagoons along the northern shore of the Adriatic, where the warehouses and the Arsenal of Venice stand upon a forest of oaken piles, and the gilded domes of Saint Mark's dazzle the eye in the sea wind. South-east along the arrow-straight Via Aemilia, the red-brick porticoes of Bologna and the stone towns of the coast follow one upon another, and on every quay along the way is carved the badge of the winged lion. By its monopoly of the salt tax and its galley fleets, the council of oligarchs has the gateway of the seas by the throat. Overturn these merchant lords and take over the shipyards of the lagoon, and the Commune will have the foundation of a navy that looks out over the Mediterranean."
+
+ EDG_BOH_mission_tapol_t1_4_4_title:0 "Babylon Falls"
+ EDG_BOH_mission_tapol_t1_4_4_desc:0 "Stone pines and the brick aqueducts of ancient Rome flank the winding Tiber, and within the walls of the seven hills stand the Castel Sant'Angelo and the palaces of the Holy See. Farther south, Vesuvius looks down upon the Bay of Naples, and white stone villages and olive groves stretch all the way to the foot of smoking Etna, on the far shore of the Strait of Messina. The throne of the Pope, which called forth one crusade after another, is bound tightly to the manors of the southern Italian lords. This is that very Babylon the Great, seated high upon many waters, of which the Hussite preachers spoke. March to the banks of the Tiber, cross on over the Strait of Messina, strip the Holy See of its worldly domains and feudal fiefs, and this great city of the old days, which has weighed upon the head of Europe, will have no strength left to strike back."
+ EDG_BOH_mission_tapol_t1_4_4.catholic.tt:0 "All nations whose religion is §YCatholic§! suffer §R-100§! Prestige and §R-3§! Stability!"
+
+ EDG_BOH_tapol_theater_unlocked.tt:0 "All concluding missions of the current theatre have been completed"
+
+ EDG_BOH_tapol_commune_seize_area.tt:0 "Carry out a §TCommunal Takeover§! of every foreign province occupied by us within the target area, and apply '§YCommune Consolidation§!' to it"
+ 
+ EDG_BOH_tapol_theater_complete_unlock.tt:0 "The §Yconcluding missions§! on both sides of this theatre have been completed, §Yunlocking§! the next §Ytheatre of the expedition§!"
+ EDG_BOH_tapol_theater_wait_other_end.tt:0 "The next §Ytheatre of the expedition§! will be unlocked once the §Yconcluding mission on the other side§! of this theatre has been completed"
+ 
+
+ EDG_BOH_mission_tapol_t2_2_1_title:0 "The Shore of Danzig"
+ EDG_BOH_mission_tapol_t2_2_1_desc:0 "More than a hundred years ago, a Hussite expedition fought its way across the plains, scooped up the brackish sea water from the sands of Danzig and carried it home to the mountains, yet in the end it could not stay. From Stettin, at the mouth of the Oder, to the delta of the Vistula, behind the low dunes and coastal pinewoods stand red-brick granaries and the old castles of the Teutonic Knights, which hold tight by the throat the passage of the inland's rye and timber to the sea. This time, when the great army comes again to the Baltic shore, it will not fill a jar with sea water and hurry home. Take the ports of Pomerania and West Prussia, and the wagon trains bound for the east will have gained a firm footing on the northern coast."
+
+ EDG_BOH_mission_tapol_t2_1_1_title:0 "The Amber Spit"
+ EDG_BOH_mission_tapol_t2_1_1_desc:0 "The slender Curonian Spit parts the lagoon from the white breakers of the open sea, and after the autumn gales golden amber may often be picked up on the seaweed-tangled beach. East of Kralovec on the Pregel, the city named for a king of Bohemia of old, lie the rainy oak woods and marshy lowlands of Samogitia. From here the Amber Road of old ran south to Central Europe, and today the stone castles and ferry tolls entrenched along the coast hold the highroad to the north in a deadly grip. Sweep north-east along the spit and the wetlands, take firm hold of this shore that still bears the name of an ancient king, and nothing will bar the gateway of the Gulf of Riga that lies ahead."
+
+ EDG_BOH_mission_tapol_t2_1_2_title:0 "Masts of the Gulf of Riga"
+ EDG_BOH_mission_tapol_t2_1_2_desc:0 "As the spring ice melts, the mouth of the Daugava is crowded with cogs. Their tall oaken masts seem to merge with the fir woods on the shore into one forest, and between the wooden wharves hangs the pungent breath of pine tar and hempen rope. From Courland and the Gulf of Riga north to the old limestone towns of Estonia, and on to the river fortress of Narva and the mist-shrouded mouth of the Neva, trading posts and knightly fortresses thread the whole sea lane together, and take their toll by day and night of the flax, beeswax and ship timber of the forests of Eastern Europe. Seize this line of fine harbours and dockyards that looks out over the eastern shore of the Baltic, and the landlocked Commune will truly have taken command of the shipping and shipbuilding of the north."
+
+ EDG_BOH_mission_tapol_t2_2_3_title:0 "The Soughing Pines of Vilna"
+ EDG_BOH_mission_tapol_t2_2_3_desc:0 "Leave the sea wind behind and turn inland, and there spread out in turn the ancient oaks and wetlands of Podlachia and the red pine forests of the Neman valley, where morning mist hangs low over the glacial lakes, and the wind passing over the hills stirs up wave upon wave of soughing pines. On the hill where, so the legend goes, an iron wolf once howled, stands the ancient city of Vilna at the meeting of two rivers, and in the wilds around it are scattered the tree hollows of wild bees and the manors of lords. This dense forest lies wedged between the coast and the heart of Eastern Europe. If the old powers are left to entrench themselves upon our flank among its tracks and swamps, the army bound north for the great lakes will never sleep easy. Only by driving straight into this sea of pines and taking Vilna can the waist of our eastern front be made wholly secure."
+
+ EDG_BOH_mission_tapol_t2_1_3_title:0 "The Frozen Lake of Ilmen"
+ EDG_BOH_mission_tapol_t2_1_3_desc:0 "Lake Peipus, Lake Ilmen and the reed-grown Ladoga are strung together in the north into a net of waters, which after a few freezing rains sets into a hard, snow-covered road of ice. The white stone citadel of Pskov guards the western marches, and Novgorod on the Volkhov was once the great mart of the Varangian way, whose citizens took counsel to the sound of the veche bell and scratched their contracts on birch bark. But that bell of freedom has long since been silenced by the tax decrees of princes and boyars. While the lakes are frozen and wagons and horses can drive straight across, take the two ancient cities and Karelia at one sweep, and the gates of all the waterways of northern Rus' will be thrown open."
+
+ EDG_BOH_mission_tapol_t2_2_4_title:0 "Frozen Harbours of the White Sea"
+ EDG_BOH_mission_tapol_t2_2_4_desc:0 "North again from the timber-built river posts of Vologda and Beloozero, the Northern Dvina passes through seas of fir forest and snow-covered tundra, and flows into the White Sea, locked for half the year in drifting ice. Beneath the low slanting winter sun, the Pomors put up smoking wooden huts upon the icy shore to boil their salt, and go out to fish in round-bottomed koch boats that the floes lift up but cannot crush. Yet for years they have been forced to pay the princes of the south a heavy tribute of furs and sea salt. This remote waterway of the far north is the deep back garden that the states of Eastern Europe keep hidden beyond the snow line. Follow the Northern Dvina to Arkhangelsk and northern Karelia, bring all these frozen harbours and forests into the Commune, and the northern wing of our eastern campaign is sealed for good."
+
+ EDG_BOH_mission_tapol_t2_4_1_title:0 "The Salt Road of the Vistula"
+ EDG_BOH_mission_tapol_t2_4_1_desc:0 "Deep in the shafts of Wieliczka, south of Kraków, grey-white galleries of rock salt wind on for miles, and the sound of the salt-hewers' hammers never ceases by day or night. Above ground, flat-bottomed boats laden with blocks of salt and rye pass down the Vistula through the hills of Sandomierz, the crossing of Warsaw and the broad wheat fields of Greater Poland, on their way to the harbours of the north. By virtue of their ancient rights beneath the walls of Wawel and the forced labour of one manor upon another, the nobles of Poland have locked all the salt tax and granaries of this rich valley into their own purses, and kept the eastern marches of the West Slavs behind the hedges of the old order. Trample flat the strongholds of the nobles along the upper and middle Vistula, take the whole salt road and its granaries firmly in hand, and the armies marching east will at last be freed of all care for the pay and bread behind them."
+
+ EDG_BOH_mission_tapol_t2_5_1_title:0 "Waves of Wheat on the Black Earth"
+ EDG_BOH_mission_tapol_t2_5_1_desc:0 "Beyond the beech-clad slopes at the northern foot of the Carpathians, the land suddenly unfolds, and deep, rich black earth spreads across the gentle rolling plains of Galicia, Volhynia and Podolia. At the start of every summer, the wind passes over endless fields of wheat and rye and turns up wave upon wave of mingled green and gold, among which stand, like jewels, the stone-built market of Lviv and the timber stockades of the Dniester. This fertile granary, known as Red Ruthenia, has always been a prize over which princes and marcher lords contend, and its plentiful harvests are for ever carted off to the rear to feed their soldiers. Let the great army stride on across the San and the Bug and gather this black earth into its hand, and on the long expedition to come it will never again fear the want of bread."
+
+ EDG_BOH_mission_tapol_t2_5_2_title:0 "The Golden Gate of the Dnieper"
+ EDG_BOH_mission_tapol_t2_5_2_desc:0 "The broad Dnieper bends slowly beneath the steep loess cliffs of its right bank, and atop the cliffs the domes of Saint Sophia and the stone ruins of the ancient Golden Gate stand out sharply against the clear sky. East along the river, the old forest castles and prairie grasslands of Chernigov roll all the way to the valley of the Donets. This land was once the cradle of the states of ancient Rus', from which caravans and the bells of chapels went out to the four quarters, but after year upon year of war and the feuds of lords it has become no more than a crossroads in the heart of Eastern Europe. Bring our spears to the banks of the Dnieper and knock open the ancient Golden Gate of Kiev, and the crossings of the great river that joins north and south will all be ours. Whether we then point north to White Rus' or march east upon Moscow, we shall hold the pivot from which to advance or withdraw at will."
+
+ EDG_BOH_mission_tapol_t2_4_3_title:0 "Birchwoods and Flax Fields"
+ EDG_BOH_mission_tapol_t2_4_3_desc:0 "North of the reed beds and forest swamps on the flood plain of the Pripyat, pure white birchwoods alternate with stretches of flax in pale blue bloom, all the way past Minsk and Polotsk to high-walled Smolensk. At the edges of the ponds, bundles of flax lie steeping all year round until the fibre can be stripped, the forest clearings are heaped with felled birch for firewood, and across this watershed the headwaters of the Dnieper and the Daugava pass quietly by one another. Smolensk has long been called the western gate of Rus', and has ever been the first iron chain to bar the road of great armies out of the west. Pass through the birchwoods, root out this fortress upon its high cliff, and the heartland of the East European Plain will lie wholly exposed to the cannon of the Commune."
+
+ EDG_BOH_mission_tapol_t2_5_3_title:0 "Frost on the Volga Plains"
+ EDG_BOH_mission_tapol_t2_5_3_desc:0 "With the first few frosts of late autumn, the broad plains of the Oka and the upper Volga are covered with a layer of dazzling white, and the muddy roads along the rivers freeze as hard as iron. The white stone churches of Vladimir and Suzdal, the red-brick Kremlin on the Moskva, and the timber fortresses of Ryazan and Yaroslavl scattered among the snowy woods together uphold the seat of power of the princes and great boyars of Rus'. The armies that have invaded this land have ever spent their strength in the long winter cold and upon endless supply lines, but the frozen plains are also the best of roads for heavy cannon and columns of great wagons. Cross the valleys of the Oka and the Volga early, while the winter frost still seals the roads, strike straight at the old lairs of the princes, and no resistance worth the name will ever again be pieced together on the plains of the east."
+ EDG_BOH_mission_tapol_t2_5_3.claim.tt:0 "Gain §Gpermanent claims§! on all colonised provinces in §YEastern Rus'§! and the §YEuropean Urals§!"
+
+ EDG_BOH_mission_tapol_t2_4_4_title:0 "The Snowy Ridge of the Urals"
+ EDG_BOH_mission_tapol_t2_4_4_desc:0 "Cross the wide ice of the middle Volga and go on toward the east, and the rolling sea of conifers gradually rises until it runs at last against the ridge of the Urals, dark with pine and fir and white with everlasting snow. The deep valleys of the Kama and of Perm conceal rich veins of copper and iron and natural springs of brine, the walls of Kazan look down from their high terrace upon the trade roads where Volga and Kama meet, and fur trappers, miners and river traders have made their living for generations on the edge of forest and snow. This snowy ridge, stretching for a thousand leagues, is the easternmost natural boundary stone of Christian Europe. Plant our battle standards upon every saltern and mining town of the eastern bank of the Volga and the western foot of the Urals, and from the shores of the Baltic to the edge of Asia the whole vast land of Eastern Europe will belong at last to the Commune."
+
+
+ EDG_BOH_mission_tapol_t3_2_1_title:0 "Gateway of the Eastern March"
+ EDG_BOH_mission_tapol_t3_2_1_desc:0 "Once it has broken out of the Bavarian forests, the Danube suddenly widens in the Vienna Basin, and hard by on its southern side lie the valleys of Styria, whose mountains are full of iron, and the passes of Carniola that lead to Trieste. This corridor, called since ancient times the Eastern March, has for years relied upon its stout walls and riverside tolls to keep Moravia shut out north of the eastern foot of the Alps. March south across the river by way of the Morava valley, be the first to seize Vienna and the iron-bearing passes of the eastern Alps, and the Commune will hold in a single grasp the throat that looks down upon both the Adriatic and the Balkans."
+
+ EDG_BOH_mission_tapol_t3_1_1_title:0 "The Harbour of Ragusa"
+ EDG_BOH_mission_tapol_t3_1_1_desc:0 "Beyond the limestone ridges of the Dinaric Alps, the plains of Slavonia on the Sava and the winding stony shores of Dalmatia are revealed one after the other, and more than a hundred limestone islands shield the coastal waters like a screen. In the south, the fine deep-water port of Ragusa, with its powerful fleet and the stone walls that guard the city, keeps the furs and silver of the Balkan interior and the spices and salt of the Mediterranean tight in the hands of its merchant nobles. Press south all along the coasts of Croatia and Dalmatia, take this line of trading harbours with their backs to the mountains and their faces to the sea, and nothing will any longer hinder us upon the eastern sea lane of the Adriatic."
+
+ EDG_BOH_mission_tapol_t3_1_2_title:0 "The Old Bridges of the Drina"
+ EDG_BOH_mission_tapol_t3_1_2_desc:0 "The emerald Drina cuts through gorge after gorge between Bosnia and Serbia, and only a few old bridges of stone arches join the perilous mountain roads on either side. To the north is the fortress of Belgrade, where Sava and Danube meet, and to the south the mountain mining country of Raska, with its deep hoard of silver. Crags and mountain towns crossing and recrossing one another leave a foreign foe hardly able to take a step, and cut the western Balkans into iron-hooped barrels, easy to hold and hard to storm. Press on over the bridges of the Drina, pluck out one after another the castles of the valleys and the great silver towns, and the gates to the heart of the Balkans will swing wide open."
+
+ EDG_BOH_mission_tapol_t3_2_3_title:0 "The Chanting of Ohrid"
+ EDG_BOH_mission_tapol_t3_2_3_desc:0 "When the disciples of Cyril and Methodius left Moravia long ago, they built their monasteries beside the clear waters of Lake Ohrid, copied the scriptures in the Slavic mother tongue, and carried on to this day the ancient rites that had come from Thessaloniki. An old stone road, the Via Egnatia, passes through the perilous mountain defiles of Albania, straight from the Adriatic coast to the plains of Macedonia and the gulfs of the Aegean, but after years of war and one toll post after another it falls daily into greater ruin. March east along the ancient road and link up the cities of Albania and Macedonia, and we shall both cut the land artery of the Balkan Peninsula through the middle, and join once more the broken thread between Bohemia and the mother-tongue chanting of the East."
+
+ EDG_BOH_mission_tapol_t3_1_3_title:0 "The Attic Peninsula"
+ EDG_BOH_mission_tapol_t3_1_3_desc:0 "The Pindus Mountains part the perilous valleys of Epirus from the broad wheat fields of Thessaly, and going south, only by the narrow pass of Thermopylae may one set foot upon the peninsula of Attica, where the strait of Euboea keeps one company and ruins of marble stand in silence. The high terrace of the Acropolis of Athens and the old harbour of Piraeus look down upon the blue bay, and from ancient times to the present, any mighty army out of the north has first had to pass through this perilous corridor of Thessaly and Central Greece. When our army has crossed the mountain passes and driven far to the south, and Attica's ports and land roads are in our control, the mountains of the Morea beyond will have no more fastness to rely upon."
+
+ EDG_BOH_mission_tapol_t3_2_4_title:0 "Lamps of the Aegean"
+ EDG_BOH_mission_tapol_t3_2_4_desc:0 "Beyond the isthmus of Corinth, narrow as a wasp's waist, the rugged, castle-studded peninsula of the Morea thrusts deep into the Mediterranean, while to the east lie scattered the Aegean islands, all the way to Crete. When night has fallen, the island harbours and the headlands of the straits light their beacons one by one, and countless galleys patrol the waterways under cover of the islands, keeping strict watch upon the southern sea road to the Bosporus. Sweep through the Peloponnese, seize the anchorages and lighthouses of the Aegean island by island, and all the waters on the left wing of the eastern campaign will be pacified, and the flank of the ancient city upon the strait left wholly exposed before the fleet of the Commune."
+
+ EDG_BOH_mission_tapol_t3_4_1_title:0 "Both Banks of Buda"
+ EDG_BOH_mission_tapol_t3_4_1_desc:0 "The mining towns and vineyard slopes at the southern foot of the Slovak mountains descend gently to the Danube. At Visegrád the rushing river turns sharply south, setting the ramparts of Buda, high upon their limestone cliff, face to face across the water with the markets of Pest on the level eastern shore, while to the west stretch the pale green waters of Lake Balaton and the high terrace of Esztergom Cathedral. However the royal power of this valley may change hands, the group of fortresses that guards the river's great bend and the western foot of the Carpathians has ever been the iron sluice that shuts the waterway south out of Central Europe. Press on across the Váh and be the first to seize Buda and the cities of Transdanubia, and only then can the barges of the Commune run with the current straight into the heart of Pannonia."
+
+ EDG_BOH_mission_tapol_t3_5_1_title:0 "Pastoral of the Puszta"
+ EDG_BOH_mission_tapol_t3_5_1_desc:0 "Out of the eastern gate of Pest the hills suddenly retreat below the horizon, and beneath a clear sky the grasslands of the Puszta and the slow windings of the Tisza spread out a level basin without end. Among the reed beds, herds of long-horned grey cattle and fine horses graze with lowered heads, tall sweep wells stand at the entrance of every village, and the wine cellars of the northern slopes of Tokaj and the granaries dotted over the plain are as many as the stars. This broad expanse of pasture and barn has for years sent an endless supply of warhorses and army grain to the lords of the south, and its open country lets heavy cavalry gallop as far as it pleases. March east to sweep away the knightly manors of the Alföld, gather in the herds and wheat barns of both banks of the Tisza, and the army bound south for the Balkans will have horseflesh and provisions that never run dry."
+
+ EDG_BOH_mission_tapol_t3_5_2_title:0 "The Land of Seven Cities"
+ EDG_BOH_mission_tapol_t3_5_2_desc:0 "In the east the Carpathians bend round in a high, steep wall, and hold the rolling uplands, dense forests and valleys of silver and salt of Transylvania tightly enclosed at their centre. Kronstadt, Hermannstadt and the rest of the seven old towns are set out in turn along the passes, and the thick stone outer walls of their churches have arrow towers and grain cellars of their own, so that they can shelter the country folk in time of war and let no foreign enemy take one step beyond them. Whoever holds this fortress of mountains, so easy to defend and so hard to storm, may look down from on high upon the throat of the lower Danube and the southern edge of Eastern Europe. Go up the valley of the Mures and storm the seven cities of the highland one by one, tear down this strong line of defence laid along the eastern ridge of the Carpathians, and the gates to Wallachia and the plains of the Black Sea will swing open with it."
+
+ EDG_BOH_mission_tapol_t3_4_3_title:0 "Rapids of the Iron Gates"
+ EDG_BOH_mission_tapol_t3_4_3_desc:0 "Where the Carpathians strike against the Balkan Mountains, the racing Danube is suddenly drawn in, and its waters dash against hidden reefs and raise white whirlpools. Only when it has burst out of the perilous gorge of the Iron Gates does it grow wide and slow again on the flood plains of Wallachia and Moldavia. Eastward to the Prut and the reed-choked delta where the river meets the sea, unbroken oak woods, pastures and riverside timber forts guard a long corridor of land and water. In days gone by, every time the ships that plied between the Black Sea and Central Europe passed the Iron Gates, they had to leave part of their wealth behind at one toll after another, to the posts on either bank and the lords along the shore. Force the gorge, go down with the current and gather in the northern bank of the lower Danube all the way to the mouths on the Black Sea, and the Commune will both have sealed off for good the danger from the wild plains of the east, and joined the whole course of the great river into one unhindered road."
+
+ EDG_BOH_mission_tapol_t3_5_3_title:0 "Passes of the Balkans"
+ EDG_BOH_mission_tapol_t3_5_3_desc:0 "For hundreds of miles the Balkan Mountains lie across the southern bank of the lower Danube, and only a few perilous passes such as Shipka, where the wind and snow howl, lead to their southern slopes. North of the range the cliff city of Veliko Tarnovo stands above its abyss, and at the eastern end the stone ramparts of Silistra and the port of Varna look straight upon the muddy waves that beat on the shore of the Black Sea. This unbroken ridge has always been the last natural screen before Thrace and the ancient city upon the strait, and many a mighty army out of the north has broken its spears in the perilous valleys and by the sea. Divide our forces to seize the great towns of the western Black Sea coast and the passes of the Balkans, push the heavy guns up onto the high ridges to look down upon the plains of the south, and the distant walls upon the strait will already lie within our range."
+
+ EDG_BOH_mission_tapol_t3_4_4_title:0 "Morning Star over the Golden Horn"
+ EDG_BOH_mission_tapol_t3_4_4_desc:0 "The morning wind of the Bosporus passes over the rolling wheat fields of Thrace and the old bridges of Adrianople. Where sky and sea are joined, the triple stone walls of Theodosius and the Golden Horn, barred by its iron chain, stand in silence, and the vast dome of Hagia Sophia looks down between sea and sky upon the two continents of Europe and Asia. Since the age of Cyril and Methodius, this capital of the East, which once preached in the mother tongue and shared communion in both kinds, has been bound to Moravia by blood, yet today, behind the iron walls of the old powers and the tolls of the straits, it is cut off from the heart of Europe. Bring our army beneath the triple walls, plant the battle standard of the chalice on both shores of the Golden Horn and at Gallipoli, and let the long-silent morning star of the East shine out anew over the waters of the Bosporus."
+
+ EDG_BOH_mission_tapol_t4_2_1_title:0 "Iron Hooves at Reims"
+ EDG_BOH_mission_tapol_t4_2_1_desc:0 "Beyond the wooded passes of Lorraine and the Vosges, the unbroken vineyard slopes of Burgundy and the ducal ramparts of Dijon spread out in turn, and on the plains of Champagne to the north, the towering twin spires of Reims Cathedral look down upon the ancient road by which the kings of France have gone to be crowned, one generation after another. The old nobles and vassals fleece the countryside with tolls at every ford and taxes upon wine, and make of this gateway to eastern France the last iron wall that guards the royal court. Let our iron hooves shatter the frost and snow of Champagne, and roll on over the gates of Dijon and Reims. Once the eastern screen of France has been cleft, the army will be able to fall without hindrance upon the heart of the Seine."
+
+ EDG_BOH_mission_tapol_t4_1_1_title:0 "The Seine in Flames"
+ EDG_BOH_mission_tapol_t4_1_1_desc:0 "The broad Seine winds through the fertile fields of the Île-de-France, where the spires and palaces of Paris and the royal tombs of Saint-Denis gaze at one another across the water. To the north it joins the wheat plains and fortresses of Picardy, and to the south lies the ancient city of Orléans, guarding the bend of the Loire. This seat of power, which has wrung all France dry with its salt tax, its land tax and its royal edicts, has raised the war banner of the fleur-de-lis time and again to crush dissenting voices and defend the old rites. Set fire to the royal tax offices and the manors of the nobles along the banks of the Seine, let a blaze that reaches to the heavens light up the walls of Paris, and the pride of the old dynasty that sat so high over Western Europe shall turn to ashes amid the rolling smoke."
+
+ EDG_BOH_mission_tapol_t4_1_2_title:0 "Barring the Channel"
+ EDG_BOH_mission_tapol_t4_1_2_desc:0 "The tides of the Seine estuary and the lower Loire pour into the Atlantic. Beneath the steep chalk cliffs of Normandy stand rows of stone sea-forts, and in the west the peninsula of Brittany keeps watch over the English Channel with its gales, its reefs, and the abbey of Mont-Saint-Michel alone upon the sea. With their fine harbours and tolls, the lords of the coast and their privateers have the north-western sea road tight by the throat, and hold open for our surviving enemies overseas a crossing by which they may strike back at any time. Sweep through the valley of the Loire, take the ports of Normandy and Brittany at one blow, fasten an unbreakable iron lock upon the southern shore of the Channel, and the front of the Commune need never again fear for its rear."
+
+ EDG_BOH_mission_tapol_t4_2_3_title:0 "The Broken Walls of the Papacy"
+ EDG_BOH_mission_tapol_t4_2_3_desc:0 "The melting snows of the western Alps gather into the rushing Rhône, which breaks through the perilous passes of Savoy and the Dauphiné, brushes past the desolate volcanic ridges of the Massif Central, and runs south all the way to the olive valleys of Provence. On its bank, the high thick stone walls of the Palace of the Popes in Avignon still stand grim and dark. This old capital, which once imprisoned and sheltered pope after pope, together with the domains of the bishops along the river, still clutches the tithe and the indulgence ledgers of the south of France in a deadly grip. March across the valley of the Rhône, pound the high papal walls of Avignon into broken ruins, and the last lair of the old Church west of the Alps will be destroyed with them."
+
+ EDG_BOH_mission_tapol_t4_1_3_title:0 "Riders of the Garonne"
+ EDG_BOH_mission_tapol_t4_1_3_desc:0 "Leave the castles of the Loire and go on to the south, and the gently sloping fields of Poitou gradually turn into the open pinewoods upon sand and the vineyards of Aquitaine, where the muddy yellow Garonne bears its wine boats towards the deep-water harbour of Bordeaux and the misty expanse of the Bay of Biscay. This rich domain on the western shore has ever been fertile soil in which knightly nobles and great sea merchants divided the spoils, and the strongholds of one manor behind another lie across the highroad to the south. Give the Commune's bold riders their head, and let them drive straight down through Poitou and the valley of the Garonne, rout the lords' knightly ranks like a thunderbolt, and seize the port of Bordeaux, and the gates of south-western France will stand wide open."
+
+ EDG_BOH_mission_tapol_t4_2_4_title:0 "The Old Fires of Albi"
+ EDG_BOH_mission_tapol_t4_2_4_desc:0 "The red-brick walls of Toulouse and the double stone ramparts of Carcassonne look down upon the burning hills of Languedoc. Farther south, the snow-white Pyrenees part France from Iberia like a giant blade. Two hundred years ago, in the name of a crusade, the Holy See washed these hills and wilds in blood, cast the towns of the Albigensians and all who thought otherwise together into the blazing pyres, and believed that the voice of defiance had been silenced for ever. Now the battle standards of the Commune come sweeping along the upper Garonne and the passes of the Pyrenees. Let us stir up with our own hands the old fires of Albi, silent these two hundred years, and let the old order of France meet its final reckoning upon this scorched earth."
+
+ EDG_BOH_mission_tapol_t4_4_1_title:0 "Wrecks of the Western Sea"
+ EDG_BOH_mission_tapol_t4_4_1_desc:0 "The fleet of the Commune leaves the shipyards of Italy and sails out to the west. Amid the deep blue waves of the Tyrrhenian Sea and the western Mediterranean appear in turn the steep red rocks of Corsica, the salt flats and forts of Sardinia, and the deep-water anchorages of the Balearic Islands. The galley fleets of the Crown of Aragon and the sea merchants of the coast have long been entrenched along these two chains of islands, using their reefs and straits to block the sea lanes and serve as a screen upon the water for the Iberian mainland. Storm the anchorages of both island chains in the teeth of the sea wind, send every ship of the old nobles that bars the way to the bottom of the western sea, and nothing will any longer impede the long sea road between Italy and Iberia."
+
+ EDG_BOH_mission_tapol_t4_5_1_title:0 "Blood and Beacons on the Eastern Shore"
+ EDG_BOH_mission_tapol_t4_5_1_desc:0 "Across the waves of the western Mediterranean, the saw-toothed mountains of Catalonia and the clamorous dockyards of Barcelona face straight into the eastern sea wind, and to the south they are joined to the fertile coastal plain of Valencia, covered with orange groves and irrigation ditches. Trusting in the stone batteries that crowd every headland and the city-states along the coast, the lords of Aragon flatter themselves that the great sea is moat enough to keep the war wagons of Bohemia off the peninsula. Force a landing on the coasts of Catalonia and Valencia under the cover of our warships, let the beacon towers fall one after another amid smoke, blood and fire, and the expeditionary army of the Commune will have driven its sharpest nail into the eastern shore of Iberia."
+
+ EDG_BOH_mission_tapol_t4_5_2_title:0 "The Last Days of the Inquisition"
+ EDG_BOH_mission_tapol_t4_5_2_desc:0 "Go up the valley of the Ebro and over the desolate high terraces of Zaragoza, and the parched, burning plateau of the Meseta spreads out without limit before the eye, where the old stone castles of Castile and the city of Toledo, high upon its cliffs above the Tagus, look down upon every highroad from Murcia to the central heartland. Here is the very nest of the Spanish Inquisition. Secret denunciations, dungeons, and the stakes that burn day and night in the public squares have for years kept the people of the peninsula locked in deathly silence and fear. Let our two armies close upon the heart of the plateau, smash open the gates of Toledo and Castile, and bring this Inquisition, which does its cruelties in the name of God, to its utter end."
+
+ EDG_BOH_mission_tapol_t4_4_3_title:0 "The Pillars of Hercules Topple"
+ EDG_BOH_mission_tapol_t4_4_3_desc:0 "Beyond the ridge of the Sierra Morena and the scorched red pastures of Extremadura, the valley of the Guadalquivir unfolds beneath a blazing sun, and there rise in turn the stone ramparts of Granada beneath her snowy mountains, the river port of Seville laden with gold and silver, and the soaring grey cliffs of Gibraltar. The ancients called Gibraltar, which commands the throat between the Mediterranean and the Atlantic, the Pillar of Hercules, and the Iberian crown has gone so far as to take it for its emblem, vainly hoping to keep its dominion for ever upon overseas gold and silver and the tolls of the strait. March south, trample flat Upper and Lower Andalusia, lock fast the Strait of Gibraltar, and let the sea pillars that were the pride of the old empire come crashing down beneath the cannon of the Commune."
+
+ EDG_BOH_mission_tapol_t4_5_3_title:0 "The Pilgrims' Road Severed"
+ EDG_BOH_mission_tapol_t4_5_3_desc:0 "From the rainy iron valleys of the Basque Country all the way west, the steep Cantabrian Mountains hug the Bay of Biscay, where angry waves beat upon the shore, and the ancient road of León and the rocky passes of Asturias run at last into Galicia and its mist-wrapped cathedral of Santiago. Here the Catholic nobles of Iberia first launched their Reconquista, and for hundreds of years countless pilgrims in armour have gone west along these mountain roads, welding the banner of the saint and the privileges of the knights fast into one. Lead the army through the perilous peaks of the Cantabrians, strike straight for the far end of León and Galicia, sever for good this pilgrims' road that has endured for centuries, and let the arrogant myth of the Reconquista come here to its full stop."
+
+ EDG_BOH_mission_tapol_t4_4_4_title:0 "Burial of Sails at the World's End"
+ EDG_BOH_mission_tapol_t4_4_4_desc:0 "The Douro and the Tagus pass through the terraced gorges of Beira and the cork oak woods of the Alentejo, and at the wide estuaries of Porto and Lisbon they flow at last into the vast and boundless Atlantic, while in the far west the cliffs of Cabo da Roca look down upon the last shoreline of the European continent. The royal houses and ocean-going shipowners of Iberia once set sail from this line of ports, meaning to carry feudal fiefs and the commandments of the old Church on the sea wind to the very ends of the earth. Let the mighty armies of our two wings join and point to the west, storm Porto, Lisbon and the other ports, and bury the oceanic ambitions of the old world, with all its broken masts and sails, beneath the raging billows of the Atlantic. Upon the judgement of all Western Europe and Iberia, the curtain shall fall here."
+
+ EDG_BOH_mission_tapol_t5_2_1_title:0 "The Flame Returns to Oxford"
+ EDG_BOH_mission_tapol_t5_2_1_desc:0 "The white cliffs of Dover appear out of the salt sea mist. Looking inland, the Thames passes through the bridge towers and warehouses of London, joins in the west the stone colleges of Oxford and the rolling pastures of Wessex, and in the north-east spreads out the fertile plains of Cambridge and East Anglia. A hundred years ago, it was at the lecterns of Oxford that John Wycliffe turned the Bible into the mother tongue, and only when his manuscripts had crossed the sea to Prague was the light of the chalice kindled in Bohemia. Yet today that homeland is still locked tight by king and bishop. Land in the south of England from across the sea, take the cities of London and Oxford, and bring the flame that has burned across all Europe back with our own hands to the native country where the one who went before once taught."
+
+ EDG_BOH_mission_tapol_t5_1_1_title:0 "Morning Bell of the Lollards"
+ EDG_BOH_mission_tapol_t5_1_1_desc:0 "Leave the valley of the Thames and go north-west, and among the rolling hills between Trent and Severn are scattered weaving sheds and market towns, while to the west lie the rainy slate valleys of Wales and its deep pits of coal and iron. Lutterworth, outside Leicester, is where Wycliffe lived out his last days, and in Coventry and the countryside of the Midlands there hide still more Lollard brethren, beyond counting, who hold to the reading of the scriptures in the mother tongue, though for years the burning of books and the king's gallows have forced them into silence. Push on into the Midlands and the mountains of Wales, ring the morning bell for the downtrodden weavers, the miners and the faithful of the Lollards, and the embers in the heart of Britain will awaken in full."
+
+ EDG_BOH_mission_tapol_t5_1_2_title:0 "The Old Wall of the Pennines"
+ EDG_BOH_mission_tapol_t5_1_2_desc:0 "From south to north the desolate ridge of the Pennines cuts the middle and north of England in two. At its eastern foot are the towering stone minster of York and wide pasturelands, and across its northern end lies the ancient border wall that has survived from the age of Rome, parting north from south along the valley of the Tyne and the marshes of Cumberland. For generations the great nobles of the north and the castle lords of the borders have trusted to perilous mountain roads and the fortresses of the old wall to keep armies of their own, and made of this cold corridor a gate of stone that commands all traffic between north and south. Press on and sweep away the castles of Yorkshire and the Scottish borders, stride over the broken old wall at the foot of the Pennines, and the gateways of the Irish Sea and the Scottish Lowlands will both be in our grasp."
+
+ EDG_BOH_mission_tapol_t5_2_3_title:0 "The Emerald Unchained"
+ EDG_BOH_mission_tapol_t5_2_3_desc:0 "Beyond the wind-tossed currents of the Irish Sea, evergreen pastures, peat bogs and stone castles veiled in fine rain stretch from Dublin Bay all the way to the cliffs of Connacht that face the Atlantic, and the fine estuary harbours of Munster call to the lakes and uplands of Ulster from afar. For years this land known as the Emerald Isle has been doubly fleeced by feudal lords from without and strongmen from within, and countless tenants have not so much as a tile over their heads upon the very pastures they work. Cross the sea and land in the four provinces of Ireland, root out the lords' castles and feudal tolls along the coast, smash open with our own hands the heavy iron yoke about the neck of the emerald isle, and let north and south alike belong to the Commune."
+
+ EDG_BOH_mission_tapol_t5_1_3_title:0 "The Covenant of Edinburgh"
+ EDG_BOH_mission_tapol_t5_1_3_desc:0 "Beyond the Tweed and its unbroken hills, between the Firth of Forth and the Clyde, a fertile and prosperous lowland is revealed. The perilous castle of Edinburgh upon its volcanic rock looks down upon the stone streets and the harbour of the city, while Aberdeen to the north gazes out at the white waves of the North Sea. The burghers and lairds of the Scottish Lowlands have an ancient custom of swearing covenants together to resist the royal power of outsiders, but the feuds of lords and the tithe of the old Church still hold their workshops and fields tightly bound. Let the army go north and take Edinburgh and the towns of the Lowlands, and make a new covenant of the Commune with the burghers and craftsmen along the way, and the Highlands of the north will have no more grain, pay or sea road to lean upon."
+
+ EDG_BOH_mission_tapol_t5_2_4_title:0 "Last Chapter of the Isles"
+ EDG_BOH_mission_tapol_t5_2_4_desc:0 "Out of the Lowlands and ever northward, the heather-covered Highlands of Scotland rise suddenly, and deep lochs mirror a leaden sky in the cold wind, while out at sea lie scattered Orkney, the Outer Hebrides and countless other bleak islands alone in the Atlantic. The strongholds of the clans and the longships of the lords of the isles have kept their independence for generations behind perilous peaks and hidden reefs, and are the last corner, at the northernmost tip of the British Isles, into which the old order has withdrawn. Cross the Highland passes where the cold wind howls, sail out and gather in every island harbour on the edge of the Atlantic, and the whole of the British Isles will have entered the map of the chalice. So the western expedition that brought the flame home to the one who went before comes to its magnificent last chapter."
+
+ EDG_BOH_mission_tapol_t5_4_1_title:0 "The Key of the Øresund"
+ EDG_BOH_mission_tapol_t5_4_1_desc:0 "Northward through Holstein, the flat and windy peninsula of Jutland and the star-strewn islands of Denmark draw together between the North Sea and the Baltic into one narrow waterway. Copenhagen upon Zealand and the stone castles of Skåne on the opposite shore gaze at one another across the sea, and hold the throat of the Øresund in a firm grip. For years the royal house of Denmark has used the toll of the strait to levy heavy taxes on passing merchantmen, and kept this golden key to the inner sea of the north clutched in its own purse. March north into Jutland, force the strait and take both shores, Copenhagen and Skåne. With the key of the Øresund, which guards two seas, in the palm of the Commune, the gates of all Scandinavia will crash wide open."
+
+ EDG_BOH_mission_tapol_t5_5_1_title:0 "Merchant Sails of Visby"
+ EDG_BOH_mission_tapol_t5_5_1_desc:0 "Beyond the hills of Skåne spread in turn the broad wheat fields and great lakes of East and West Götaland, and the fine western harbours that face the Kattegat. In the middle of the Baltic to the east floats the walled island of Gotland, and the grey stone gate towers of the old port of Visby look down to this day upon sea lanes to every quarter. From Visby to the harbours of West Götaland, merchants and pirate lords have always used this corner between two seas to control the trade of the north in salt, grain and timber, and raised as well a strong outer screen for the heartland of Svealand. Sweep on through both shores of Götaland and take the old port of Visby by ship, let merchant sails flying the flag of the Commune fill the two seas of the north once more, and nothing will bar the roads of land and water to the heart of the Nordic lands."
+
+ EDG_BOH_mission_tapol_t5_5_2_title:0 "The Red Furnaces of Falun"
+ EDG_BOH_mission_tapol_t5_5_2_desc:0 "Where the waters of Lake Mälaren pour out among the islands of the Baltic, the red-brick spires of Stockholm and the great cathedral of Uppsala look down upon the core of Svealand. North-west, deep in the sea of conifers, lie the great copper mountain of Falun in Dalarna, whose smoke and dust rise to the heavens and whose hammers never cease, and countless valleys of iron. Day and night its blazing furnaces smelt copper ingots and wrought iron enough to sustain every battlefield of Europe, yet for years they have been held fast by the monopolies of royal chartered companies and great nobles, and the miners who toil for their lives in the dark shafts can scarcely fill their bellies. Storm Stockholm and march straight into the mining country of Dalarna, give the blazing red furnaces of Falun and all the mining towns of Svealand back to the craftsmen of the Commune, and our northern front will have bones of iron that can never be used up."
+
+ EDG_BOH_mission_tapol_t5_4_3_title:0 "Fjords of the Frozen Sea"
+ EDG_BOH_mission_tapol_t5_4_3_desc:0 "Beyond the ever-snowy ridge of the Scandinavian Mountains, the deep blue North Atlantic slices open the cliffs, and has carved into the western coast of Norway countless deep and winding fjords, where the timber trading houses of Bergen and the bay of Oslo gaze towards one another from afar. Sail on out into the bitter cold of the outer sea, and there are the Faroe Islands, and the lonely shores of Iceland, where volcanoes and ice fields exist side by side. From these fjords the longships of the Vikings once set sail for distant voyages, yet today the old lords and the monopolist fishing stations still use the harsh cold, the wind and the waves to control the northern sea lanes and the trade in dried cod. Clear every fjord of Norway along both roads, mountain and sea, and voyage far to take over the harbours of Iceland. Cast the anchor chain of the Commune firmly into the depths of the frozen sea, and the storms of the North Atlantic will never again stand in the way of the fleet of the chalice."
+
+ EDG_BOH_mission_tapol_t5_5_3_title:0 "Snow Paths of a Thousand Lakes"
+ EDG_BOH_mission_tapol_t5_5_3_desc:0 "Across the cold, clear waters of the Gulf of Bothnia, thousands upon thousands of glacial lakes glitter silver amid a boundless sea of red pine and white birch. On the southern shore the stone castles of Turku and Viborg command the throat of the Gulf of Finland, and to the north the land follows the coast of Bothnia on and on into the depths of cold and nearly empty forests. Resin, timber and furs flow without cease along the snow-covered post roads of the woods to the storehouses of southern lords, while the long, harsh winter and the waterways of the dense forest make foreign foes look once and halt their steps. Push steadily north along the frozen rivers and lakes and the snow paths between the trees, gather in Turku and all the land of Bothnia, and we shall both close up the north-eastern shore of the Baltic and pave the last stretch of road for our march to the snow line of the farthest north."
+
+ EDG_BOH_mission_tapol_t5_4_4_title:0 "Boundary Stone of the Midnight Sun"
+ EDG_BOH_mission_tapol_t5_4_4_desc:0 "Through the cold forests and wastes at the northernmost tip of the Gulf of Bothnia, the winding icy rivers of Norrland gradually merge into the vast and boundless tundra and snowfields of Lapland, where at midsummer the daylight never ends, and in the depths of winter only the northern lights drift silently beneath a pitch-black sky. Here is the northernmost limit of Christian Europe. Its reindeer herders and few mining towns, scattered upon the edge of mountain and frozen earth, have passed through hundreds of years of wind and rain, yet have never once heard the bells of Prague. When the columns of the expedition have trodden the last ridge of snow, and set the stone boundary marker of the Commune firmly at the end of the northern land beneath the light of the midnight sun, then the expedition of the chalice, which set out from Bohemia in the embrace of her mountains, will have joined all Europe at last into the Promised World."

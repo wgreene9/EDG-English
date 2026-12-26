@@ -288,8 +288,8 @@ EDG_H04_all_province_for_hre_desc:0 ""
 
 EDG_H04_begin_religion_war.effect.tt:0 "All countries in the §YProtestant League§! will §Yjoin our side§! in this war, while those in the §YCatholic League§! will join the §YEmperor's side§!"
 
-EDG_holy_feasts:0 "Holy Feasts"
-EDG_holy_feasts_desc:0 "Euchitism advocates the pleasures of the flesh; therefore, feasts are sacred to the believers. More effort must be spent hosting more feasts, ensuring each feast brings delight to all present. Entrusting this duty to knowledgeable nobles ensures the quality of every Holy Feast. Although this will cost us more money, such lavish banquets will leave a lasting impression on everyone present."
+EDG_H04_holy_feasts:0 "Holy Feasts"
+EDG_H04_holy_feasts_desc:0 "Euchitism advocates the pleasures of the flesh; therefore, feasts are sacred to the believers. More effort must be spent hosting more feasts, ensuring each feast brings delight to all present. Entrusting this duty to knowledgeable nobles ensures the quality of every Holy Feast. Although this will cost us more money, such lavish banquets will leave a lasting impression on everyone present."
 EDG_H04_imperial_outpost:0 "Imperial Outpost"
 EDG_H04_imperial_outpost_desc:0 "As the largest prince in the Low Countries within the Empire, we govern the Dutch, who possess rich maritime experience. With sponsorship from various quarters of the Empire and the royal family, ships set sail one after another, exploring the unknown distant seas."
 EDG_H04_court_of_ethel:0 "Court of IJssel"

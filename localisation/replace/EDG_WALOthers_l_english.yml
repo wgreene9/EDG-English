@@ -98,6 +98,7 @@ EDG_WAL_atrocity_interactions_2:0 "The Impaler Voivode"
 EDG_WAL_atrocity_interactions_2_desc:0 ""
 EDG_WAL_atrocity_interactions_3:0 "Spread Fear"
 EDG_WAL_atrocity_interactions_3_desc:0 ""
+EDG_WAL_atrocity_interactions_3.effect.tt:0 "Return all current §Yrebel progress§! to §G0§!, and simultaneously §Reliminate§! all §Yrebel forces§! in our territory!"
 
 EDG_WAL_GREAT_DALMUTI:0 "Great Voivode"
 EDG_WAL_main_button.tt:0 "Impalement"

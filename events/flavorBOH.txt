@@ -5,6 +5,7 @@ country_event = {
   title = flavor_boh.1.t
   desc = flavor_boh.1.d
   major = yes
+  is_triggered_only = yes
   picture = {
     trigger = {
       has_dlc = "Emperor"
@@ -20,24 +21,6 @@ country_event = {
     picture = CIVIL_WAR_eventPicture
   }
   fire_only_once = yes
-  trigger = {
-	has_global_flag = EDG_death_of_Sigismund
-    tag = BOH
-    owns = 266
-    is_year = 1446
-    NOT = {
-      is_year = 1500
-    }
-    is_at_war = no
-    OR = {
-      religion = catholic
-      religion = hussite
-    }
-    is_free_or_tributary_trigger = yes
-  }
-  mean_time_to_happen = {
-    months = 17
-  }
   immediate = {
     hidden_effect = {
       set_country_flag = first_hussite_king

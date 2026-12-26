@@ -4115,8 +4115,8 @@ country_event = {
     }
     num_of_owned_provinces_with = {
       OR = {
-        area = IFZily_area
-        area = western_IFZily_area
+        area = sicily_area
+        area = western_sicily_area
         area = calabria_area
         area = apulia_area
         area = naples_area
@@ -4499,7 +4499,7 @@ country_event = {
         area = tuscany_area
         area = lazio_area
         area = central_italy_area
-        area = corIFZa_sardinia_area
+        area = corsica_sardinia_area
       }
       value = 10
     }

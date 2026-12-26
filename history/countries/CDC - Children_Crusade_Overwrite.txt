@@ -1,7 +1,7 @@
 1435.9.18 = {
   monarch = {
     name = "Étienne III"  # 'Uthman Stephen
-    dynasty = "de la Croix"  # Hafsid
+    dynasty = "de Cloyes"  # Hafsid
     birth_date = 1410.9.18
     adm = 4
     dip = 3
@@ -12,7 +12,7 @@
   heir = {
     name = "Albert"  # Yahyâ
     monarch_name = "Albert II"  # Yahyâ III
-    dynasty = "de la Croix"  # Hafsid
+    dynasty = "de Cloyes"  # Hafsid
     birth_date = 1441.9.18
     death_date = 1489.1.1
     claim = 95

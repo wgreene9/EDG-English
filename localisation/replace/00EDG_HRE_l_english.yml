@@ -1139,12 +1139,12 @@ EDG_HRE_decision_require_city_give_cash_modifier_in_10_years:0 "Levied War Taxes
 
 #Imperial Field Marshal
 EDG_HRE_Marshal_country_shield:0 "§YImperial Field Marshal§!"
-EDG_HRE_Marshal_country_shield_tooltip:0 "[EDG_HRE_Marshal_country_shield_target.GetNameEDG_HRE_Marshal_country_shield_tooltip]"
+EDG_HRE_Marshal_country_shield_tooltip:0 "[Root.GetNameEDG_HRE_Marshal_country_shield_tooltip]"
 GetNameEDG_HRE_Marshal_country_shield_tooltip_yes:0 "§Y[EDG_HRE_Marshal_country_shield_target.GetName]§! is the §YImperial Field Marshal§!"
 GetNameEDG_HRE_Marshal_country_shield_tooltip_no:0 "The §YImperial Field Marshal§! is vacant"
 
 EDG_HRE_Archbishop_country_shield:0 "§YPrimate of All Germany§!"
-EDG_HRE_Archbishop_country_shield_tooltip:0 "[EDG_HRE_Archbishop_country_shield_target.GetNameEDG_HRE_Archbishop_country_shield_tooltip]"
+EDG_HRE_Archbishop_country_shield_tooltip:0 "[Root.GetNameEDG_HRE_Archbishop_country_shield_tooltip]"
 GetNameEDG_HRE_Archbishop_country_shield_tooltip_yes:0 "§Y[EDG_HRE_Archbishop_country_shield_target.GetName]§! is the §YPrimate of All Germany§!"
 GetNameEDG_HRE_Archbishop_country_shield_tooltip_yes_controll:0 "§Y[EDG_HRE_Archbishop_country_shield_target.GetName]§! controls the §YPrimate of All Germany§!"
 GetNameEDG_HRE_Archbishop_country_shield_tooltip_no:0 "The §YPrimate of All Germany§! is vacant"

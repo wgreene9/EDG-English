@@ -537,6 +537,12 @@ defined_text = {
     }
   }
   text = {
+    localisation_key = EDG_string_start_altea_EP0
+    trigger = {
+      tag = EP0
+    }
+  }
+  text = {
     localisation_key = EDG_string_start_TAB
     trigger = {
       tag = TAB

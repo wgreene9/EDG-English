@@ -31,3 +31,6 @@ EDG_define_keli = {
 		cost_multiplier = 0.25
 	}
 }
+EDG_BOH_change_province_name_41 = {
+	change_province_name = "Královec"
+}

@@ -54,7 +54,7 @@ EDG_sunni_Caliph_decree_button_9_scriped_effect_a_modifier:0 "Caliph Holds Grand
 EDG_sunni_Caliph_decree_button_10_scriped_effect_a_modifier:0 "Caliph Personally Grants Divine Mandate"
 
 EDG_sunni_Caliph_ability_trigger_tt:0 "Is the §YSunni Caliph§! or controls the §YSunni Caliph§!"
-EDG_sunni_Caliph_GUI_big_shield_tooltip:0 "[EDG_sunni_Caliph_target.GetNameEDG_sunni_Caliph_GUI_big_shield_tooltip]\n\nThe authority growth of the §YSunni§! Caliph will depend on the number of §YSunni§! provinces owned by us and our non-tributary subjects. For every §M20§! Sunni provinces, we will gain §M1§! point of Sunni Caliphal Authority, with a maximum of §M10§! points per year. Based on the current Sunni provinces held by us and our subjects, we will gain the following effects:"
+# EDG_sunni_Caliph_GUI_big_shield_tooltip:0 "[EDG_sunni_Caliph_target.GetNameEDG_sunni_Caliph_GUI_big_shield_tooltip]\n\nThe authority growth of the §YSunni§! Caliph will depend on the number of §YSunni§! provinces owned by us and our non-tributary subjects. For every §M20§! Sunni provinces, we will gain §M1§! point of Sunni Caliphal Authority, with a maximum of §M10§! points per year. Based on the current Sunni provinces held by us and our subjects, we will gain the following effects:"
 
 GetNameEDG_sunni_Caliph_GUI_big_shield_tooltip_self:0 "§Y[EDG_sunni_Caliph_target.Monarch.GetName]§! is the §YSunni Caliph§!"
 GetNameEDG_sunni_Caliph_GUI_big_shield_tooltip_regency:0 "§Y[EDG_sunni_Caliph_target.Monarch.GetName]§! controls the §YSunni Caliph§!"
@@ -63,8 +63,8 @@ GetNameEDG_sunni_Caliph_GUI_big_shield_tooltip_die:0 "The §YSunni Caliphate§! 
 EDG_sunni_Caliph_authority_var:0 "§YCaliphal Authority§!"
 EDG_sunni_Caliph_authority_bg_tt:0 "Current §YCaliphal Authority§! is §Y[EDG_sunni_Caliph_target.EDG_sunni_Caliph_authority_var.GetValue]§!"
 EDG_sunni_Caliph_authority_title_bg:0 "Caliphal Authority"
-EDG_sunni_Caliph_authority_bg:0 "[EDG_sunni_Caliph_target.EDG_sunni_Caliph_authority_var.GetValue]"
-EDG_sunni_Caliph_authority_bg_tt:0 "[EDG_sunni_Caliph_target.EDG_sunni_Caliph_authority_var.GetValue]"
+# EDG_sunni_Caliph_authority_bg:0 "[EDG_sunni_Caliph_target.EDG_sunni_Caliph_authority_var.GetValue]"
+# EDG_sunni_Caliph_authority_bg_tt:0 "[EDG_sunni_Caliph_target.EDG_sunni_Caliph_authority_var.GetValue]"
 EDG_sunni_Caliph_trigger_tt:0 "§RControls or is§! the §YSunni Caliph§!"
 EDG_sunni_Caliph_target:0 "§YSunni Caliph§!"
 
@@ -118,16 +118,16 @@ EDG_shiite_Caliph_decree_button_9_scriped_effect_a_modifier:0 "Caliph Holds Gran
 EDG_shiite_Caliph_decree_button_10_scriped_effect_a_modifier:0 "Caliph Personally Grants Divine Mandate"
 
 EDG_shiite_Caliph_ability_trigger_tt:0 "Is the §YShia Caliph§! or controls the §YShia Caliph§!"
-EDG_shiite_Caliph_GUI_big_shield_tooltip:0 "[EDG_shiite_Caliph_target.GetNameEDG_shiite_Caliph_GUI_big_shield_tooltip]\n\nThe authority growth of the §YShia§! Caliph will depend on the number of §YShia§! provinces owned by us and our non-tributary subjects. For every §M20§! Shia provinces, we will gain §M1§! point of Shia Caliphal Authority, with a maximum of §M10§! points per year. Based on the current Shia provinces held by us and our subjects, we will gain the following effects:"
+# EDG_shiite_Caliph_GUI_big_shield_tooltip:0 "[EDG_shiite_Caliph_target.GetNameEDG_shiite_Caliph_GUI_big_shield_tooltip]\n\nThe authority growth of the §YShia§! Caliph will depend on the number of §YShia§! provinces owned by us and our non-tributary subjects. For every §M20§! Shia provinces, we will gain §M1§! point of Shia Caliphal Authority, with a maximum of §M10§! points per year. Based on the current Shia provinces held by us and our subjects, we will gain the following effects:"
 
 GetNameEDG_shiite_Caliph_GUI_big_shield_tooltip_self:0 "§Y[EDG_shiite_Caliph_target.Monarch.GetName]§! is the §YShia Caliph§!"
 GetNameEDG_shiite_Caliph_GUI_big_shield_tooltip_regency:0 "§Y[EDG_shiite_Caliph_target.Monarch.GetName]§! controls the §YShia Caliph§!"
 GetNameEDG_shiite_Caliph_GUI_big_shield_tooltip_die:0 "The §YShia Caliphate§! is Extinct\n\n-The §YShia Caliph§! must be of the §YShia§! faith.\n-If you are §YShia§!, you can become the §YShia Caliph§! by completing a §YMission§! or the §Y"One God, One State" Decision§!, which grants the §M'Unification of Islam'§! modifier.\n-If the §YFatimid Caliphate§! exists and is §YShia§!, they will have priority in becoming the §YShia Caliph§!.\n-For the vast majority of nations, there is no other way to restore the §YShia Caliphate§!.\n-The §YFatimid Caliphate§! is designed to become extinct in most gameplay scenarios; please do not attempt to preserve it arbitrarily."
 
 EDG_shiite_Caliph_authority_var:0 "§YCaliphal Authority§!"
-EDG_shiite_Caliph_authority_bg_tt:0 "Current §YCaliphal Authority§! is §Y[EDG_shiite_Caliph_target.EDG_shiite_Caliph_authority_var.GetValue]§!"
+# EDG_shiite_Caliph_authority_bg_tt:0 "Current §YCaliphal Authority§! is §Y[EDG_shiite_Caliph_target.EDG_shiite_Caliph_authority_var.GetValue]§!"
 EDG_shiite_Caliph_authority_title_bg:0 "Caliphal Authority"
-EDG_shiite_Caliph_authority_bg:0 "[EDG_shiite_Caliph_target.EDG_shiite_Caliph_authority_var.GetValue]"
+# EDG_shiite_Caliph_authority_bg:0 "[EDG_shiite_Caliph_target.EDG_shiite_Caliph_authority_var.GetValue]"
 EDG_shiite_Caliph_authority_bg_tt:0 "[EDG_shiite_Caliph_target.EDG_shiite_Caliph_authority_var.GetValue]"
 EDG_shiite_Caliph_trigger_tt:0 "§RControls or is§! the §YShia Caliph§!"
 EDG_shiite_Caliph_target:0 "§YShia Caliph§!"

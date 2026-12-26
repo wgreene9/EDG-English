@@ -231,6 +231,1735 @@ guiTypes = {
 		upsound = tab_military
 		
 		
+		guiButtonType = {
+			name = "EDG_KTP_GUI_military_reform_open_button"
+			position = { x = 550 y = 70 }
+			quadTextureSprite = "GFX_EDG_KTP_military_reform_switch"
+			Orientation = "UPPER_LEFT"
+			scripted = yes
+			buttonFont = "Main_14"
+			clicksound = click
+		}
+		iconType = {
+			name = "EDG_KTP_military_reform_switch_closed_icon"
+			position = { x = 572 y = 92 }
+			spriteType = "GFX_EDG_KTP_military_reform_switch_no"
+			Orientation = "UPPER_LEFT"
+			scripted = yes
+			alwaystransparent = yes
+		}
+		windowType = {
+			name = "EDG_KTP_military_reform_window"
+			position = { x = 500 y = 10 }
+			size = { x = 1037 y = 713 }
+			moveable = 1
+			Orientation = "UPPER_LEFT"
+			scripted = yes
+			iconType = {
+				name = "EDG_KTP_military_reform_background"
+				position = { x = 0 y = 0 }
+				spriteType = "GFX_EDG_KTP_military_reform_background"
+				Orientation = "UPPER_LEFT"
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_pipe_1_1_green"
+				position = { x = 544 y = 209 }
+				spriteType = "GFX_EDG_KTP_military_reform_pipe"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_pipe_1_1_red"
+				position = { x = 544 y = 209 }
+				spriteType = "GFX_EDG_KTP_military_reform_pipe"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_pipe_1_1_gray"
+				position = { x = 544 y = 209 }
+				spriteType = "GFX_EDG_KTP_military_reform_pipe"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_pipe_1_2_green"
+				position = { x = 668 y = 209 }
+				spriteType = "GFX_EDG_KTP_military_reform_pipe"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_pipe_1_2_red"
+				position = { x = 668 y = 209 }
+				spriteType = "GFX_EDG_KTP_military_reform_pipe"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_pipe_1_2_gray"
+				position = { x = 668 y = 209 }
+				spriteType = "GFX_EDG_KTP_military_reform_pipe"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_pipe_1_3_green"
+				position = { x = 792 y = 209 }
+				spriteType = "GFX_EDG_KTP_military_reform_pipe"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_pipe_1_3_red"
+				position = { x = 792 y = 209 }
+				spriteType = "GFX_EDG_KTP_military_reform_pipe"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_pipe_1_3_gray"
+				position = { x = 792 y = 209 }
+				spriteType = "GFX_EDG_KTP_military_reform_pipe"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			guiButtonType = {
+				name = "EDG_KTP_GUI_military_reform_1_button_1"
+				position = { x = 512 y = 195 }
+				quadTextureSprite = "GFX_EDG_KTP_military_reform_circle_button_1"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				buttonFont = "Main_14"
+				clicksound = click
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_locked_1_1"
+				position = { x = 512 y = 195 }
+				spriteType = "GFX_EDG_KTP_military_reform_circle_gray"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			guiButtonType = {
+				name = "EDG_KTP_GUI_military_reform_1_button_2"
+				position = { x = 636 y = 195 }
+				quadTextureSprite = "GFX_EDG_KTP_military_reform_circle_button_2"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				buttonFont = "Main_14"
+				clicksound = click
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_locked_1_2"
+				position = { x = 636 y = 195 }
+				spriteType = "GFX_EDG_KTP_military_reform_circle_gray"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			guiButtonType = {
+				name = "EDG_KTP_GUI_military_reform_1_button_3"
+				position = { x = 760 y = 195 }
+				quadTextureSprite = "GFX_EDG_KTP_military_reform_circle_button_3"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				buttonFont = "Main_14"
+				clicksound = click
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_locked_1_3"
+				position = { x = 760 y = 195 }
+				spriteType = "GFX_EDG_KTP_military_reform_circle_gray"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			guiButtonType = {
+				name = "EDG_KTP_GUI_military_reform_1_button_4"
+				position = { x = 884 y = 195 }
+				quadTextureSprite = "GFX_EDG_KTP_military_reform_circle_button_4"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				buttonFont = "Main_14"
+				clicksound = click
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_locked_1_4"
+				position = { x = 884 y = 195 }
+				spriteType = "GFX_EDG_KTP_military_reform_circle_gray"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_pipe_2_1_green"
+				position = { x = 544 y = 242 }
+				spriteType = "GFX_EDG_KTP_military_reform_pipe"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_pipe_2_1_red"
+				position = { x = 544 y = 242 }
+				spriteType = "GFX_EDG_KTP_military_reform_pipe"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_pipe_2_1_gray"
+				position = { x = 544 y = 242 }
+				spriteType = "GFX_EDG_KTP_military_reform_pipe"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_pipe_2_2_green"
+				position = { x = 668 y = 242 }
+				spriteType = "GFX_EDG_KTP_military_reform_pipe"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_pipe_2_2_red"
+				position = { x = 668 y = 242 }
+				spriteType = "GFX_EDG_KTP_military_reform_pipe"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_pipe_2_2_gray"
+				position = { x = 668 y = 242 }
+				spriteType = "GFX_EDG_KTP_military_reform_pipe"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_pipe_2_3_green"
+				position = { x = 792 y = 242 }
+				spriteType = "GFX_EDG_KTP_military_reform_pipe"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_pipe_2_3_red"
+				position = { x = 792 y = 242 }
+				spriteType = "GFX_EDG_KTP_military_reform_pipe"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_pipe_2_3_gray"
+				position = { x = 792 y = 242 }
+				spriteType = "GFX_EDG_KTP_military_reform_pipe"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			guiButtonType = {
+				name = "EDG_KTP_GUI_military_reform_2_button_1"
+				position = { x = 512 y = 228 }
+				quadTextureSprite = "GFX_EDG_KTP_military_reform_circle_button_1"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				buttonFont = "Main_14"
+				clicksound = click
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_locked_2_1"
+				position = { x = 512 y = 228 }
+				spriteType = "GFX_EDG_KTP_military_reform_circle_gray"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			guiButtonType = {
+				name = "EDG_KTP_GUI_military_reform_2_button_2"
+				position = { x = 636 y = 228 }
+				quadTextureSprite = "GFX_EDG_KTP_military_reform_circle_button_2"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				buttonFont = "Main_14"
+				clicksound = click
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_locked_2_2"
+				position = { x = 636 y = 228 }
+				spriteType = "GFX_EDG_KTP_military_reform_circle_gray"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			guiButtonType = {
+				name = "EDG_KTP_GUI_military_reform_2_button_3"
+				position = { x = 760 y = 228 }
+				quadTextureSprite = "GFX_EDG_KTP_military_reform_circle_button_3"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				buttonFont = "Main_14"
+				clicksound = click
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_locked_2_3"
+				position = { x = 760 y = 228 }
+				spriteType = "GFX_EDG_KTP_military_reform_circle_gray"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			guiButtonType = {
+				name = "EDG_KTP_GUI_military_reform_2_button_4"
+				position = { x = 884 y = 228 }
+				quadTextureSprite = "GFX_EDG_KTP_military_reform_circle_button_4"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				buttonFont = "Main_14"
+				clicksound = click
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_locked_2_4"
+				position = { x = 884 y = 228 }
+				spriteType = "GFX_EDG_KTP_military_reform_circle_gray"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_pipe_3_1_green"
+				position = { x = 544 y = 275 }
+				spriteType = "GFX_EDG_KTP_military_reform_pipe"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_pipe_3_1_red"
+				position = { x = 544 y = 275 }
+				spriteType = "GFX_EDG_KTP_military_reform_pipe"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_pipe_3_1_gray"
+				position = { x = 544 y = 275 }
+				spriteType = "GFX_EDG_KTP_military_reform_pipe"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_pipe_3_2_green"
+				position = { x = 668 y = 275 }
+				spriteType = "GFX_EDG_KTP_military_reform_pipe"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_pipe_3_2_red"
+				position = { x = 668 y = 275 }
+				spriteType = "GFX_EDG_KTP_military_reform_pipe"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_pipe_3_2_gray"
+				position = { x = 668 y = 275 }
+				spriteType = "GFX_EDG_KTP_military_reform_pipe"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_pipe_3_3_green"
+				position = { x = 792 y = 275 }
+				spriteType = "GFX_EDG_KTP_military_reform_pipe"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_pipe_3_3_red"
+				position = { x = 792 y = 275 }
+				spriteType = "GFX_EDG_KTP_military_reform_pipe"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_pipe_3_3_gray"
+				position = { x = 792 y = 275 }
+				spriteType = "GFX_EDG_KTP_military_reform_pipe"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			guiButtonType = {
+				name = "EDG_KTP_GUI_military_reform_3_button_1"
+				position = { x = 512 y = 261 }
+				quadTextureSprite = "GFX_EDG_KTP_military_reform_circle_button_1"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				buttonFont = "Main_14"
+				clicksound = click
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_locked_3_1"
+				position = { x = 512 y = 261 }
+				spriteType = "GFX_EDG_KTP_military_reform_circle_gray"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			guiButtonType = {
+				name = "EDG_KTP_GUI_military_reform_3_button_2"
+				position = { x = 636 y = 261 }
+				quadTextureSprite = "GFX_EDG_KTP_military_reform_circle_button_2"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				buttonFont = "Main_14"
+				clicksound = click
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_locked_3_2"
+				position = { x = 636 y = 261 }
+				spriteType = "GFX_EDG_KTP_military_reform_circle_gray"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			guiButtonType = {
+				name = "EDG_KTP_GUI_military_reform_3_button_3"
+				position = { x = 760 y = 261 }
+				quadTextureSprite = "GFX_EDG_KTP_military_reform_circle_button_3"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				buttonFont = "Main_14"
+				clicksound = click
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_locked_3_3"
+				position = { x = 760 y = 261 }
+				spriteType = "GFX_EDG_KTP_military_reform_circle_gray"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			guiButtonType = {
+				name = "EDG_KTP_GUI_military_reform_3_button_4"
+				position = { x = 884 y = 261 }
+				quadTextureSprite = "GFX_EDG_KTP_military_reform_circle_button_4"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				buttonFont = "Main_14"
+				clicksound = click
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_locked_3_4"
+				position = { x = 884 y = 261 }
+				spriteType = "GFX_EDG_KTP_military_reform_circle_gray"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_pipe_4_1_green"
+				position = { x = 544 y = 308 }
+				spriteType = "GFX_EDG_KTP_military_reform_pipe"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_pipe_4_1_red"
+				position = { x = 544 y = 308 }
+				spriteType = "GFX_EDG_KTP_military_reform_pipe"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_pipe_4_1_gray"
+				position = { x = 544 y = 308 }
+				spriteType = "GFX_EDG_KTP_military_reform_pipe"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_pipe_4_2_green"
+				position = { x = 668 y = 308 }
+				spriteType = "GFX_EDG_KTP_military_reform_pipe"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_pipe_4_2_red"
+				position = { x = 668 y = 308 }
+				spriteType = "GFX_EDG_KTP_military_reform_pipe"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_pipe_4_2_gray"
+				position = { x = 668 y = 308 }
+				spriteType = "GFX_EDG_KTP_military_reform_pipe"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_pipe_4_3_green"
+				position = { x = 792 y = 308 }
+				spriteType = "GFX_EDG_KTP_military_reform_pipe"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_pipe_4_3_red"
+				position = { x = 792 y = 308 }
+				spriteType = "GFX_EDG_KTP_military_reform_pipe"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_pipe_4_3_gray"
+				position = { x = 792 y = 308 }
+				spriteType = "GFX_EDG_KTP_military_reform_pipe"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			guiButtonType = {
+				name = "EDG_KTP_GUI_military_reform_4_button_1"
+				position = { x = 512 y = 294 }
+				quadTextureSprite = "GFX_EDG_KTP_military_reform_circle_button_1"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				buttonFont = "Main_14"
+				clicksound = click
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_locked_4_1"
+				position = { x = 512 y = 294 }
+				spriteType = "GFX_EDG_KTP_military_reform_circle_gray"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			guiButtonType = {
+				name = "EDG_KTP_GUI_military_reform_4_button_2"
+				position = { x = 636 y = 294 }
+				quadTextureSprite = "GFX_EDG_KTP_military_reform_circle_button_2"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				buttonFont = "Main_14"
+				clicksound = click
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_locked_4_2"
+				position = { x = 636 y = 294 }
+				spriteType = "GFX_EDG_KTP_military_reform_circle_gray"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			guiButtonType = {
+				name = "EDG_KTP_GUI_military_reform_4_button_3"
+				position = { x = 760 y = 294 }
+				quadTextureSprite = "GFX_EDG_KTP_military_reform_circle_button_3"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				buttonFont = "Main_14"
+				clicksound = click
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_locked_4_3"
+				position = { x = 760 y = 294 }
+				spriteType = "GFX_EDG_KTP_military_reform_circle_gray"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			guiButtonType = {
+				name = "EDG_KTP_GUI_military_reform_4_button_4"
+				position = { x = 884 y = 294 }
+				quadTextureSprite = "GFX_EDG_KTP_military_reform_circle_button_4"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				buttonFont = "Main_14"
+				clicksound = click
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_locked_4_4"
+				position = { x = 884 y = 294 }
+				spriteType = "GFX_EDG_KTP_military_reform_circle_gray"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_pipe_5_1_green"
+				position = { x = 544 y = 341 }
+				spriteType = "GFX_EDG_KTP_military_reform_pipe"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_pipe_5_1_red"
+				position = { x = 544 y = 341 }
+				spriteType = "GFX_EDG_KTP_military_reform_pipe"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_pipe_5_1_gray"
+				position = { x = 544 y = 341 }
+				spriteType = "GFX_EDG_KTP_military_reform_pipe"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_pipe_5_2_green"
+				position = { x = 668 y = 341 }
+				spriteType = "GFX_EDG_KTP_military_reform_pipe"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_pipe_5_2_red"
+				position = { x = 668 y = 341 }
+				spriteType = "GFX_EDG_KTP_military_reform_pipe"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_pipe_5_2_gray"
+				position = { x = 668 y = 341 }
+				spriteType = "GFX_EDG_KTP_military_reform_pipe"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_pipe_5_3_green"
+				position = { x = 792 y = 341 }
+				spriteType = "GFX_EDG_KTP_military_reform_pipe"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_pipe_5_3_red"
+				position = { x = 792 y = 341 }
+				spriteType = "GFX_EDG_KTP_military_reform_pipe"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_pipe_5_3_gray"
+				position = { x = 792 y = 341 }
+				spriteType = "GFX_EDG_KTP_military_reform_pipe"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			guiButtonType = {
+				name = "EDG_KTP_GUI_military_reform_5_button_1"
+				position = { x = 512 y = 327 }
+				quadTextureSprite = "GFX_EDG_KTP_military_reform_circle_button_1"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				buttonFont = "Main_14"
+				clicksound = click
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_locked_5_1"
+				position = { x = 512 y = 327 }
+				spriteType = "GFX_EDG_KTP_military_reform_circle_gray"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			guiButtonType = {
+				name = "EDG_KTP_GUI_military_reform_5_button_2"
+				position = { x = 636 y = 327 }
+				quadTextureSprite = "GFX_EDG_KTP_military_reform_circle_button_2"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				buttonFont = "Main_14"
+				clicksound = click
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_locked_5_2"
+				position = { x = 636 y = 327 }
+				spriteType = "GFX_EDG_KTP_military_reform_circle_gray"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			guiButtonType = {
+				name = "EDG_KTP_GUI_military_reform_5_button_3"
+				position = { x = 760 y = 327 }
+				quadTextureSprite = "GFX_EDG_KTP_military_reform_circle_button_3"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				buttonFont = "Main_14"
+				clicksound = click
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_locked_5_3"
+				position = { x = 760 y = 327 }
+				spriteType = "GFX_EDG_KTP_military_reform_circle_gray"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			guiButtonType = {
+				name = "EDG_KTP_GUI_military_reform_5_button_4"
+				position = { x = 884 y = 327 }
+				quadTextureSprite = "GFX_EDG_KTP_military_reform_circle_button_4"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				buttonFont = "Main_14"
+				clicksound = click
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_locked_5_4"
+				position = { x = 884 y = 327 }
+				spriteType = "GFX_EDG_KTP_military_reform_circle_gray"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_pipe_6_1_green"
+				position = { x = 544 y = 374 }
+				spriteType = "GFX_EDG_KTP_military_reform_pipe"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_pipe_6_1_red"
+				position = { x = 544 y = 374 }
+				spriteType = "GFX_EDG_KTP_military_reform_pipe"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_pipe_6_1_gray"
+				position = { x = 544 y = 374 }
+				spriteType = "GFX_EDG_KTP_military_reform_pipe"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_pipe_6_2_green"
+				position = { x = 668 y = 374 }
+				spriteType = "GFX_EDG_KTP_military_reform_pipe"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_pipe_6_2_red"
+				position = { x = 668 y = 374 }
+				spriteType = "GFX_EDG_KTP_military_reform_pipe"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_pipe_6_2_gray"
+				position = { x = 668 y = 374 }
+				spriteType = "GFX_EDG_KTP_military_reform_pipe"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_pipe_6_3_green"
+				position = { x = 792 y = 374 }
+				spriteType = "GFX_EDG_KTP_military_reform_pipe"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_pipe_6_3_red"
+				position = { x = 792 y = 374 }
+				spriteType = "GFX_EDG_KTP_military_reform_pipe"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_pipe_6_3_gray"
+				position = { x = 792 y = 374 }
+				spriteType = "GFX_EDG_KTP_military_reform_pipe"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			guiButtonType = {
+				name = "EDG_KTP_GUI_military_reform_6_button_1"
+				position = { x = 512 y = 360 }
+				quadTextureSprite = "GFX_EDG_KTP_military_reform_circle_button_1"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				buttonFont = "Main_14"
+				clicksound = click
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_locked_6_1"
+				position = { x = 512 y = 360 }
+				spriteType = "GFX_EDG_KTP_military_reform_circle_gray"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			guiButtonType = {
+				name = "EDG_KTP_GUI_military_reform_6_button_2"
+				position = { x = 636 y = 360 }
+				quadTextureSprite = "GFX_EDG_KTP_military_reform_circle_button_2"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				buttonFont = "Main_14"
+				clicksound = click
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_locked_6_2"
+				position = { x = 636 y = 360 }
+				spriteType = "GFX_EDG_KTP_military_reform_circle_gray"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			guiButtonType = {
+				name = "EDG_KTP_GUI_military_reform_6_button_3"
+				position = { x = 760 y = 360 }
+				quadTextureSprite = "GFX_EDG_KTP_military_reform_circle_button_3"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				buttonFont = "Main_14"
+				clicksound = click
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_locked_6_3"
+				position = { x = 760 y = 360 }
+				spriteType = "GFX_EDG_KTP_military_reform_circle_gray"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			guiButtonType = {
+				name = "EDG_KTP_GUI_military_reform_6_button_4"
+				position = { x = 884 y = 360 }
+				quadTextureSprite = "GFX_EDG_KTP_military_reform_circle_button_4"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				buttonFont = "Main_14"
+				clicksound = click
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_locked_6_4"
+				position = { x = 884 y = 360 }
+				spriteType = "GFX_EDG_KTP_military_reform_circle_gray"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_pipe_7_1_green"
+				position = { x = 544 y = 407 }
+				spriteType = "GFX_EDG_KTP_military_reform_pipe"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_pipe_7_1_red"
+				position = { x = 544 y = 407 }
+				spriteType = "GFX_EDG_KTP_military_reform_pipe"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_pipe_7_1_gray"
+				position = { x = 544 y = 407 }
+				spriteType = "GFX_EDG_KTP_military_reform_pipe"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_pipe_7_2_green"
+				position = { x = 668 y = 407 }
+				spriteType = "GFX_EDG_KTP_military_reform_pipe"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_pipe_7_2_red"
+				position = { x = 668 y = 407 }
+				spriteType = "GFX_EDG_KTP_military_reform_pipe"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_pipe_7_2_gray"
+				position = { x = 668 y = 407 }
+				spriteType = "GFX_EDG_KTP_military_reform_pipe"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_pipe_7_3_green"
+				position = { x = 792 y = 407 }
+				spriteType = "GFX_EDG_KTP_military_reform_pipe"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_pipe_7_3_red"
+				position = { x = 792 y = 407 }
+				spriteType = "GFX_EDG_KTP_military_reform_pipe"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_pipe_7_3_gray"
+				position = { x = 792 y = 407 }
+				spriteType = "GFX_EDG_KTP_military_reform_pipe"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			guiButtonType = {
+				name = "EDG_KTP_GUI_military_reform_7_button_1"
+				position = { x = 512 y = 393 }
+				quadTextureSprite = "GFX_EDG_KTP_military_reform_circle_button_1"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				buttonFont = "Main_14"
+				clicksound = click
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_locked_7_1"
+				position = { x = 512 y = 393 }
+				spriteType = "GFX_EDG_KTP_military_reform_circle_gray"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			guiButtonType = {
+				name = "EDG_KTP_GUI_military_reform_7_button_2"
+				position = { x = 636 y = 393 }
+				quadTextureSprite = "GFX_EDG_KTP_military_reform_circle_button_2"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				buttonFont = "Main_14"
+				clicksound = click
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_locked_7_2"
+				position = { x = 636 y = 393 }
+				spriteType = "GFX_EDG_KTP_military_reform_circle_gray"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			guiButtonType = {
+				name = "EDG_KTP_GUI_military_reform_7_button_3"
+				position = { x = 760 y = 393 }
+				quadTextureSprite = "GFX_EDG_KTP_military_reform_circle_button_3"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				buttonFont = "Main_14"
+				clicksound = click
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_locked_7_3"
+				position = { x = 760 y = 393 }
+				spriteType = "GFX_EDG_KTP_military_reform_circle_gray"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			guiButtonType = {
+				name = "EDG_KTP_GUI_military_reform_7_button_4"
+				position = { x = 884 y = 393 }
+				quadTextureSprite = "GFX_EDG_KTP_military_reform_circle_button_4"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				buttonFont = "Main_14"
+				clicksound = click
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_locked_7_4"
+				position = { x = 884 y = 393 }
+				spriteType = "GFX_EDG_KTP_military_reform_circle_gray"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_pipe_8_1_green"
+				position = { x = 544 y = 440 }
+				spriteType = "GFX_EDG_KTP_military_reform_pipe"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_pipe_8_1_red"
+				position = { x = 544 y = 440 }
+				spriteType = "GFX_EDG_KTP_military_reform_pipe"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_pipe_8_1_gray"
+				position = { x = 544 y = 440 }
+				spriteType = "GFX_EDG_KTP_military_reform_pipe"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_pipe_8_2_green"
+				position = { x = 668 y = 440 }
+				spriteType = "GFX_EDG_KTP_military_reform_pipe"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_pipe_8_2_red"
+				position = { x = 668 y = 440 }
+				spriteType = "GFX_EDG_KTP_military_reform_pipe"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_pipe_8_2_gray"
+				position = { x = 668 y = 440 }
+				spriteType = "GFX_EDG_KTP_military_reform_pipe"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_pipe_8_3_green"
+				position = { x = 792 y = 440 }
+				spriteType = "GFX_EDG_KTP_military_reform_pipe"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_pipe_8_3_red"
+				position = { x = 792 y = 440 }
+				spriteType = "GFX_EDG_KTP_military_reform_pipe"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_pipe_8_3_gray"
+				position = { x = 792 y = 440 }
+				spriteType = "GFX_EDG_KTP_military_reform_pipe"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			guiButtonType = {
+				name = "EDG_KTP_GUI_military_reform_8_button_1"
+				position = { x = 512 y = 426 }
+				quadTextureSprite = "GFX_EDG_KTP_military_reform_circle_button_1"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				buttonFont = "Main_14"
+				clicksound = click
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_locked_8_1"
+				position = { x = 512 y = 426 }
+				spriteType = "GFX_EDG_KTP_military_reform_circle_gray"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			guiButtonType = {
+				name = "EDG_KTP_GUI_military_reform_8_button_2"
+				position = { x = 636 y = 426 }
+				quadTextureSprite = "GFX_EDG_KTP_military_reform_circle_button_2"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				buttonFont = "Main_14"
+				clicksound = click
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_locked_8_2"
+				position = { x = 636 y = 426 }
+				spriteType = "GFX_EDG_KTP_military_reform_circle_gray"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			guiButtonType = {
+				name = "EDG_KTP_GUI_military_reform_8_button_3"
+				position = { x = 760 y = 426 }
+				quadTextureSprite = "GFX_EDG_KTP_military_reform_circle_button_3"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				buttonFont = "Main_14"
+				clicksound = click
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_locked_8_3"
+				position = { x = 760 y = 426 }
+				spriteType = "GFX_EDG_KTP_military_reform_circle_gray"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			guiButtonType = {
+				name = "EDG_KTP_GUI_military_reform_8_button_4"
+				position = { x = 884 y = 426 }
+				quadTextureSprite = "GFX_EDG_KTP_military_reform_circle_button_4"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				buttonFont = "Main_14"
+				clicksound = click
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_locked_8_4"
+				position = { x = 884 y = 426 }
+				spriteType = "GFX_EDG_KTP_military_reform_circle_gray"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_pipe_9_1_green"
+				position = { x = 544 y = 473 }
+				spriteType = "GFX_EDG_KTP_military_reform_pipe"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_pipe_9_1_red"
+				position = { x = 544 y = 473 }
+				spriteType = "GFX_EDG_KTP_military_reform_pipe"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_pipe_9_1_gray"
+				position = { x = 544 y = 473 }
+				spriteType = "GFX_EDG_KTP_military_reform_pipe"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_pipe_9_2_green"
+				position = { x = 668 y = 473 }
+				spriteType = "GFX_EDG_KTP_military_reform_pipe"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_pipe_9_2_red"
+				position = { x = 668 y = 473 }
+				spriteType = "GFX_EDG_KTP_military_reform_pipe"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_pipe_9_2_gray"
+				position = { x = 668 y = 473 }
+				spriteType = "GFX_EDG_KTP_military_reform_pipe"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_pipe_9_3_green"
+				position = { x = 792 y = 473 }
+				spriteType = "GFX_EDG_KTP_military_reform_pipe"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_pipe_9_3_red"
+				position = { x = 792 y = 473 }
+				spriteType = "GFX_EDG_KTP_military_reform_pipe"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_pipe_9_3_gray"
+				position = { x = 792 y = 473 }
+				spriteType = "GFX_EDG_KTP_military_reform_pipe"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			guiButtonType = {
+				name = "EDG_KTP_GUI_military_reform_9_button_1"
+				position = { x = 512 y = 459 }
+				quadTextureSprite = "GFX_EDG_KTP_military_reform_circle_button_1"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				buttonFont = "Main_14"
+				clicksound = click
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_locked_9_1"
+				position = { x = 512 y = 459 }
+				spriteType = "GFX_EDG_KTP_military_reform_circle_gray"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			guiButtonType = {
+				name = "EDG_KTP_GUI_military_reform_9_button_2"
+				position = { x = 636 y = 459 }
+				quadTextureSprite = "GFX_EDG_KTP_military_reform_circle_button_2"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				buttonFont = "Main_14"
+				clicksound = click
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_locked_9_2"
+				position = { x = 636 y = 459 }
+				spriteType = "GFX_EDG_KTP_military_reform_circle_gray"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			guiButtonType = {
+				name = "EDG_KTP_GUI_military_reform_9_button_3"
+				position = { x = 760 y = 459 }
+				quadTextureSprite = "GFX_EDG_KTP_military_reform_circle_button_3"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				buttonFont = "Main_14"
+				clicksound = click
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_locked_9_3"
+				position = { x = 760 y = 459 }
+				spriteType = "GFX_EDG_KTP_military_reform_circle_gray"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			guiButtonType = {
+				name = "EDG_KTP_GUI_military_reform_9_button_4"
+				position = { x = 884 y = 459 }
+				quadTextureSprite = "GFX_EDG_KTP_military_reform_circle_button_4"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				buttonFont = "Main_14"
+				clicksound = click
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_locked_9_4"
+				position = { x = 884 y = 459 }
+				spriteType = "GFX_EDG_KTP_military_reform_circle_gray"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_pipe_10_1_green"
+				position = { x = 544 y = 506 }
+				spriteType = "GFX_EDG_KTP_military_reform_pipe"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_pipe_10_1_red"
+				position = { x = 544 y = 506 }
+				spriteType = "GFX_EDG_KTP_military_reform_pipe"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_pipe_10_1_gray"
+				position = { x = 544 y = 506 }
+				spriteType = "GFX_EDG_KTP_military_reform_pipe"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_pipe_10_2_green"
+				position = { x = 668 y = 506 }
+				spriteType = "GFX_EDG_KTP_military_reform_pipe"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_pipe_10_2_red"
+				position = { x = 668 y = 506 }
+				spriteType = "GFX_EDG_KTP_military_reform_pipe"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_pipe_10_2_gray"
+				position = { x = 668 y = 506 }
+				spriteType = "GFX_EDG_KTP_military_reform_pipe"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_pipe_10_3_green"
+				position = { x = 792 y = 506 }
+				spriteType = "GFX_EDG_KTP_military_reform_pipe"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_pipe_10_3_red"
+				position = { x = 792 y = 506 }
+				spriteType = "GFX_EDG_KTP_military_reform_pipe"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_pipe_10_3_gray"
+				position = { x = 792 y = 506 }
+				spriteType = "GFX_EDG_KTP_military_reform_pipe"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			guiButtonType = {
+				name = "EDG_KTP_GUI_military_reform_10_button_1"
+				position = { x = 512 y = 492 }
+				quadTextureSprite = "GFX_EDG_KTP_military_reform_circle_button_1"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				buttonFont = "Main_14"
+				clicksound = click
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_locked_10_1"
+				position = { x = 512 y = 492 }
+				spriteType = "GFX_EDG_KTP_military_reform_circle_gray"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			guiButtonType = {
+				name = "EDG_KTP_GUI_military_reform_10_button_2"
+				position = { x = 636 y = 492 }
+				quadTextureSprite = "GFX_EDG_KTP_military_reform_circle_button_2"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				buttonFont = "Main_14"
+				clicksound = click
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_locked_10_2"
+				position = { x = 636 y = 492 }
+				spriteType = "GFX_EDG_KTP_military_reform_circle_gray"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			guiButtonType = {
+				name = "EDG_KTP_GUI_military_reform_10_button_3"
+				position = { x = 760 y = 492 }
+				quadTextureSprite = "GFX_EDG_KTP_military_reform_circle_button_3"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				buttonFont = "Main_14"
+				clicksound = click
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_locked_10_3"
+				position = { x = 760 y = 492 }
+				spriteType = "GFX_EDG_KTP_military_reform_circle_gray"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			guiButtonType = {
+				name = "EDG_KTP_GUI_military_reform_10_button_4"
+				position = { x = 884 y = 492 }
+				quadTextureSprite = "GFX_EDG_KTP_military_reform_circle_button_4"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				buttonFont = "Main_14"
+				clicksound = click
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_locked_10_4"
+				position = { x = 884 y = 492 }
+				spriteType = "GFX_EDG_KTP_military_reform_circle_gray"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_pipe_11_1_green"
+				position = { x = 544 y = 539 }
+				spriteType = "GFX_EDG_KTP_military_reform_pipe"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_pipe_11_1_red"
+				position = { x = 544 y = 539 }
+				spriteType = "GFX_EDG_KTP_military_reform_pipe"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_pipe_11_1_gray"
+				position = { x = 544 y = 539 }
+				spriteType = "GFX_EDG_KTP_military_reform_pipe"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_pipe_11_2_green"
+				position = { x = 668 y = 539 }
+				spriteType = "GFX_EDG_KTP_military_reform_pipe"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_pipe_11_2_red"
+				position = { x = 668 y = 539 }
+				spriteType = "GFX_EDG_KTP_military_reform_pipe"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_pipe_11_2_gray"
+				position = { x = 668 y = 539 }
+				spriteType = "GFX_EDG_KTP_military_reform_pipe"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_pipe_11_3_green"
+				position = { x = 792 y = 539 }
+				spriteType = "GFX_EDG_KTP_military_reform_pipe"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_pipe_11_3_red"
+				position = { x = 792 y = 539 }
+				spriteType = "GFX_EDG_KTP_military_reform_pipe"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_pipe_11_3_gray"
+				position = { x = 792 y = 539 }
+				spriteType = "GFX_EDG_KTP_military_reform_pipe"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			guiButtonType = {
+				name = "EDG_KTP_GUI_military_reform_11_button_1"
+				position = { x = 512 y = 525 }
+				quadTextureSprite = "GFX_EDG_KTP_military_reform_circle_button_1"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				buttonFont = "Main_14"
+				clicksound = click
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_locked_11_1"
+				position = { x = 512 y = 525 }
+				spriteType = "GFX_EDG_KTP_military_reform_circle_gray"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			guiButtonType = {
+				name = "EDG_KTP_GUI_military_reform_11_button_2"
+				position = { x = 636 y = 525 }
+				quadTextureSprite = "GFX_EDG_KTP_military_reform_circle_button_2"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				buttonFont = "Main_14"
+				clicksound = click
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_locked_11_2"
+				position = { x = 636 y = 525 }
+				spriteType = "GFX_EDG_KTP_military_reform_circle_gray"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			guiButtonType = {
+				name = "EDG_KTP_GUI_military_reform_11_button_3"
+				position = { x = 760 y = 525 }
+				quadTextureSprite = "GFX_EDG_KTP_military_reform_circle_button_3"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				buttonFont = "Main_14"
+				clicksound = click
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_locked_11_3"
+				position = { x = 760 y = 525 }
+				spriteType = "GFX_EDG_KTP_military_reform_circle_gray"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			guiButtonType = {
+				name = "EDG_KTP_GUI_military_reform_11_button_4"
+				position = { x = 884 y = 525 }
+				quadTextureSprite = "GFX_EDG_KTP_military_reform_circle_button_4"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				buttonFont = "Main_14"
+				clicksound = click
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_locked_11_4"
+				position = { x = 884 y = 525 }
+				spriteType = "GFX_EDG_KTP_military_reform_circle_gray"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_pipe_12_1_green"
+				position = { x = 544 y = 572 }
+				spriteType = "GFX_EDG_KTP_military_reform_pipe"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_pipe_12_1_red"
+				position = { x = 544 y = 572 }
+				spriteType = "GFX_EDG_KTP_military_reform_pipe"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_pipe_12_1_gray"
+				position = { x = 544 y = 572 }
+				spriteType = "GFX_EDG_KTP_military_reform_pipe"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_pipe_12_2_green"
+				position = { x = 668 y = 572 }
+				spriteType = "GFX_EDG_KTP_military_reform_pipe"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_pipe_12_2_red"
+				position = { x = 668 y = 572 }
+				spriteType = "GFX_EDG_KTP_military_reform_pipe"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_pipe_12_2_gray"
+				position = { x = 668 y = 572 }
+				spriteType = "GFX_EDG_KTP_military_reform_pipe"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_pipe_12_3_green"
+				position = { x = 792 y = 572 }
+				spriteType = "GFX_EDG_KTP_military_reform_pipe"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_pipe_12_3_red"
+				position = { x = 792 y = 572 }
+				spriteType = "GFX_EDG_KTP_military_reform_pipe"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_pipe_12_3_gray"
+				position = { x = 792 y = 572 }
+				spriteType = "GFX_EDG_KTP_military_reform_pipe"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			guiButtonType = {
+				name = "EDG_KTP_GUI_military_reform_12_button_1"
+				position = { x = 512 y = 558 }
+				quadTextureSprite = "GFX_EDG_KTP_military_reform_circle_button_1"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				buttonFont = "Main_14"
+				clicksound = click
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_locked_12_1"
+				position = { x = 512 y = 558 }
+				spriteType = "GFX_EDG_KTP_military_reform_circle_gray"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			guiButtonType = {
+				name = "EDG_KTP_GUI_military_reform_12_button_2"
+				position = { x = 636 y = 558 }
+				quadTextureSprite = "GFX_EDG_KTP_military_reform_circle_button_2"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				buttonFont = "Main_14"
+				clicksound = click
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_locked_12_2"
+				position = { x = 636 y = 558 }
+				spriteType = "GFX_EDG_KTP_military_reform_circle_gray"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			guiButtonType = {
+				name = "EDG_KTP_GUI_military_reform_12_button_3"
+				position = { x = 760 y = 558 }
+				quadTextureSprite = "GFX_EDG_KTP_military_reform_circle_button_3"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				buttonFont = "Main_14"
+				clicksound = click
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_locked_12_3"
+				position = { x = 760 y = 558 }
+				spriteType = "GFX_EDG_KTP_military_reform_circle_gray"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			guiButtonType = {
+				name = "EDG_KTP_GUI_military_reform_12_button_4"
+				position = { x = 884 y = 558 }
+				quadTextureSprite = "GFX_EDG_KTP_military_reform_circle_button_4"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				buttonFont = "Main_14"
+				clicksound = click
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_locked_12_4"
+				position = { x = 884 y = 558 }
+				spriteType = "GFX_EDG_KTP_military_reform_circle_gray"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+			guiButtonType = {
+				name = "EDG_KTP_GUI_military_reform_close_button"
+				position = { x = 50 y = 60 }
+				quadTextureSprite = "GFX_EDG_KTP_military_reform_switch"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				buttonFont = "Main_14"
+				clicksound = click
+			}
+			iconType = {
+				name = "EDG_KTP_military_reform_switch_open_icon"
+				position = { x = 72 y = 82 }
+				spriteType = "GFX_EDG_KTP_military_reform_switch_yes"
+				Orientation = "UPPER_LEFT"
+				scripted = yes
+				alwaystransparent = yes
+			}
+		}
+
 		windowType = {
 			name = "EDG_TUR_Kapikulu_GUI_window"
 			position = { x=0 y=0 }

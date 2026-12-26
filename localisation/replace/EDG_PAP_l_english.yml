@@ -1,0 +1,43 @@
+﻿l_english:
+# If you modify this file, be sure to also encode it and overwrite the file of the same name in the replace folder; otherwise the changes will not be synced into the game
+# Entries for the same instance are grouped together; missions and events are sorted naturally by number; modifier descriptions directly follow their corresponding modifiers.
+
+# ========================================================================
+# Subject Types
+# ========================================================================
+
+# Knightly Order
+ EDG_PAP_knight_order: "£EDG_PAP_knight_order£§OKnightly Order§!"
+ EDG_PAP_knight_order_title: "£EDG_PAP_knight_order£§OKnightly Order§!"
+ EDG_PAP_knight_order_title_plural: "£EDG_PAP_knight_order£§OKnightly Orders§!"
+ EDG_PAP_knight_order_long_desc: "£EDG_PAP_knight_order£§OKnightly Orders§! bear the duty of guarding the lands of the Church and fighting on campaigns abroad. They inherit the rules of §YTributary States§!, and may pay tribute or end their subject status of their own accord. They occupy one §YDiplomatic Relation§!, do not pay §YVassal Tax§!, cannot be §YDiplomatically Annexed§!, and have a base §YLiberty Desire§! of §G-25§!.\n\nKnightly Orders may freely form alliances and royal marriages with independent countries and the subjects of other overlords, set them as rivals, or declare war on them. Each action must still meet its usual conditions, and they will join their overlord's wars.\n\nModifiers exclusive to Knightly Orders:\n  Land Force Limit: §G+20§!\n  Reinforce Speed: §G+20.0%§!\n  Reinforce Cost: §G-20.0%§!\n  National Manpower Modifier: §G+20.0%§!\n  Land Maintenance Modifier: §G-10.0%§!\n  Infantry Combat Ability: §G+20.0%§!\n  Governing Capacity Modifier: §R-15.0%§!\n  Core-Creation Cost: §R+15.0%§!\n  Province War Score Cost: §R+10.0%§!\n  Minimum Autonomy: §R+10.0%§!\n  Minimum Autonomy in Territories: §R+10.0%§!"
+ EDG_PAP_knight_order_is_our: "$NAME|Y$ is our £EDG_PAP_knight_order£§OKnightly Order§!."
+ EDG_PAP_knight_order_subject_modifier: "£EDG_PAP_knight_order£§OKnightly Order§!"
+ desc_EDG_PAP_knight_order_subject_modifier: ""
+
+# Bishopric
+ EDG_PAP_bishopric: "£EDG_PAP_bishopric£§GBishopric§!"
+ EDG_PAP_bishopric_title: "£EDG_PAP_bishopric£§GBishopric§!"
+ EDG_PAP_bishopric_title_plural: "£EDG_PAP_bishopric£§GBishoprics§!"
+ EDG_PAP_bishopric_long_desc: "£EDG_PAP_bishopric£§GBishoprics§! are responsible for missionary work and religious order within their jurisdiction. They occupy one §YDiplomatic Relation§!, pay §Y50%§! of the regular §YVassal Tax§!, join their overlord's wars, and can be §YDiplomatically Annexed§!. Their base §YLiberty Desire§! is §G-20§!.\n\nBishoprics additionally gain:\n  Missionaries: §G+2§!\n  Missionary Strength: §G+2.0%§!\n  National Unrest: §G-2.0§!"
+ EDG_PAP_bishopric_is_our: "$NAME|Y$ is our £EDG_PAP_bishopric£§GBishopric§!."
+ EDG_PAP_bishopric_subject_modifier: "£EDG_PAP_bishopric£§GBishopric§!"
+ desc_EDG_PAP_bishopric_subject_modifier: ""
+
+# Administrative Hall
+ EDG_PAP_administrative_hall: "£EDG_PAP_administrative_hall£§TAdministrative Hall§!"
+ EDG_PAP_administrative_hall_title: "£EDG_PAP_administrative_hall£§TAdministrative Hall§!"
+ EDG_PAP_administrative_hall_title_plural: "£EDG_PAP_administrative_hall£§TAdministrative Halls§!"
+ EDG_PAP_administrative_hall_long_desc: "£EDG_PAP_administrative_hall£§TAdministrative Halls§! are responsible for finance, construction, and administrative integration within their jurisdiction. They occupy one §YDiplomatic Relation§!, pay §Y150%§! of the regular §YVassal Tax§!, join their overlord's wars, and can be §YDiplomatically Annexed§!. Their base §YLiberty Desire§! is §G-10§!.\n\nAdministrative Halls additionally gain:\n  National Tax Modifier: §G+20.0%§!\n  Construction Cost: §G-10.0%§!\n  Core-Creation Cost: §G-15.0%§!\n\nThe base power cost for the overlord to diplomatically annex an Administrative Hall is reduced by §G15%§!, to a base cost of §Y6.8§! £dip£§YDiplomatic Power§! per point of §YDevelopment§!."
+ EDG_PAP_administrative_hall_is_our: "$NAME|Y$ is our £EDG_PAP_administrative_hall£§TAdministrative Hall§!."
+ EDG_PAP_administrative_hall_subject_modifier: "£EDG_PAP_administrative_hall£§TAdministrative Hall§!"
+ desc_EDG_PAP_administrative_hall_subject_modifier: ""
+
+# Evangelical Colony
+ EDG_PAP_evangelical_colony: "£EDG_PAP_evangelical_colony£§MEvangelical Colony§!"
+ EDG_PAP_evangelical_colony_title: "£EDG_PAP_evangelical_colony£§MEvangelical Colony§!"
+ EDG_PAP_evangelical_colony_title_plural: "£EDG_PAP_evangelical_colony£§MEvangelical Colonies§!"
+ EDG_PAP_evangelical_colony_long_desc: "£EDG_PAP_evangelical_colony£§MEvangelical Colonies§! are responsible for overseas settlement and spreading the faith. They do not occupy a §YDiplomatic Relation§!, and inherit the tariffs, trade transfer, war and diplomacy rules, and large colonial nation bonuses of §YColonial Nations§!. Their base §YLiberty Desire§! is §G-10§!.\n\nEvangelical Colonies additionally gain:\n  Colonists: §G+1§!\n  Global Settler Increase: §G+20§!\n  Missionaries: §G+1§!"
+ EDG_PAP_evangelical_colony_is_our: "$NAME|Y$ is our £EDG_PAP_evangelical_colony£§MEvangelical Colony§!."
+ EDG_PAP_evangelical_colony_subject_modifier: "£EDG_PAP_evangelical_colony£§MEvangelical Colony§!"
+ desc_EDG_PAP_evangelical_colony_subject_modifier: ""

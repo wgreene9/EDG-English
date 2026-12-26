@@ -1,0 +1,6621 @@
+namespace = EDG_BOHDisasterEvents
+
+country_event = {
+	id = EDG_BOHDisasterEvents.0
+	is_triggered_only = yes
+	title = EDG_BOHDisasterEvents.0.name
+	desc = EDG_BOHDisasterEvents.0.desc
+	picture = NOBLE_ESTATE_DEMANDS_eventPicture
+
+	# 灾难开启时备好两派影响力与三种资源的初始值（存量 80、调配值 30）与计时器，并自动推进「分歧点」任务
+	immediate = {
+		hidden_effect = {
+			set_variable = {
+				which = EDG_BOH_grail_influence
+				value = 85
+			}
+			set_variable = {
+				which = EDG_BOH_tabor_influence
+				value = 70
+			}
+			set_variable = {
+				which = EDG_BOH_tarot_tick_var
+				value = 0
+			}
+			EDG_BOH_tarot_sync_compare_vars_effect = yes
+			set_variable = {
+				which = EDG_BOH_tarot_morale_var
+				value = 80
+			}
+			set_variable = {
+				which = EDG_BOH_tarot_alloc_morale_var
+				value = 30
+			}
+			set_variable = {
+				which = EDG_BOH_tarot_supply_var
+				value = 80
+			}
+			set_variable = {
+				which = EDG_BOH_tarot_alloc_supply_var
+				value = 30
+			}
+			set_variable = {
+				which = EDG_BOH_tarot_manpower_var
+				value = 80
+			}
+			set_variable = {
+				which = EDG_BOH_tarot_alloc_manpower_var
+				value = 30
+			}
+			set_variable = {
+				which = EDG_BOH_tarot_months_var
+				value = 0
+			}
+			set_variable = {
+				which = EDG_BOH_tarot_state_months_var
+				value = 0
+			}
+			complete_mission = EDG_BOH_mission_hussites_3_4
+		}
+	}
+
+	option = {
+		name = EDG_BOHDisasterEvents.0.aa
+		country_event = {
+			id = EDG_BOHEvents.16
+			days = 3
+		}
+	}
+}
+country_event = {
+	id = EDG_BOHDisasterEvents.1
+	is_triggered_only = yes
+	title = EDG_BOHDisasterEvents.1.name
+	desc = EDG_BOHDisasterEvents.1.desc
+	picture = RELIGIOUS_TURMOIL_eventPicture
+
+	option = {
+		trigger = { #TODO
+			always = no	
+		}
+		name = EDG_BOHDisasterEvents.1.aa
+		custom_tooltip = EDG_BOHDisasterEvents.1.aa.tt
+		custom_tooltip = EDG_SPACE_TT
+		EDG_define_hussite_bishop = yes
+		hidden_effect = {
+			set_country_flag = EDG_BOH_tarot_support_grail_flag
+		}
+	}
+	option = {
+		name = EDG_BOHDisasterEvents.1.bb
+		custom_tooltip = EDG_BOHDisasterEvents.1.bb.tt
+		custom_tooltip = EDG_SPACE_TT
+		EDG_define_hussite_bishop = yes
+		hidden_effect = {
+			set_country_flag = EDG_BOH_tarot_support_tabor_flag
+			country_event = {
+				id = EDG_BOHDisasterEvents.100
+				days = 60
+			}
+		}
+	}
+}
+country_event = {
+	id = EDG_BOHDisasterEvents.2 #节制
+	is_triggered_only = yes
+	trigger = {
+		EDG_BOH_tarot_disaster_active_trigger = yes
+	}
+	title = EDG_BOHDisasterEvents.2.name
+	desc = EDG_BOHDisasterEvents.2.desc
+	picture = EDG_tarot
+
+	immediate = {
+		hidden_effect = {
+			change_variable = {
+				which = EDG_BOH_clue_var
+				value = 1
+			}
+			set_country_flag = EDG_BOH_has_clue_flag
+		}
+	}
+
+	option = {
+		name = EDG_BOHDisasterEvents.2.aa
+		custom_tooltip = EDG_BOHDisasterEvents.2.aa.tt
+		hidden_effect = {
+			country_event = {
+				id = EDG_BOHDisasterEvents.3
+				days = 150
+				random = 30
+			}
+		}
+	}
+}
+country_event = {
+	id = EDG_BOHDisasterEvents.3 #恋人
+	is_triggered_only = yes
+	trigger = {
+		EDG_BOH_tarot_disaster_active_trigger = yes
+	}
+	title = EDG_BOHDisasterEvents.3.name
+	desc = EDG_BOHDisasterEvents.3.desc
+	picture = EDG_tarot
+
+	immediate = {
+		hidden_effect = {
+			change_variable = {
+				which = EDG_BOH_clue_var
+				value = 1
+			}
+			set_country_flag = EDG_BOH_has_clue_flag
+		}
+	}
+
+	option = {
+		name = EDG_BOHDisasterEvents.3.aa
+		custom_tooltip = EDG_BOHDisasterEvents.3.aa.tt
+		hidden_effect = {
+			country_event = {
+				id = EDG_BOHDisasterEvents.4
+				days = 150
+				random = 30
+			}
+		}
+	}
+}
+country_event = {
+	id = EDG_BOHDisasterEvents.4 #皇帝
+	is_triggered_only = yes
+	trigger = {
+		EDG_BOH_tarot_disaster_active_trigger = yes
+	}
+	title = EDG_BOHDisasterEvents.4.name
+	desc = EDG_BOHDisasterEvents.4.desc
+	picture = EDG_tarot
+
+	immediate = {
+		hidden_effect = {
+			change_variable = {
+				which = EDG_BOH_clue_var
+				value = 1
+			}
+			set_country_flag = EDG_BOH_has_clue_flag
+		}
+	}
+
+	option = {
+		name = EDG_BOHDisasterEvents.4.aa
+		custom_tooltip = EDG_BOHDisasterEvents.4.aa.tt
+		hidden_effect = {
+			set_country_flag = EDG_BOH_unlock_tarot_window_flag
+			country_event = {
+				id = EDG_BOHDisasterEvents.5
+				days = 150
+				random = 30
+			}
+		}
+		
+	}
+}
+country_event = {
+	id = EDG_BOHDisasterEvents.5 #死神
+	is_triggered_only = yes
+	trigger = {
+		EDG_BOH_tarot_disaster_active_trigger = yes
+	}
+	title = EDG_BOHDisasterEvents.5.name
+	desc = EDG_BOHDisasterEvents.5.desc
+	picture = EDG_tarot
+
+	immediate = {
+		hidden_effect = {
+			change_variable = {
+				which = EDG_BOH_clue_var
+				value = 1
+			}
+			set_country_flag = EDG_BOH_has_clue_flag
+		}
+	}
+
+	option = {
+		name = EDG_BOHDisasterEvents.5.aa
+		custom_tooltip = EDG_BOHDisasterEvents.5.aa.tt
+		hidden_effect = {
+			country_event = {
+				id = EDG_BOHDisasterEvents.6
+				days = 150
+				random = 30
+			}
+		}
+	}
+}
+country_event = {
+	id = EDG_BOHDisasterEvents.6 #战车
+	is_triggered_only = yes
+	trigger = {
+		EDG_BOH_tarot_disaster_active_trigger = yes
+	}
+	title = EDG_BOHDisasterEvents.6.name
+	desc = EDG_BOHDisasterEvents.6.desc
+	picture = WOUNDED_SOLDIERS_eventPicture
+
+	immediate = {
+		hidden_effect = {
+			change_variable = {
+				which = EDG_BOH_clue_var
+				value = 1
+			}
+			set_country_flag = EDG_BOH_has_clue_flag
+		}
+	}
+
+	option = {
+		name = EDG_BOHDisasterEvents.6.aa
+		custom_tooltip = EDG_BOHDisasterEvents.6.aa.tt
+		hidden_effect = {
+			country_event = {
+				id = EDG_BOHDisasterEvents.7
+				days = 150
+				random = 30
+			}
+		}
+	}
+}
+country_event = {
+	id = EDG_BOHDisasterEvents.7 #教皇
+	is_triggered_only = yes
+	trigger = {
+		EDG_BOH_tarot_disaster_active_trigger = yes
+	}
+	title = EDG_BOHDisasterEvents.7.name
+	desc = EDG_BOHDisasterEvents.7.desc
+	picture = PRAYING_eventPicture
+
+	immediate = {
+		hidden_effect = {
+			change_variable = {
+				which = EDG_BOH_clue_var
+				value = 1
+			}
+			set_country_flag = EDG_BOH_has_clue_flag
+		}
+	}
+
+	option = {
+		name = EDG_BOHDisasterEvents.7.aa
+		custom_tooltip = EDG_BOHDisasterEvents.7.aa.tt
+		hidden_effect = {
+			country_event = {
+				id = EDG_BOHDisasterEvents.8
+				days = 150
+				random = 30
+			}
+		}
+	}
+}
+country_event = {
+	id = EDG_BOHDisasterEvents.8 #魔术师
+	is_triggered_only = yes
+	trigger = {
+		EDG_BOH_tarot_disaster_active_trigger = yes
+	}
+	title = EDG_BOHDisasterEvents.8.name
+	desc = EDG_BOHDisasterEvents.8.desc
+	picture = BIG_BOOK_eventPicture
+
+	immediate = {
+		hidden_effect = {
+			change_variable = {
+				which = EDG_BOH_clue_var
+				value = 1
+			}
+			set_country_flag = EDG_BOH_has_clue_flag
+		}
+	}
+
+	option = {
+		name = EDG_BOHDisasterEvents.8.aa
+		custom_tooltip = EDG_BOHDisasterEvents.8.aa.tt
+		hidden_effect = {
+			country_event = {
+				id = EDG_BOHDisasterEvents.9
+				days = 150
+				random = 30
+			}
+		}
+	}
+}
+country_event = {
+	id = EDG_BOHDisasterEvents.9 #女皇
+	is_triggered_only = yes
+	trigger = {
+		EDG_BOH_tarot_disaster_active_trigger = yes
+	}
+	title = EDG_BOHDisasterEvents.9.name
+	desc = EDG_BOHDisasterEvents.9.desc
+	picture = PEASANTS_BARTERING_eventPicture
+
+	immediate = {
+		hidden_effect = {
+			change_variable = {
+				which = EDG_BOH_clue_var
+				value = 1
+			}
+			set_country_flag = EDG_BOH_has_clue_flag
+		}
+	}
+
+	option = {
+		name = EDG_BOHDisasterEvents.9.aa
+		custom_tooltip = EDG_BOHDisasterEvents.9.aa.tt
+		hidden_effect = {
+			country_event = {
+				id = EDG_BOHDisasterEvents.10
+				days = 150
+				random = 30
+			}
+		}
+	}
+}
+country_event = {
+	id = EDG_BOHDisasterEvents.10 #力量
+	is_triggered_only = yes
+	trigger = {
+		EDG_BOH_tarot_disaster_active_trigger = yes
+	}
+	title = EDG_BOHDisasterEvents.10.name
+	desc = EDG_BOHDisasterEvents.10.desc
+	picture = TRADE_GOODS_METALS_AND_MINING_EQUIPENT_eventPicture
+
+
+	immediate = {
+		hidden_effect = {
+			change_variable = {
+				which = EDG_BOH_clue_var
+				value = 1
+			}
+			set_country_flag = EDG_BOH_has_clue_flag
+		}
+	}
+
+	option = {
+		name = EDG_BOHDisasterEvents.10.aa
+		custom_tooltip = EDG_BOHDisasterEvents.10.aa.tt
+		hidden_effect = {
+			country_event = {
+				id = EDG_BOHDisasterEvents.11
+				days = 150
+				random = 30
+			}
+		}
+	}
+}
+country_event = {
+	id = EDG_BOHDisasterEvents.11 #倒吊人
+	is_triggered_only = yes
+	trigger = {
+		EDG_BOH_tarot_disaster_active_trigger = yes
+	}
+	title = EDG_BOHDisasterEvents.11.name
+	desc = EDG_BOHDisasterEvents.11.desc
+	picture = ACCUSATION_eventPicture
+
+	immediate = {
+		hidden_effect = {
+			change_variable = {
+				which = EDG_BOH_clue_var
+				value = 1
+			}
+			set_country_flag = EDG_BOH_has_clue_flag
+		}
+	}
+
+	option = {
+		name = EDG_BOHDisasterEvents.11.aa
+		custom_tooltip = EDG_BOHDisasterEvents.11.aa.tt
+		hidden_effect = {
+			country_event = {
+				id = EDG_BOHDisasterEvents.12
+				days = 150
+				random = 30
+			}
+		}
+	}
+}
+country_event = {
+	id = EDG_BOHDisasterEvents.12 #命运之轮
+	is_triggered_only = yes
+	trigger = {
+		EDG_BOH_tarot_disaster_active_trigger = yes
+	}
+	title = EDG_BOHDisasterEvents.12.name
+	desc = EDG_BOHDisasterEvents.12.desc
+	picture = INVENTION_eventPicture
+
+	immediate = {
+		hidden_effect = {
+			change_variable = {
+				which = EDG_BOH_clue_var
+				value = 1
+			}
+			set_country_flag = EDG_BOH_has_clue_flag
+		}
+	}
+
+	option = {
+		name = EDG_BOHDisasterEvents.12.aa
+		custom_tooltip = EDG_BOHDisasterEvents.12.aa.tt
+		hidden_effect = {
+			country_event = {
+				id = EDG_BOHDisasterEvents.13
+				days = 150
+				random = 30
+			}
+		}
+	}
+}
+country_event = {
+	id = EDG_BOHDisasterEvents.13 #高塔
+	is_triggered_only = yes
+	trigger = {
+		EDG_BOH_tarot_disaster_active_trigger = yes
+	}
+	title = EDG_BOHDisasterEvents.13.name
+	desc = EDG_BOHDisasterEvents.13.desc
+	picture = ARTWORK_eventPicture
+
+	immediate = {
+		hidden_effect = {
+			change_variable = {
+				which = EDG_BOH_clue_var
+				value = 1
+			}
+			set_country_flag = EDG_BOH_has_clue_flag
+		}
+	}
+
+	option = {
+		name = EDG_BOHDisasterEvents.13.aa
+		custom_tooltip = EDG_BOHDisasterEvents.13.aa.tt
+		hidden_effect = {
+			country_event = {
+				id = EDG_BOHDisasterEvents.14
+				days = 150
+				random = 30
+			}
+		}
+	}
+}
+country_event = {
+	id = EDG_BOHDisasterEvents.14 #女祭司
+	is_triggered_only = yes
+	trigger = {
+		EDG_BOH_tarot_disaster_active_trigger = yes
+	}
+	title = EDG_BOHDisasterEvents.14.name
+	desc = EDG_BOHDisasterEvents.14.desc
+	picture = PLAGUE_eventPicture
+
+	immediate = {
+		hidden_effect = {
+			change_variable = {
+				which = EDG_BOH_clue_var
+				value = 1
+			}
+			set_country_flag = EDG_BOH_has_clue_flag
+		}
+	}
+
+	option = {
+		name = EDG_DMR_flavor.page
+		hidden_effect = {
+			country_event = { id = EDG_BOHDisasterEvents.1400 }
+		}
+	}
+}
+country_event = {
+	id = EDG_BOHDisasterEvents.1400
+	title = EDG_BOHDisasterEvents.14.name
+	desc = EDG_BOHDisasterEvents.1400.desc
+	picture = PLAGUE_eventPicture
+	is_triggered_only = yes
+	option = {
+		name = EDG_BOHDisasterEvents.14.aa
+		custom_tooltip = EDG_BOHDisasterEvents.14.aa.tt
+		hidden_effect = {
+			country_event = {
+				id = EDG_BOHDisasterEvents.15
+				days = 150
+				random = 30
+			}
+		}
+	}
+}
+country_event = {
+	id = EDG_BOHDisasterEvents.15 #星星
+	is_triggered_only = yes
+	trigger = {
+		EDG_BOH_tarot_disaster_active_trigger = yes
+	}
+	title = EDG_BOHDisasterEvents.15.name
+	desc = EDG_BOHDisasterEvents.15.desc
+	picture = VILLAGE_BURNING_eventPicture
+
+	immediate = {
+		hidden_effect = {
+			change_variable = {
+				which = EDG_BOH_clue_var
+				value = 1
+			}
+			set_country_flag = EDG_BOH_has_clue_flag
+		}
+	}
+
+	option = {
+		name = EDG_BOHDisasterEvents.15.aa
+		custom_tooltip = EDG_BOHDisasterEvents.15.aa.tt
+		hidden_effect = {
+			country_event = {
+				id = EDG_BOHDisasterEvents.16
+				days = 150
+				random = 30
+			}
+		}
+	}
+}
+country_event = {
+	id = EDG_BOHDisasterEvents.16 #月亮
+	is_triggered_only = yes
+	trigger = {
+		EDG_BOH_tarot_disaster_active_trigger = yes
+	}
+	title = EDG_BOHDisasterEvents.16.name
+	desc = EDG_BOHDisasterEvents.16.desc
+	picture = FORT_eventPicture
+
+	immediate = {
+		hidden_effect = {
+			change_variable = {
+				which = EDG_BOH_clue_var
+				value = 1
+			}
+			set_country_flag = EDG_BOH_has_clue_flag
+		}
+	}
+
+	option = {
+		name = EDG_BOHDisasterEvents.16.aa
+		custom_tooltip = EDG_BOHDisasterEvents.16.aa.tt
+		hidden_effect = {
+			country_event = {
+				id = EDG_BOHDisasterEvents.17
+				days = 150
+				random = 30
+			}
+		}
+	}
+}
+country_event = {
+	id = EDG_BOHDisasterEvents.17 #世界
+	is_triggered_only = yes
+	trigger = {
+		EDG_BOH_tarot_disaster_active_trigger = yes
+	}
+	title = EDG_BOHDisasterEvents.17.name
+	desc = EDG_BOHDisasterEvents.17.desc
+	picture = SPY_eventPicture
+
+	immediate = {
+		hidden_effect = {
+			change_variable = {
+				which = EDG_BOH_clue_var
+				value = 1
+			}
+			set_country_flag = EDG_BOH_has_clue_flag
+		}
+	}
+
+	option = {
+		name = EDG_BOHDisasterEvents.17.aa
+		custom_tooltip = EDG_BOHDisasterEvents.17.aa.tt
+		hidden_effect = {
+			country_event = {
+				id = EDG_BOHDisasterEvents.18
+				days = 150
+				random = 30
+			}
+		}
+	}
+}
+country_event = {
+	id = EDG_BOHDisasterEvents.18 #隐士
+	is_triggered_only = yes
+	trigger = {
+		EDG_BOH_tarot_disaster_active_trigger = yes
+	}
+	title = EDG_BOHDisasterEvents.18.name
+	desc = EDG_BOHDisasterEvents.18.desc
+	picture = CHURCH_ESTATE_1_eventPicture
+
+	immediate = {
+		hidden_effect = {
+			change_variable = {
+				which = EDG_BOH_clue_var
+				value = 1
+			}
+			set_country_flag = EDG_BOH_has_clue_flag
+		}
+	}
+
+	option = {
+		name = EDG_BOHDisasterEvents.18.aa
+		custom_tooltip = EDG_BOHDisasterEvents.18.aa.tt
+		hidden_effect = {
+			country_event = {
+				id = EDG_BOHDisasterEvents.19
+				days = 150
+				random = 30
+			}
+		}
+	}
+}
+country_event = {
+	id = EDG_BOHDisasterEvents.19 #愚者
+	is_triggered_only = yes
+	trigger = {
+		EDG_BOH_tarot_disaster_active_trigger = yes
+	}
+	title = EDG_BOHDisasterEvents.19.name
+	desc = EDG_BOHDisasterEvents.19.desc
+	picture = UNIVERSITY_eventPicture
+
+	immediate = {
+		hidden_effect = {
+			change_variable = {
+				which = EDG_BOH_clue_var
+				value = 1
+			}
+			set_country_flag = EDG_BOH_has_clue_flag
+		}
+	}
+
+	option = {
+		name = EDG_BOHDisasterEvents.19.aa
+		custom_tooltip = EDG_BOHDisasterEvents.19.aa.tt
+		hidden_effect = {
+			country_event = {
+				id = EDG_BOHDisasterEvents.20
+				days = 150
+				random = 30
+			}
+		}
+	}
+}
+country_event = {
+	id = EDG_BOHDisasterEvents.20 #恶魔
+	is_triggered_only = yes
+	trigger = {
+		EDG_BOH_tarot_disaster_active_trigger = yes
+	}
+	title = EDG_BOHDisasterEvents.20.name
+	desc = EDG_BOHDisasterEvents.20.desc
+	picture = EDG_tarot
+
+	immediate = {
+		hidden_effect = {
+			change_variable = {
+				which = EDG_BOH_clue_var
+				value = 1
+			}
+			set_country_flag = EDG_BOH_has_clue_flag
+		}
+	}
+
+	option = {
+		name = EDG_BOHDisasterEvents.20.aa
+		custom_tooltip = EDG_BOHDisasterEvents.20.aa.tt
+		hidden_effect = {
+			country_event = {
+				id = EDG_BOHDisasterEvents.21
+				days = 150
+				random = 30
+			}
+		}
+	}
+}
+country_event = {
+	id = EDG_BOHDisasterEvents.21 #审判
+	is_triggered_only = yes
+	trigger = {
+		EDG_BOH_tarot_disaster_active_trigger = yes
+	}
+	title = EDG_BOHDisasterEvents.21.name
+	desc = EDG_BOHDisasterEvents.21.desc
+	picture = EDG_tarot
+
+	immediate = {
+		hidden_effect = {
+			change_variable = {
+				which = EDG_BOH_clue_var
+				value = 1
+			}
+			set_country_flag = EDG_BOH_has_clue_flag
+		}
+	}
+
+	option = {
+		name = EDG_BOHDisasterEvents.21.aa
+		random_owned_province = {
+			limit = {
+				is_capital = no
+				is_core = root
+				religion = hussite
+			}
+			add_unrest = 10
+		}
+		custom_tooltip = EDG_SPACE_TT
+		custom_tooltip = EDG_BOHDisasterEvents.21.aa.tt
+		hidden_effect = {
+			country_event = {
+				id = EDG_BOHDisasterEvents.22
+				days = 150
+				random = 30
+			}
+		}
+	}
+}
+country_event = {
+	id = EDG_BOHDisasterEvents.22 #太阳
+	is_triggered_only = yes
+	trigger = {
+		EDG_BOH_tarot_disaster_active_trigger = yes
+	}
+	title = EDG_BOHDisasterEvents.22.name
+	desc = EDG_BOHDisasterEvents.22.desc
+	picture = SPY_eventPicture
+
+	immediate = {
+		hidden_effect = {
+			change_variable = {
+				which = EDG_BOH_clue_var
+				value = 1
+			}
+			set_country_flag = EDG_BOH_has_clue_flag
+		}
+	}
+
+	option = {
+		name = EDG_BOHDisasterEvents.22.aa
+		custom_tooltip = EDG_BOHDisasterEvents.22.aa.tt
+	}
+}
+country_event = { #正义
+	id = EDG_BOHDisasterEvents.23
+	is_triggered_only = yes
+	trigger = {
+		EDG_BOH_tarot_disaster_active_trigger = yes
+	}
+	title = EDG_BOHDisasterEvents.23.name
+	desc = EDG_BOHDisasterEvents.23.desc
+	picture = ADVISOR_eventPicture
+
+	
+
+	option = { #清洗
+		name = EDG_BOHDisasterEvents.23.aa
+		custom_tooltip = EDG_BOHDisasterEvents.23.aa.tt
+
+		hidden_effect = {
+			country_event = {
+				id = EDG_BOHDisasterEvents.24
+			}
+		}
+	}
+
+	option = { #辩解
+		name = EDG_BOHDisasterEvents.23.bb
+		custom_tooltip = EDG_BOHDisasterEvents.23.bb.tt
+
+		hidden_effect = {
+			country_event = {
+				id = EDG_BOHDisasterEvents.25
+			}
+		}
+	}
+}
+
+country_event = { #
+	id = EDG_BOHDisasterEvents.24
+	is_triggered_only = yes
+	trigger = {
+		EDG_BOH_tarot_disaster_active_trigger = yes
+	}
+	title = EDG_BOHDisasterEvents.24.name
+	desc = EDG_BOHDisasterEvents.24.desc
+	picture = VILLAGE_RAIDED_eventPicture
+
+	
+
+	option = {
+		name = EDG_BOHDisasterEvents.24.aa
+		custom_tooltip = EDG_BOHDisasterEvents.24.aa.tt
+		EDG_BOH_tarot_influence_effect = {
+			tabor = 20
+			grail = -15
+		}
+	}
+}
+
+country_event = { #
+	id = EDG_BOHDisasterEvents.25
+	is_triggered_only = yes
+	trigger = {
+		EDG_BOH_tarot_disaster_active_trigger = yes
+	}
+	title = EDG_BOHDisasterEvents.25.name
+	desc = EDG_BOHDisasterEvents.25.desc
+	picture = DIPLOMACY_eventPicture
+
+	
+
+	option = {
+		name = EDG_BOHDisasterEvents.25.aa
+		country_event = {
+			id = EDG_BOHDisasterEvents.26
+			days = 1
+		}
+	}
+}
+country_event = { #
+	id = EDG_BOHDisasterEvents.26
+	is_triggered_only = yes
+	trigger = {
+		EDG_BOH_tarot_disaster_active_trigger = yes
+	}
+	title = EDG_BOHDisasterEvents.26.name
+	desc = EDG_BOHDisasterEvents.26.desc
+	picture = DEBATE_REPUBLICAN_eventPicture
+
+	
+
+	option = {
+		name = EDG_DMR_flavor.page
+		hidden_effect = {
+			country_event = { id = EDG_BOHDisasterEvents.2600 }
+		}
+	}
+}
+country_event = {
+	id = EDG_BOHDisasterEvents.2600
+	title = EDG_BOHDisasterEvents.26.name
+	desc = EDG_BOHDisasterEvents.2600.desc
+	picture = DEBATE_REPUBLICAN_eventPicture
+	is_triggered_only = yes
+	option = {
+		name = EDG_BOHDisasterEvents.26.aa
+		country_event = {
+			id = EDG_BOHDisasterEvents.27
+			days = 1
+		}
+	}
+}
+country_event = { #
+	id = EDG_BOHDisasterEvents.27
+	is_triggered_only = yes
+	trigger = {
+		EDG_BOH_tarot_disaster_active_trigger = yes
+	}
+	title = EDG_BOHDisasterEvents.27.name
+	desc = EDG_BOHDisasterEvents.27.desc
+	picture = DIPLOMACY_SIGNING_eventPicture
+
+	
+
+	option = {
+		name = EDG_DMR_flavor.page
+		hidden_effect = {
+			country_event = { id = EDG_BOHDisasterEvents.2700 }
+		}
+	}
+}
+country_event = {
+	id = EDG_BOHDisasterEvents.2700
+	title = EDG_BOHDisasterEvents.27.name
+	desc = EDG_BOHDisasterEvents.2700.desc
+	picture = DIPLOMACY_SIGNING_eventPicture
+	is_triggered_only = yes
+	option = {
+		name = EDG_BOHDisasterEvents.27.aa
+		country_event = {
+			id = EDG_BOHDisasterEvents.28
+			days = 30
+		}
+	}
+}
+country_event = { #
+	id = EDG_BOHDisasterEvents.28
+	is_triggered_only = yes
+	trigger = {
+		EDG_BOH_tarot_disaster_active_trigger = yes
+	}
+	title = EDG_BOHDisasterEvents.28.name
+	desc = EDG_BOHDisasterEvents.28.desc
+	picture = CITY_DEVELOPMENT_eventPicture
+
+	
+
+	option = {
+		name = EDG_DMR_flavor.page
+		hidden_effect = {
+			country_event = { id = EDG_BOHDisasterEvents.2800 }
+		}
+	}
+}
+country_event = {
+	id = EDG_BOHDisasterEvents.2800
+	title = EDG_BOHDisasterEvents.28.name
+	desc = EDG_BOHDisasterEvents.2800.desc
+	picture = CITY_DEVELOPMENT_eventPicture
+	is_triggered_only = yes
+	option = {
+		name = EDG_BOHDisasterEvents.28.aa
+		custom_tooltip = EDG_BOHDisasterEvents.28.aa.tt
+		hidden_effect = {
+			set_country_flag = EDG_BOH_unlock_picart_flag
+		}
+	}
+}
+
+country_event = { #克里·埃文
+	id = EDG_BOHDisasterEvents.100
+	is_triggered_only = yes
+	trigger = {
+		EDG_BOH_tarot_disaster_active_trigger = yes
+	}
+	title = EDG_BOHDisasterEvents.100.name
+	desc = EDG_BOHDisasterEvents.100.desc
+	picture = ADVISOR_eventPicture
+	
+
+	option = {
+		name = EDG_BOHDisasterEvents.100.aa
+		EDG_define_keli = yes
+		country_event = {
+			id = EDG_BOHDisasterEvents.101
+			days = 30
+		}
+	}
+}
+country_event = { #调查开始
+	id = EDG_BOHDisasterEvents.101
+	is_triggered_only = yes
+	trigger = {
+		EDG_BOH_tarot_disaster_active_trigger = yes
+	}
+	title = EDG_BOHDisasterEvents.101.name
+	desc = EDG_BOHDisasterEvents.101.desc
+	picture = COMET_SIGHTED_eventPicture
+
+
+	option = {
+		name = EDG_BOHDisasterEvents.101.aa
+		custom_tooltip = EDG_BOHDisasterEvents.101.aa.tt
+	}
+	option = {
+		name = EDG_BOHDisasterEvents.101.bb
+		add_treasury = -250
+		custom_tooltip = EDG_BOHDisasterEvents.101.bb.tt
+		hidden_effect = {
+			set_country_flag = EDG_BOH_start_survey_flag
+			country_event = {
+				id = EDG_BOHDisasterEvents.200
+				days = 30
+				random = 30
+			}
+		}
+	}
+}
+country_event = {
+	id = EDG_BOHDisasterEvents.102 #太阳
+	is_triggered_only = yes
+	trigger = {
+		EDG_BOH_tarot_disaster_active_trigger = yes
+	}
+	title = EDG_BOH_record_of_investigation
+	desc = EDG_BOHDisasterEvents.102.desc
+	picture = INVENTION_eventPicture
+	immediate = {
+		hidden_effect = {
+			EDG_BOH_tarot_lock_pair_effect = {
+				index = 19
+				id = 20
+			}
+		}
+	}
+
+	option = {
+		name = EDG_BOHDisasterEvents.102.aa
+		hidden_effect = {
+			EDG_BOH_tarot_check_investigation_complete_effect = yes
+		}
+	}
+}
+country_event = {
+	id = EDG_BOHDisasterEvents.103 #审判
+	is_triggered_only = yes
+	trigger = {
+		EDG_BOH_tarot_disaster_active_trigger = yes
+	}
+	title = EDG_BOH_record_of_investigation
+	desc = EDG_BOHDisasterEvents.103.desc
+	picture = INVENTION_eventPicture
+	immediate = {
+		hidden_effect = {
+			EDG_BOH_tarot_lock_pair_effect = {
+				index = 20
+				id = 19
+			}
+		}
+	}
+
+	option = {
+		name = EDG_BOHDisasterEvents.103.aa
+		hidden_effect = {
+			EDG_BOH_tarot_check_investigation_complete_effect = yes
+		}
+	}
+}
+country_event = {
+	id = EDG_BOHDisasterEvents.104 #恶魔
+	is_triggered_only = yes
+	trigger = {
+		EDG_BOH_tarot_disaster_active_trigger = yes
+	}
+	title = EDG_BOH_record_of_investigation
+	desc = EDG_BOHDisasterEvents.104.desc
+	picture = INVENTION_eventPicture
+	immediate = {
+		hidden_effect = {
+			EDG_BOH_tarot_lock_pair_effect = {
+				index = 15
+				id = 18
+			}
+		}
+	}
+
+	option = {
+		name = EDG_BOHDisasterEvents.104.aa
+		hidden_effect = {
+			EDG_BOH_tarot_check_investigation_complete_effect = yes
+		}
+	}
+}
+country_event = {
+	id = EDG_BOHDisasterEvents.105 #愚者
+	is_triggered_only = yes
+	trigger = {
+		EDG_BOH_tarot_disaster_active_trigger = yes
+	}
+	title = EDG_BOH_record_of_investigation
+	desc = EDG_BOHDisasterEvents.105.desc
+	picture = INVENTION_eventPicture
+	immediate = {
+		hidden_effect = {
+			EDG_BOH_tarot_lock_pair_effect = {
+				index = 0
+				id = 17
+			}
+		}
+	}
+
+	option = {
+		name = EDG_BOHDisasterEvents.105.aa
+		hidden_effect = {
+			EDG_BOH_tarot_check_investigation_complete_effect = yes
+		}
+	}
+}
+country_event = {
+	id = EDG_BOHDisasterEvents.106 #隐士
+	is_triggered_only = yes
+	trigger = {
+		EDG_BOH_tarot_disaster_active_trigger = yes
+	}
+	title = EDG_BOH_record_of_investigation
+	desc = EDG_BOHDisasterEvents.106.desc
+	picture = INVENTION_eventPicture
+	immediate = {
+		hidden_effect = {
+			EDG_BOH_tarot_lock_pair_effect = {
+				index = 9
+				id = 16
+			}
+		}
+	}
+
+	option = {
+		name = EDG_BOHDisasterEvents.106.aa
+		hidden_effect = {
+			EDG_BOH_tarot_check_investigation_complete_effect = yes
+		}
+	}
+}
+country_event = {
+	id = EDG_BOHDisasterEvents.107 #世界
+	is_triggered_only = yes
+	trigger = {
+		EDG_BOH_tarot_disaster_active_trigger = yes
+	}
+	title = EDG_BOH_record_of_investigation
+	desc = EDG_BOHDisasterEvents.107.desc
+	picture = INVENTION_eventPicture
+	immediate = {
+		hidden_effect = {
+			EDG_BOH_tarot_lock_pair_effect = {
+				index = 21
+				id = 15
+			}
+		}
+	}
+
+	option = {
+		name = EDG_BOHDisasterEvents.107.aa
+		hidden_effect = {
+			EDG_BOH_tarot_check_investigation_complete_effect = yes
+		}
+	}
+}
+country_event = {
+	id = EDG_BOHDisasterEvents.108 #月亮
+	is_triggered_only = yes
+	trigger = {
+		EDG_BOH_tarot_disaster_active_trigger = yes
+	}
+	title = EDG_BOH_record_of_investigation
+	desc = EDG_BOHDisasterEvents.108.desc
+	picture = INVENTION_eventPicture
+	immediate = {
+		hidden_effect = {
+			EDG_BOH_tarot_lock_pair_effect = {
+				index = 18
+				id = 14
+			}
+		}
+	}
+
+	option = {
+		name = EDG_BOHDisasterEvents.108.aa
+		hidden_effect = {
+			EDG_BOH_tarot_check_investigation_complete_effect = yes
+		}
+	}
+}
+country_event = {
+	id = EDG_BOHDisasterEvents.109 #星星
+	is_triggered_only = yes
+	trigger = {
+		EDG_BOH_tarot_disaster_active_trigger = yes
+	}
+	title = EDG_BOH_record_of_investigation
+	desc = EDG_BOHDisasterEvents.109.desc
+	picture = INVENTION_eventPicture
+	immediate = {
+		hidden_effect = {
+			EDG_BOH_tarot_lock_pair_effect = {
+				index = 17
+				id = 13
+			}
+		}
+	}
+
+	option = {
+		name = EDG_BOHDisasterEvents.109.aa
+		hidden_effect = {
+			EDG_BOH_tarot_check_investigation_complete_effect = yes
+		}
+	}
+}
+country_event = {
+	id = EDG_BOHDisasterEvents.110 #女祭司
+	is_triggered_only = yes
+	trigger = {
+		EDG_BOH_tarot_disaster_active_trigger = yes
+	}
+	title = EDG_BOH_record_of_investigation
+	desc = EDG_BOHDisasterEvents.110.desc
+	picture = INVENTION_eventPicture
+	immediate = {
+		hidden_effect = {
+			EDG_BOH_tarot_lock_pair_effect = {
+				index = 2
+				id = 12
+			}
+		}
+	}
+
+	option = {
+		name = EDG_BOHDisasterEvents.110.aa
+		hidden_effect = {
+			EDG_BOH_tarot_check_investigation_complete_effect = yes
+		}
+	}
+}
+country_event = {
+	id = EDG_BOHDisasterEvents.111 #高塔
+	is_triggered_only = yes
+	trigger = {
+		EDG_BOH_tarot_disaster_active_trigger = yes
+	}
+	title = EDG_BOH_record_of_investigation
+	desc = EDG_BOHDisasterEvents.111.desc
+	picture = INVENTION_eventPicture
+	immediate = {
+		hidden_effect = {
+			EDG_BOH_tarot_lock_pair_effect = {
+				index = 16
+				id = 11
+			}
+		}
+	}
+
+	option = {
+		name = EDG_BOHDisasterEvents.111.aa
+		hidden_effect = {
+			EDG_BOH_tarot_check_investigation_complete_effect = yes
+		}
+	}
+}
+country_event = {
+	id = EDG_BOHDisasterEvents.112 #命运之轮
+	is_triggered_only = yes
+	trigger = {
+		EDG_BOH_tarot_disaster_active_trigger = yes
+	}
+	title = EDG_BOH_record_of_investigation
+	desc = EDG_BOHDisasterEvents.112.desc
+	picture = INVENTION_eventPicture
+	immediate = {
+		hidden_effect = {
+			EDG_BOH_tarot_lock_pair_effect = {
+				index = 10
+				id = 10
+			}
+		}
+	}
+
+	option = {
+		name = EDG_BOHDisasterEvents.112.aa
+		hidden_effect = {
+			EDG_BOH_tarot_check_investigation_complete_effect = yes
+		}
+	}
+}
+country_event = {
+	id = EDG_BOHDisasterEvents.113 #倒吊人
+	is_triggered_only = yes
+	trigger = {
+		EDG_BOH_tarot_disaster_active_trigger = yes
+	}
+	title = EDG_BOH_record_of_investigation
+	desc = EDG_BOHDisasterEvents.113.desc
+	picture = INVENTION_eventPicture
+	immediate = {
+		hidden_effect = {
+			EDG_BOH_tarot_lock_pair_effect = {
+				index = 12
+				id = 9
+			}
+		}
+	}
+
+	option = {
+		name = EDG_BOHDisasterEvents.113.aa
+		hidden_effect = {
+			EDG_BOH_tarot_check_investigation_complete_effect = yes
+		}
+	}
+}
+country_event = {
+	id = EDG_BOHDisasterEvents.114 #力量
+	is_triggered_only = yes
+	trigger = {
+		EDG_BOH_tarot_disaster_active_trigger = yes
+	}
+	title = EDG_BOH_record_of_investigation
+	desc = EDG_BOHDisasterEvents.114.desc
+	picture = INVENTION_eventPicture
+	immediate = {
+		hidden_effect = {
+			EDG_BOH_tarot_lock_pair_effect = {
+				index = 8
+				id = 8
+			}
+		}
+	}
+
+	option = {
+		name = EDG_BOHDisasterEvents.114.aa
+		hidden_effect = {
+			EDG_BOH_tarot_check_investigation_complete_effect = yes
+		}
+	}
+}
+country_event = {
+	id = EDG_BOHDisasterEvents.115 #女皇
+	is_triggered_only = yes
+	trigger = {
+		EDG_BOH_tarot_disaster_active_trigger = yes
+	}
+	title = EDG_BOH_record_of_investigation
+	desc = EDG_BOHDisasterEvents.115.desc
+	picture = INVENTION_eventPicture
+	immediate = {
+		hidden_effect = {
+			EDG_BOH_tarot_lock_pair_effect = {
+				index = 3
+				id = 7
+			}
+		}
+	}
+
+	option = {
+		name = EDG_BOHDisasterEvents.115.aa
+		hidden_effect = {
+			EDG_BOH_tarot_check_investigation_complete_effect = yes
+		}
+	}
+}
+country_event = {
+	id = EDG_BOHDisasterEvents.116 #魔术师
+	is_triggered_only = yes
+	trigger = {
+		EDG_BOH_tarot_disaster_active_trigger = yes
+	}
+	title = EDG_BOH_record_of_investigation
+	desc = EDG_BOHDisasterEvents.116.desc
+	picture = INVENTION_eventPicture
+	immediate = {
+		hidden_effect = {
+			EDG_BOH_tarot_lock_pair_effect = {
+				index = 1
+				id = 6
+			}
+		}
+	}
+
+	option = {
+		name = EDG_BOHDisasterEvents.116.aa
+		hidden_effect = {
+			EDG_BOH_tarot_check_investigation_complete_effect = yes
+		}
+	}
+}
+country_event = {
+	id = EDG_BOHDisasterEvents.117 #教皇
+	is_triggered_only = yes
+	trigger = {
+		EDG_BOH_tarot_disaster_active_trigger = yes
+	}
+	title = EDG_BOH_record_of_investigation
+	desc = EDG_BOHDisasterEvents.117.desc
+	picture = INVENTION_eventPicture
+	immediate = {
+		hidden_effect = {
+			EDG_BOH_tarot_lock_pair_effect = {
+				index = 5
+				id = 5
+			}
+		}
+	}
+
+	option = {
+		name = EDG_BOHDisasterEvents.117.aa
+		hidden_effect = {
+			EDG_BOH_tarot_check_investigation_complete_effect = yes
+		}
+	}
+}
+country_event = {
+	id = EDG_BOHDisasterEvents.118 #战车
+	is_triggered_only = yes
+	trigger = {
+		EDG_BOH_tarot_disaster_active_trigger = yes
+	}
+	title = EDG_BOH_record_of_investigation
+	desc = EDG_BOHDisasterEvents.118.desc
+	picture = INVENTION_eventPicture
+	immediate = {
+		hidden_effect = {
+			EDG_BOH_tarot_lock_pair_effect = {
+				index = 7
+				id = 4
+			}
+		}
+	}
+
+	option = {
+		name = EDG_BOHDisasterEvents.118.aa
+		hidden_effect = {
+			EDG_BOH_tarot_check_investigation_complete_effect = yes
+		}
+	}
+}
+country_event = {
+	id = EDG_BOHDisasterEvents.119 #死神
+	is_triggered_only = yes
+	trigger = {
+		EDG_BOH_tarot_disaster_active_trigger = yes
+	}
+	title = EDG_BOH_record_of_investigation
+	desc = EDG_BOHDisasterEvents.119.desc
+	picture = INVENTION_eventPicture
+	immediate = {
+		hidden_effect = {
+			EDG_BOH_tarot_lock_pair_effect = {
+				index = 13
+				id = 3
+			}
+		}
+	}
+
+	option = {
+		name = EDG_BOHDisasterEvents.119.aa
+		hidden_effect = {
+			EDG_BOH_tarot_check_investigation_complete_effect = yes
+		}
+	}
+}
+country_event = {
+	id = EDG_BOHDisasterEvents.120 #皇帝
+	is_triggered_only = yes
+	trigger = {
+		EDG_BOH_tarot_disaster_active_trigger = yes
+	}
+	title = EDG_BOH_record_of_investigation
+	desc = EDG_BOHDisasterEvents.120.desc
+	picture = INVENTION_eventPicture
+	immediate = {
+		hidden_effect = {
+			EDG_BOH_tarot_lock_pair_effect = {
+				index = 4
+				id = 2
+			}
+		}
+	}
+
+	option = {
+		name = EDG_BOHDisasterEvents.120.aa
+		hidden_effect = {
+			EDG_BOH_tarot_check_investigation_complete_effect = yes
+		}
+	}
+}
+country_event = {
+	id = EDG_BOHDisasterEvents.121 #恋人
+	is_triggered_only = yes
+	trigger = {
+		EDG_BOH_tarot_disaster_active_trigger = yes
+	}
+	title = EDG_BOH_record_of_investigation
+	desc = EDG_BOHDisasterEvents.121.desc
+	picture = INVENTION_eventPicture
+	immediate = {
+		hidden_effect = {
+			EDG_BOH_tarot_lock_pair_effect = {
+				index = 6
+				id = 1
+			}
+		}
+	}
+
+	option = {
+		name = EDG_BOHDisasterEvents.121.aa
+		hidden_effect = {
+			EDG_BOH_tarot_check_investigation_complete_effect = yes
+		}
+	}
+}
+country_event = {
+	id = EDG_BOHDisasterEvents.122 #节制
+	is_triggered_only = yes
+	trigger = {
+		EDG_BOH_tarot_disaster_active_trigger = yes
+	}
+	title = EDG_BOH_record_of_investigation
+	desc = EDG_BOHDisasterEvents.122.desc
+	picture = INVENTION_eventPicture
+	immediate = {
+		hidden_effect = {
+			EDG_BOH_tarot_lock_pair_effect = {
+				index = 14
+				id = 0
+			}
+		}
+	}
+
+	option = {
+		name = EDG_BOHDisasterEvents.122.aa
+		hidden_effect = {
+			EDG_BOH_tarot_check_investigation_complete_effect = yes
+		}
+	}
+}
+
+
+
+
+
+country_event = {
+	id = EDG_BOHDisasterEvents.200
+	is_triggered_only = yes
+	trigger = {
+		EDG_BOH_tarot_disaster_active_trigger = yes
+	}
+	title = EDG_BOHDisasterEvents.200.name
+	desc = EDG_BOHDisasterEvents.200.desc
+	picture = EDG_tarot
+
+	option = {
+		name = EDG_BOHDisasterEvents.200.aa
+		
+		custom_tooltip = EDG_BOHDisasterEvents.200.aa.tt
+		custom_tooltip = EDG_SPACE_TT
+		add_treasury = 10
+		hidden_effect = {
+			country_event = {
+				id = EDG_BOHDisasterEvents.201
+				days = 30
+			}
+		}
+	}
+}
+country_event = {
+	id = EDG_BOHDisasterEvents.201
+	is_triggered_only = yes
+	trigger = {
+		EDG_BOH_tarot_disaster_active_trigger = yes
+	}
+	title = EDG_BOHDisasterEvents.201.name
+	desc = EDG_BOHDisasterEvents.201.desc
+	picture = EDG_tarot
+
+	option = {
+		name = EDG_BOHDisasterEvents.201.aa
+		custom_tooltip = EDG_BOHDisasterEvents.201.aa.tt
+		hidden_effect = {
+			set_country_flag = EDG_BOH_enable_tarot_window_flag
+			EDG_BOH_index_initialize_effect = yes
+			country_event = {
+				id = EDG_BOHDisasterEvents.2
+				days = 150
+				random = 30
+			}
+		}
+	}
+}
+
+country_event = { 
+	id = EDG_BOHDisasterEvents.202
+	is_triggered_only = yes
+	trigger = {
+		EDG_BOH_tarot_disaster_active_trigger = yes
+	}
+	title = EDG_BOH_record_of_investigation
+	desc = EDG_BOHDisasterEvents.202.desc
+	picture = INVENTION_eventPicture
+
+	option = {
+		name = EDG_DMR_flavor.page
+		hidden_effect = {
+			country_event = { id = EDG_BOHDisasterEvents.2020 }
+		}
+	}
+}
+
+country_event = {
+	id = EDG_BOHDisasterEvents.2020
+	title = EDG_BOH_record_of_investigation
+	desc = EDG_BOHDisasterEvents.2020.desc
+	picture = INVENTION_eventPicture
+	is_triggered_only = yes
+	option = {
+		name = EDG_BOHDisasterEvents.202.aa
+		hidden_effect = {
+			country_event = {
+				id = EDG_BOHDisasterEvents.203
+			}
+		}
+	}
+}
+
+country_event = { 
+	id = EDG_BOHDisasterEvents.203
+	is_triggered_only = yes
+	trigger = {
+		EDG_BOH_tarot_disaster_active_trigger = yes
+	}
+	title = EDG_BOH_record_of_investigation
+	desc = EDG_BOHDisasterEvents.203.desc
+	picture = INVENTION_eventPicture
+
+	option = {
+		name = EDG_BOHDisasterEvents.203.aa
+		hidden_effect = {
+			country_event = {
+				id = EDG_BOHDisasterEvents.23
+			}
+		}
+	}
+}
+
+# country_event = { 
+# 	id = EDG_BOHDisasterEvents.204
+# 	is_triggered_only = yes
+# 	title = EDG_BOH_record_of_investigation
+# 	desc = EDG_BOHDisasterEvents.204.desc
+# 	picture = INVENTION_eventPicture
+
+# 	option = {
+# 		name = EDG_BOHDisasterEvents.204.aa
+# 		custom_tooltip = EDG_BOHDisasterEvents.204.effect.tt
+# 	}
+# }
+
+
+# 月度局势更新：由灾难的 on_monthly 固定触发。判断哪一派占优并切换局势修正，局势变化时弹出 .301
+country_event = {
+	id = EDG_BOHDisasterEvents.300
+	hidden = yes
+	is_triggered_only = yes
+	title = EDG_BOHDisasterEvents.300.name
+	trigger = {
+		EDG_BOH_tarot_disaster_active_trigger = yes
+	}
+	immediate = {
+		hidden_effect = {
+			change_variable = {
+				which = EDG_BOH_tarot_months_var
+				value = 1
+			}
+			if = {
+				limit = {
+					check_variable = { which = EDG_BOH_tarot_months_var value = 30 }
+					NOT = { has_country_flag = EDG_BOH_tarot_synod_fired_flag }
+					NOT = { has_country_flag = EDG_BOH_tarot_resolved_flag }
+				}
+				set_country_flag = EDG_BOH_tarot_synod_fired_flag
+				complete_mission = EDG_BOH_mission_hussites_3_5
+				country_event = {
+					id = EDG_BOHEvents.17
+				}
+			}
+			change_variable = {
+				which = EDG_BOH_tarot_state_months_var
+				value = 1
+			}
+			# 季度动态拉扯：每满 3 个月结算一次敌对被动动员、高位衰减与低位韧性
+			change_variable = {
+				which = EDG_BOH_tarot_tick_var
+				value = 1
+			}
+			if = {
+				limit = {
+					check_variable = {
+						which = EDG_BOH_tarot_tick_var
+						value = 3
+					}
+				}
+				set_variable = {
+					which = EDG_BOH_tarot_tick_var
+					value = 0
+				}
+				EDG_BOH_tarot_quarterly_drift_effect = yes
+			}
+			else = {
+				EDG_BOH_tarot_sync_compare_vars_effect = yes
+			}
+			# 双条件占优判定（圣杯占优 / 塔波尔占优 / 势均力敌）
+			if = {
+				limit = {
+					EDG_BOH_tarot_grail_dominant_trigger = yes
+				}
+				if = {
+					limit = {
+						NOT = {
+							has_country_flag = EDG_BOH_tarot_state_grail_flag
+						}
+					}
+					EDG_BOH_tarot_set_state_effect = {
+						state = grail
+					}
+					country_event = {
+						id = EDG_BOHDisasterEvents.301
+					}
+				}
+			}
+			else_if = {
+				limit = {
+					EDG_BOH_tarot_tabor_dominant_trigger = yes
+				}
+				if = {
+					limit = {
+						NOT = {
+							has_country_flag = EDG_BOH_tarot_state_tabor_flag
+						}
+					}
+					EDG_BOH_tarot_set_state_effect = {
+						state = tabor
+					}
+					country_event = {
+						id = EDG_BOHDisasterEvents.301
+					}
+				}
+			}
+			else = {
+				if = {
+					limit = {
+						NOT = {
+							has_country_flag = EDG_BOH_tarot_state_stalemate_flag
+						}
+					}
+					EDG_BOH_tarot_set_state_effect = {
+						state = stalemate
+					}
+					country_event = {
+						id = EDG_BOHDisasterEvents.301
+					}
+				}
+			}
+			# AI 不会主动执行决议：满足条件后自动开战，并在 .517 决战后自动推进终局战役（.520/.521 或 .522/.523）避免永久卡死在灾难内
+			if = {
+				limit = {
+					ai = yes
+					NOT = {
+						has_country_flag = EDG_BOH_tarot_war_started_flag
+					}
+					NOT = {
+						has_country_flag = EDG_BOH_tarot_resolved_flag
+					}
+					EDG_BOH_tarot_ready_for_war_trigger = yes
+				}
+				set_country_flag = EDG_BOH_tarot_war_started_flag
+				country_event = {
+					id = EDG_BOHDisasterEvents.500
+				}
+			}
+			else_if = {
+				limit = {
+					ai = yes
+					NOT = {
+						has_country_flag = EDG_BOH_tarot_resolved_flag
+					}
+					has_country_flag = EDG_BOH_tarot_attacker_tabor_flag
+					has_country_flag = EDG_BOH_tarot_520_started_flag
+				}
+				clr_country_flag = EDG_BOH_tarot_520_started_flag
+				country_event = {
+					id = EDG_BOHDisasterEvents.520
+					days = 7
+				}
+			}
+			else_if = {
+				limit = {
+					ai = yes
+					NOT = {
+						has_country_flag = EDG_BOH_tarot_resolved_flag
+					}
+					has_country_flag = EDG_BOH_tarot_attacker_tabor_flag
+					has_country_flag = EDG_BOH_tarot_vysehrad_taken_flag
+				}
+				clr_country_flag = EDG_BOH_tarot_vysehrad_taken_flag
+				country_event = {
+					id = EDG_BOHDisasterEvents.521
+					days = 7
+				}
+			}
+			else_if = {
+				limit = {
+					ai = yes
+					NOT = {
+						has_country_flag = EDG_BOH_tarot_resolved_flag
+					}
+					has_country_flag = EDG_BOH_tarot_attacker_grail_flag
+					has_country_flag = EDG_BOH_tarot_522_started_flag
+				}
+				clr_country_flag = EDG_BOH_tarot_522_started_flag
+				country_event = {
+					id = EDG_BOHDisasterEvents.522
+					days = 7
+				}
+			}
+			else_if = {
+				limit = {
+					ai = yes
+					NOT = {
+						has_country_flag = EDG_BOH_tarot_resolved_flag
+					}
+					has_country_flag = EDG_BOH_tarot_attacker_grail_flag
+					has_country_flag = EDG_BOH_tarot_luznice_breached_flag
+				}
+				clr_country_flag = EDG_BOH_tarot_luznice_breached_flag
+				country_event = {
+					id = EDG_BOHDisasterEvents.523
+					days = 7
+				}
+			}
+		}
+	}
+	option = {
+		name = EDG_BOHDisasterEvents.300.aa
+	}
+}
+
+# 局势变化提示：三个并列的 desc，按当前局势显示
+country_event = {
+	id = EDG_BOHDisasterEvents.301
+	is_triggered_only = yes
+	title = EDG_BOHDisasterEvents.301.name
+	desc = {
+		desc = EDG_BOHDisasterEvents.301.desc.grail
+		trigger = {
+			has_country_flag = EDG_BOH_tarot_state_grail_flag
+		}
+	}
+	desc = {
+		desc = EDG_BOHDisasterEvents.301.desc.tabor
+		trigger = {
+			has_country_flag = EDG_BOH_tarot_state_tabor_flag
+		}
+	}
+	desc = {
+		desc = EDG_BOHDisasterEvents.301.desc.stalemate
+		trigger = {
+			has_country_flag = EDG_BOH_tarot_state_stalemate_flag
+		}
+	}
+	picture = CIVIL_WAR_eventPicture
+
+	option = {
+		name = EDG_BOHDisasterEvents.301.aa
+		if = {
+			limit = { has_country_flag = EDG_BOH_tarot_state_grail_flag }
+			EDG_BOH_tarot_resource_effect = {
+				supply = 15
+				morale = 5
+			}
+			custom_tooltip = EDG_SPACE_TT
+			add_years_of_income = 0.35
+			add_estate_loyalty = { estate = estate_church loyalty = 10 }
+			add_estate_loyalty = { estate = estate_burghers loyalty = 5 }
+			add_government_power = {
+				mechanic_type = EDG_BOH_develpment_storage_tax_mechanic
+				power_type = EDG_BOH_develpment_storage_tax
+				value = 10
+			}
+		}
+		else_if = {
+			limit = { has_country_flag = EDG_BOH_tarot_state_tabor_flag }
+			EDG_BOH_tarot_resource_effect = {
+				morale = 15
+				manpower = 10
+			}
+			custom_tooltip = EDG_SPACE_TT
+			add_yearly_manpower = 0.35
+			add_church_power = 35
+			add_government_power = {
+				mechanic_type = EDG_BOH_develpment_storage_manpower_mechanic
+				power_type = EDG_BOH_develpment_storage_manpower
+				value = 10
+			}
+		}
+		else = {
+			add_war_exhaustion = 1
+			add_prestige = -5
+			add_army_tradition = 5
+		}
+	}
+
+}
+country_event = {
+	id = EDG_BOHDisasterEvents.302
+	is_triggered_only = yes
+	title = EDG_BOHDisasterEvents.302.name
+	desc = EDG_BOHDisasterEvents.302.desc
+	picture = RELIGION_eventPicture
+
+	trigger = {
+		EDG_BOH_tarot_disaster_active_trigger = yes
+	}
+
+	option = {
+		name = EDG_BOHDisasterEvents.302.aa
+		trigger = {
+			has_country_flag = EDG_BOH_tarot_support_grail_flag
+		}
+		EDG_BOH_tarot_influence_effect = {
+			grail = 6
+			tabor = -4
+		}
+		EDG_BOH_tarot_resource_effect = {
+			morale = 5
+			supply = 10
+		}
+		custom_tooltip = EDG_SPACE_TT
+		add_prestige = 10
+		add_years_of_income = 0.25
+		add_estate_loyalty = { estate = estate_church loyalty = 10 }
+		add_estate_loyalty = { estate = estate_burghers loyalty = 5 }
+		add_disaster_modifier = {
+			name = EDG_BOH_tarot_gilded_chalice
+			duration = 730
+			disaster = EDG_BOH_inversion_of_tarot
+		}
+	}
+	option = {
+		name = EDG_BOHDisasterEvents.302.bb
+		trigger = {
+			has_country_flag = EDG_BOH_tarot_support_tabor_flag
+		}
+		EDG_BOH_tarot_influence_effect = {
+			grail = -4
+			tabor = 6
+		}
+		EDG_BOH_tarot_resource_effect = {
+			morale = 10
+			manpower = 5
+		}
+		custom_tooltip = EDG_SPACE_TT
+		add_church_power = 35
+		add_yearly_manpower = 0.25
+		add_estate_loyalty = { estate = estate_church loyalty = -10 }
+		add_disaster_modifier = {
+			name = EDG_BOH_tarot_clay_chalice
+			duration = 730
+			disaster = EDG_BOH_inversion_of_tarot
+		}
+	}
+	option = {
+		name = EDG_BOHDisasterEvents.302.cc
+		EDG_BOH_tarot_influence_effect = {
+			grail = -3
+			tabor = -3
+		}
+		custom_tooltip = EDG_SPACE_TT
+		add_adm_power = 40
+		add_war_exhaustion = -1
+		add_disaster_modifier = {
+			name = EDG_BOH_tarot_chalice_compromise
+			duration = 730
+			disaster = EDG_BOH_inversion_of_tarot
+		}
+	}
+}
+
+country_event = {
+	id = EDG_BOHDisasterEvents.303
+	is_triggered_only = yes
+	title = EDG_BOHDisasterEvents.303.name
+	desc = EDG_BOHDisasterEvents.303.desc
+	picture = PRAYING_eventPicture
+
+	trigger = {
+		EDG_BOH_tarot_disaster_active_trigger = yes
+	}
+
+	option = {
+		name = EDG_BOHDisasterEvents.303.aa
+		trigger = {
+			has_country_flag = EDG_BOH_tarot_support_grail_flag
+		}
+		EDG_BOH_tarot_influence_effect = {
+			grail = 8
+			tabor = -5
+		}
+		EDG_BOH_tarot_resource_effect = {
+			morale = 5
+			supply = 5
+		}
+		custom_tooltip = EDG_SPACE_TT
+		add_adm_power = 35
+		add_estate_loyalty = { estate = estate_church loyalty = 10 }
+		add_estate_loyalty = { estate = estate_burghers loyalty = 5 }
+		add_disaster_modifier = {
+			name = EDG_BOH_tarot_strict_pulpit
+			duration = 730
+			disaster = EDG_BOH_inversion_of_tarot
+		}
+	}
+	option = {
+		name = EDG_BOHDisasterEvents.303.bb
+		trigger = {
+			has_country_flag = EDG_BOH_tarot_support_tabor_flag
+		}
+		EDG_BOH_tarot_influence_effect = {
+			grail = -5
+			tabor = 8
+		}
+		EDG_BOH_tarot_resource_effect = {
+			morale = 10
+			manpower = 5
+		}
+		custom_tooltip = EDG_SPACE_TT
+		add_church_power = 35
+		add_dip_power = 25
+		add_estate_loyalty = { estate = estate_church loyalty = -10 }
+		add_disaster_modifier = {
+			name = EDG_BOH_tarot_open_preaching
+			duration = 730
+			disaster = EDG_BOH_inversion_of_tarot
+		}
+	}
+	option = {
+		name = EDG_BOHDisasterEvents.303.cc
+		EDG_BOH_tarot_influence_effect = {
+			grail = 3
+			tabor = 3
+		}
+		EDG_BOH_tarot_resource_effect = {
+			morale = 5
+		}
+		custom_tooltip = EDG_SPACE_TT
+		add_adm_power = 25
+		add_dip_power = 25
+		add_disaster_modifier = {
+			name = EDG_BOH_tarot_licensed_preachers
+			duration = 730
+			disaster = EDG_BOH_inversion_of_tarot
+		}
+	}
+}
+
+country_event = {
+	id = EDG_BOHDisasterEvents.304
+	is_triggered_only = yes
+	title = EDG_BOHDisasterEvents.304.name
+	desc = EDG_BOHDisasterEvents.304.desc
+	picture = VILLAGE_RAIDED_eventPicture
+
+	trigger = {
+		EDG_BOH_tarot_disaster_active_trigger = yes
+	}
+
+	option = {
+		name = EDG_BOHDisasterEvents.304.aa
+		trigger = {
+			has_country_flag = EDG_BOH_tarot_support_grail_flag
+		}
+		EDG_BOH_tarot_influence_effect = {
+			grail = 8
+			tabor = -5
+		}
+		EDG_BOH_tarot_resource_effect = {
+			supply = 15
+		}
+		custom_tooltip = EDG_SPACE_TT
+		add_years_of_income = 0.25
+		add_government_power = {
+			mechanic_type = EDG_BOH_develpment_storage_tax_mechanic
+			power_type = EDG_BOH_develpment_storage_tax
+			value = 10
+		}
+		add_disaster_modifier = {
+			name = EDG_BOH_tarot_grain_requisition
+			duration = 730
+			disaster = EDG_BOH_inversion_of_tarot
+		}
+	}
+	option = {
+		name = EDG_BOHDisasterEvents.304.bb
+		trigger = {
+			has_country_flag = EDG_BOH_tarot_support_tabor_flag
+		}
+		EDG_BOH_tarot_influence_effect = {
+			grail = -5
+			tabor = 8
+		}
+		EDG_BOH_tarot_resource_effect = {
+			manpower = 10
+			supply = 5
+		}
+		custom_tooltip = EDG_SPACE_TT
+		add_yearly_manpower = 0.25
+		add_army_tradition = 5
+		add_disaster_modifier = {
+			name = EDG_BOH_tarot_rural_supply_net
+			duration = 730
+			disaster = EDG_BOH_inversion_of_tarot
+		}
+	}
+	option = {
+		name = EDG_BOHDisasterEvents.304.cc
+		EDG_BOH_tarot_influence_effect = {
+			grail = 3
+			tabor = 3
+		}
+		EDG_BOH_tarot_resource_effect = {
+			supply = 10
+		}
+		custom_tooltip = EDG_SPACE_TT
+		add_years_of_income = -0.15
+		add_war_exhaustion = -1.5
+		add_disaster_modifier = {
+			name = EDG_BOH_tarot_fair_grain_purchase
+			duration = 730
+			disaster = EDG_BOH_inversion_of_tarot
+		}
+	}
+}
+
+country_event = {
+	id = EDG_BOHDisasterEvents.305
+	is_triggered_only = yes
+	title = EDG_BOHDisasterEvents.305.name
+	desc = EDG_BOHDisasterEvents.305.desc
+	picture = CHURCH_ESTATE_UPSET_eventPicture
+
+	trigger = {
+		EDG_BOH_tarot_disaster_active_trigger = yes
+	}
+
+	option = {
+		name = EDG_BOHDisasterEvents.305.aa
+		trigger = {
+			has_country_flag = EDG_BOH_tarot_support_grail_flag
+		}
+		EDG_BOH_tarot_influence_effect = {
+			grail = 6
+			tabor = -4
+		}
+		EDG_BOH_tarot_resource_effect = {
+			supply = 10
+			manpower = 5
+		}
+		custom_tooltip = EDG_SPACE_TT
+		add_years_of_income = -0.25
+		add_mil_power = 30
+		add_government_power = {
+			mechanic_type = EDG_BOH_develpment_storage_manpower_mechanic
+			power_type = EDG_BOH_develpment_storage_manpower
+			value = 10
+		}
+		add_disaster_modifier = {
+			name = EDG_BOH_tarot_monastery_armories
+			duration = 730
+			disaster = EDG_BOH_inversion_of_tarot
+		}
+	}
+	option = {
+		name = EDG_BOHDisasterEvents.305.bb
+		trigger = {
+			has_country_flag = EDG_BOH_tarot_support_tabor_flag
+		}
+		EDG_BOH_tarot_influence_effect = {
+			grail = -4
+			tabor = 6
+		}
+		EDG_BOH_tarot_resource_effect = {
+			morale = 10
+			manpower = 10
+		}
+		custom_tooltip = EDG_SPACE_TT
+		add_yearly_manpower = 0.30
+		add_estate_loyalty = { estate = estate_church loyalty = -10 }
+		add_disaster_modifier = {
+			name = EDG_BOH_tarot_distributed_arms
+			duration = 730
+			disaster = EDG_BOH_inversion_of_tarot
+		}
+	}
+	option = {
+		name = EDG_BOHDisasterEvents.305.cc
+		EDG_BOH_tarot_influence_effect = {
+			grail = 3
+			tabor = 3
+		}
+		EDG_BOH_tarot_resource_effect = {
+			supply = 5
+			morale = 5
+		}
+		custom_tooltip = EDG_SPACE_TT
+		add_army_tradition = 8
+		add_estate_loyalty = { estate = estate_church loyalty = -5 }
+		add_disaster_modifier = {
+			name = EDG_BOH_tarot_crown_arsenal
+			duration = 730
+			disaster = EDG_BOH_inversion_of_tarot
+		}
+	}
+}
+
+country_event = {
+	id = EDG_BOHDisasterEvents.306
+	is_triggered_only = yes
+	title = EDG_BOHDisasterEvents.306.name
+	desc = EDG_BOHDisasterEvents.306.desc
+	picture = PEASANTS_BARTERING_eventPicture
+
+	trigger = {
+		EDG_BOH_tarot_disaster_active_trigger = yes
+	}
+
+	option = {
+		name = EDG_BOHDisasterEvents.306.aa
+		trigger = {
+			has_country_flag = EDG_BOH_tarot_support_grail_flag
+		}
+		EDG_BOH_tarot_influence_effect = {
+			grail = 8
+			tabor = -5
+		}
+		EDG_BOH_tarot_resource_effect = {
+			supply = 15
+		}
+		custom_tooltip = EDG_SPACE_TT
+		add_years_of_income = 0.40
+		add_government_power = {
+			mechanic_type = EDG_BOH_develpment_storage_production_mechanic
+			power_type = EDG_BOH_develpment_storage_production
+			value = 10
+		}
+		add_disaster_modifier = {
+			name = EDG_BOH_tarot_forced_mining
+			duration = 730
+			disaster = EDG_BOH_inversion_of_tarot
+		}
+	}
+	option = {
+		name = EDG_BOHDisasterEvents.306.bb
+		trigger = {
+			has_country_flag = EDG_BOH_tarot_support_tabor_flag
+		}
+		EDG_BOH_tarot_influence_effect = {
+			grail = -4
+			tabor = 6
+		}
+		EDG_BOH_tarot_resource_effect = {
+			morale = 10
+			manpower = 10
+		}
+		custom_tooltip = EDG_SPACE_TT
+		add_yearly_manpower = 0.25
+		add_dip_power = 30
+		add_government_power = {
+			mechanic_type = EDG_BOH_develpment_storage_manpower_mechanic
+			power_type = EDG_BOH_develpment_storage_manpower
+			value = 10
+		}
+		add_disaster_modifier = {
+			name = EDG_BOH_tarot_miners_charter
+			duration = 730
+			disaster = EDG_BOH_inversion_of_tarot
+		}
+	}
+	option = {
+		name = EDG_BOHDisasterEvents.306.cc
+		EDG_BOH_tarot_influence_effect = {
+			grail = 3
+			tabor = 3
+		}
+		EDG_BOH_tarot_resource_effect = {
+			supply = 5
+			morale = 5
+		}
+		custom_tooltip = EDG_SPACE_TT
+		add_years_of_income = -0.15
+		add_war_exhaustion = -1.5
+		add_government_power = {
+			mechanic_type = EDG_BOH_develpment_storage_production_mechanic
+			power_type = EDG_BOH_develpment_storage_production
+			value = 10
+		}
+		add_disaster_modifier = {
+			name = EDG_BOH_tarot_miners_relief
+			duration = 730
+			disaster = EDG_BOH_inversion_of_tarot
+		}
+	}
+}
+
+country_event = {
+	id = EDG_BOHDisasterEvents.307
+	is_triggered_only = yes
+	title = EDG_BOHDisasterEvents.307.name
+	desc = EDG_BOHDisasterEvents.307.desc
+	picture = NOBLE_ESTATE_eventPicture
+
+	trigger = {
+		EDG_BOH_tarot_disaster_active_trigger = yes
+	}
+
+	option = {
+		name = EDG_BOHDisasterEvents.307.aa
+		trigger = {
+			has_country_flag = EDG_BOH_tarot_support_grail_flag
+		}
+		EDG_BOH_tarot_influence_effect = {
+			grail = 6
+			tabor = -4
+		}
+		EDG_BOH_tarot_resource_effect = {
+			supply = 10
+			morale = 5
+		}
+		custom_tooltip = EDG_SPACE_TT
+		add_dip_power = 35
+		add_years_of_income = 0.25
+		add_estate_loyalty = { estate = estate_nobles loyalty = 10 }
+		add_disaster_modifier = {
+			name = EDG_BOH_tarot_noble_envoys
+			duration = 730
+			disaster = EDG_BOH_inversion_of_tarot
+		}
+	}
+	option = {
+		name = EDG_BOHDisasterEvents.307.bb
+		trigger = {
+			has_country_flag = EDG_BOH_tarot_support_tabor_flag
+		}
+		EDG_BOH_tarot_influence_effect = {
+			grail = -5
+			tabor = 8
+		}
+		EDG_BOH_tarot_resource_effect = {
+			morale = 10
+			manpower = 5
+		}
+		custom_tooltip = EDG_SPACE_TT
+		add_church_power = 35
+		add_years_of_income = 0.20
+		add_estate_loyalty = { estate = estate_nobles loyalty = -15 }
+		add_disaster_modifier = {
+			name = EDG_BOH_tarot_anti_rome_fervor
+			duration = 730
+			disaster = EDG_BOH_inversion_of_tarot
+		}
+	}
+	option = {
+		name = EDG_BOHDisasterEvents.307.cc
+		EDG_BOH_tarot_influence_effect = {
+			grail = 3
+			tabor = -3
+		}
+		EDG_BOH_tarot_resource_effect = {
+			supply = 10
+		}
+		custom_tooltip = EDG_SPACE_TT
+		add_years_of_income = 0.45
+		add_dip_power = 25
+		add_estate_loyalty = { estate = estate_nobles loyalty = -5 }
+		add_disaster_modifier = {
+			name = EDG_BOH_tarot_noble_hush_money
+			duration = 730
+			disaster = EDG_BOH_inversion_of_tarot
+		}
+	}
+}
+
+country_event = {
+	id = EDG_BOHDisasterEvents.308
+	is_triggered_only = yes
+	title = EDG_BOHDisasterEvents.308.name
+	desc = EDG_BOHDisasterEvents.308.desc
+	picture = CULTURE_eventPicture
+
+	trigger = {
+		EDG_BOH_tarot_disaster_active_trigger = yes
+	}
+
+	option = {
+		name = EDG_BOHDisasterEvents.308.aa
+		trigger = {
+			has_country_flag = EDG_BOH_tarot_support_grail_flag
+		}
+		EDG_BOH_tarot_influence_effect = {
+			grail = 8
+			tabor = -5
+		}
+		EDG_BOH_tarot_resource_effect = {
+			morale = 5
+			supply = 5
+		}
+		custom_tooltip = EDG_SPACE_TT
+		add_adm_power = 30
+		add_estate_loyalty = { estate = estate_church loyalty = 10 }
+		add_disaster_modifier = {
+			name = EDG_BOH_tarot_latin_orthodoxy
+			duration = 730
+			disaster = EDG_BOH_inversion_of_tarot
+		}
+	}
+	option = {
+		name = EDG_BOHDisasterEvents.308.bb
+		trigger = {
+			has_country_flag = EDG_BOH_tarot_support_tabor_flag
+		}
+		EDG_BOH_tarot_influence_effect = {
+			grail = -4
+			tabor = 6
+		}
+		EDG_BOH_tarot_resource_effect = {
+			morale = 10
+			manpower = 5
+		}
+		custom_tooltip = EDG_SPACE_TT
+		add_church_power = 35
+		add_adm_power = 25
+		change_innovativeness = 1
+		add_disaster_modifier = {
+			name = EDG_BOH_tarot_czech_scripture_circles
+			duration = 730
+			disaster = EDG_BOH_inversion_of_tarot
+		}
+	}
+	option = {
+		name = EDG_BOHDisasterEvents.308.cc
+		EDG_BOH_tarot_influence_effect = {
+			grail = 3
+			tabor = 3
+		}
+		EDG_BOH_tarot_resource_effect = {
+			morale = 5
+		}
+		custom_tooltip = EDG_SPACE_TT
+		add_adm_power = 30
+		add_dip_power = 20
+		add_estate_loyalty = { estate = estate_church loyalty = 5 }
+		add_disaster_modifier = {
+			name = EDG_BOH_tarot_regulated_study_circles
+			duration = 730
+			disaster = EDG_BOH_inversion_of_tarot
+		}
+	}
+}
+
+country_event = {
+	id = EDG_BOHDisasterEvents.309
+	is_triggered_only = yes
+	title = EDG_BOHDisasterEvents.309.name
+	desc = EDG_BOHDisasterEvents.309.desc
+	picture = RELIGION_eventPicture
+
+	trigger = {
+		EDG_BOH_tarot_disaster_active_trigger = yes
+	}
+
+	option = {
+		name = EDG_BOHDisasterEvents.309.aa
+		trigger = {
+			has_country_flag = EDG_BOH_tarot_support_grail_flag
+		}
+		EDG_BOH_tarot_influence_effect = {
+			grail = 8
+			tabor = -5
+		}
+		EDG_BOH_tarot_resource_effect = {
+			morale = 5
+			supply = 10
+		}
+		custom_tooltip = EDG_SPACE_TT
+		add_prestige = 10
+		add_adm_power = 25
+		add_estate_loyalty = { estate = estate_church loyalty = 10 }
+		add_disaster_modifier = {
+			name = EDG_BOH_tarot_parish_authority
+			duration = 730
+			disaster = EDG_BOH_inversion_of_tarot
+		}
+	}
+	option = {
+		name = EDG_BOHDisasterEvents.309.bb
+		trigger = {
+			has_country_flag = EDG_BOH_tarot_support_tabor_flag
+		}
+		EDG_BOH_tarot_influence_effect = {
+			grail = -5
+			tabor = 8
+		}
+		EDG_BOH_tarot_resource_effect = {
+			morale = 10
+			manpower = 5
+		}
+		custom_tooltip = EDG_SPACE_TT
+		add_church_power = 40
+		add_yearly_manpower = 0.25
+		add_estate_loyalty = { estate = estate_church loyalty = -10 }
+		add_disaster_modifier = {
+			name = EDG_BOH_tarot_fellowship_communion
+			duration = 730
+			disaster = EDG_BOH_inversion_of_tarot
+		}
+	}
+	option = {
+		name = EDG_BOHDisasterEvents.309.cc
+		EDG_BOH_tarot_influence_effect = {
+			grail = -3
+			tabor = -3
+		}
+		EDG_BOH_tarot_resource_effect = {
+			supply = 5
+		}
+		custom_tooltip = EDG_SPACE_TT
+		add_dip_power = 35
+		add_war_exhaustion = -1
+		add_disaster_modifier = {
+			name = EDG_BOH_tarot_shared_sabbath
+			duration = 730
+			disaster = EDG_BOH_inversion_of_tarot
+		}
+	}
+}
+
+country_event = {
+	id = EDG_BOHDisasterEvents.310
+	is_triggered_only = yes
+	title = EDG_BOHDisasterEvents.310.name
+	desc = EDG_BOHDisasterEvents.310.desc
+	picture = TRADEGOODS_eventPicture
+
+	trigger = {
+		EDG_BOH_tarot_disaster_active_trigger = yes
+	}
+
+	option = {
+		name = EDG_BOHDisasterEvents.310.aa
+		trigger = {
+			has_country_flag = EDG_BOH_tarot_support_grail_flag
+		}
+		EDG_BOH_tarot_influence_effect = {
+			grail = 6
+			tabor = -4
+		}
+		EDG_BOH_tarot_resource_effect = {
+			supply = 10
+			morale = 5
+		}
+		custom_tooltip = EDG_SPACE_TT
+		add_years_of_income = 0.30
+		add_prestige = 10
+		add_estate_loyalty = { estate = estate_church loyalty = 10 }
+		add_government_power = {
+			mechanic_type = EDG_BOH_develpment_storage_production_mechanic
+			power_type = EDG_BOH_develpment_storage_production
+			value = 10
+		}
+		add_disaster_modifier = {
+			name = EDG_BOH_tarot_sacred_glassware
+			duration = 730
+			disaster = EDG_BOH_inversion_of_tarot
+		}
+	}
+	option = {
+		name = EDG_BOHDisasterEvents.310.bb
+		trigger = {
+			has_country_flag = EDG_BOH_tarot_support_tabor_flag
+		}
+		EDG_BOH_tarot_influence_effect = {
+			grail = -4
+			tabor = 6
+		}
+		EDG_BOH_tarot_resource_effect = {
+			supply = 5
+			manpower = 10
+		}
+		custom_tooltip = EDG_SPACE_TT
+		add_dip_power = 35
+		add_government_power = {
+			mechanic_type = EDG_BOH_develpment_storage_production_mechanic
+			power_type = EDG_BOH_develpment_storage_production
+			value = 15
+		}
+		add_disaster_modifier = {
+			name = EDG_BOH_tarot_civic_glassware
+			duration = 730
+			disaster = EDG_BOH_inversion_of_tarot
+		}
+	}
+	option = {
+		name = EDG_BOHDisasterEvents.310.cc
+		EDG_BOH_tarot_influence_effect = {
+			grail = 3
+			tabor = 3
+		}
+		EDG_BOH_tarot_resource_effect = {
+			supply = 10
+		}
+		custom_tooltip = EDG_SPACE_TT
+		add_years_of_income = 0.40
+		add_dip_power = 25
+		add_estate_loyalty = { estate = estate_burghers loyalty = 10 }
+		add_government_power = {
+			mechanic_type = EDG_BOH_develpment_storage_production_mechanic
+			power_type = EDG_BOH_develpment_storage_production
+			value = 10
+		}
+		add_disaster_modifier = {
+			name = EDG_BOH_tarot_booming_kilns
+			duration = 730
+			disaster = EDG_BOH_inversion_of_tarot
+		}
+	}
+}
+
+country_event = {
+	id = EDG_BOHDisasterEvents.311
+	is_triggered_only = yes
+	title = EDG_BOHDisasterEvents.311.name
+	desc = EDG_BOHDisasterEvents.311.desc
+	picture = UNIVERSITY_eventPicture
+
+	trigger = {
+		EDG_BOH_tarot_disaster_active_trigger = yes
+	}
+
+	option = {
+		name = EDG_BOHDisasterEvents.311.aa
+		trigger = {
+			has_country_flag = EDG_BOH_tarot_support_grail_flag
+		}
+		EDG_BOH_tarot_influence_effect = {
+			grail = 8
+			tabor = -5
+		}
+		EDG_BOH_tarot_resource_effect = {
+			morale = 5
+			supply = 5
+		}
+		custom_tooltip = EDG_SPACE_TT
+		add_prestige = 10
+		add_estate_loyalty = { estate = estate_church loyalty = 10 }
+		add_dip_power = -25
+		add_disaster_modifier = {
+			name = EDG_BOH_tarot_uni_old_order
+			duration = 730
+			disaster = EDG_BOH_inversion_of_tarot
+		}
+	}
+	option = {
+		name = EDG_BOHDisasterEvents.311.bb
+		trigger = {
+			has_country_flag = EDG_BOH_tarot_support_tabor_flag
+		}
+		EDG_BOH_tarot_influence_effect = {
+			grail = -5
+			tabor = 8
+		}
+		EDG_BOH_tarot_resource_effect = {
+			morale = 10
+			manpower = 5
+		}
+		custom_tooltip = EDG_SPACE_TT
+		add_church_power = 25
+		add_prestige = -10
+		add_disaster_modifier = {
+			name = EDG_BOH_tarot_uni_czech_takeover
+			duration = 730
+			disaster = EDG_BOH_inversion_of_tarot
+		}
+	}
+	option = {
+		name = EDG_BOHDisasterEvents.311.cc
+		EDG_BOH_tarot_influence_effect = {
+			grail = 3
+			tabor = 3
+		}
+		EDG_BOH_tarot_resource_effect = {
+			morale = 5
+		}
+		custom_tooltip = EDG_SPACE_TT
+		add_years_of_income = -0.15
+		add_war_exhaustion = -1
+		change_innovativeness = 1
+		add_disaster_modifier = {
+			name = EDG_BOH_tarot_uni_dual_chairs
+			duration = 730
+			disaster = EDG_BOH_inversion_of_tarot
+		}
+	}
+}
+
+country_event = {
+	id = EDG_BOHDisasterEvents.312
+	is_triggered_only = yes
+	title = EDG_BOHDisasterEvents.312.name
+	desc = EDG_BOHDisasterEvents.312.desc
+	picture = ECONOMY_eventPicture
+
+	trigger = {
+		EDG_BOH_tarot_disaster_active_trigger = yes
+	}
+
+	option = {
+		name = EDG_BOHDisasterEvents.312.aa
+		trigger = {
+			has_country_flag = EDG_BOH_tarot_support_grail_flag
+		}
+		EDG_BOH_tarot_influence_effect = {
+			grail = 6
+			tabor = -4
+		}
+		EDG_BOH_tarot_resource_effect = {
+			supply = 15
+		}
+		custom_tooltip = EDG_SPACE_TT
+		add_years_of_income = 0.45
+		add_inflation = 1.5
+		add_corruption = 0.5
+		add_disaster_modifier = {
+			name = EDG_BOH_tarot_debased_groschen
+			duration = 730
+			disaster = EDG_BOH_inversion_of_tarot
+		}
+	}
+	option = {
+		name = EDG_BOHDisasterEvents.312.bb
+		trigger = {
+			has_country_flag = EDG_BOH_tarot_support_tabor_flag
+		}
+		EDG_BOH_tarot_influence_effect = {
+			grail = -4
+			tabor = 6
+		}
+		EDG_BOH_tarot_resource_effect = {
+			morale = 10
+			supply = -5
+		}
+		custom_tooltip = EDG_SPACE_TT
+		add_years_of_income = -0.30
+		add_inflation = -0.5
+		add_disaster_modifier = {
+			name = EDG_BOH_tarot_sound_coinage
+			duration = 730
+			disaster = EDG_BOH_inversion_of_tarot
+		}
+	}
+	option = {
+		name = EDG_BOHDisasterEvents.312.cc
+		EDG_BOH_tarot_influence_effect = {
+			grail = 3
+			tabor = 3
+		}
+		EDG_BOH_tarot_resource_effect = {
+			supply = 5
+		}
+		custom_tooltip = EDG_SPACE_TT
+		add_dip_power = -15
+		add_years_of_income = 0.25
+		add_war_exhaustion = -1
+		add_inflation = 0.5
+		add_disaster_modifier = {
+			name = EDG_BOH_tarot_wartime_script
+			duration = 730
+			disaster = EDG_BOH_inversion_of_tarot
+		}
+	}
+}
+
+country_event = {
+	id = EDG_BOHDisasterEvents.313
+	is_triggered_only = yes
+	title = EDG_BOHDisasterEvents.313.name
+	desc = EDG_BOHDisasterEvents.313.desc
+	picture = PRAYING_eventPicture
+
+	trigger = {
+		EDG_BOH_tarot_disaster_active_trigger = yes
+	}
+
+	option = {
+		name = EDG_BOHDisasterEvents.313.aa
+		trigger = {
+			has_country_flag = EDG_BOH_tarot_support_grail_flag
+		}
+		EDG_BOH_tarot_influence_effect = {
+			grail = 6
+			tabor = -4
+		}
+		EDG_BOH_tarot_resource_effect = {
+			morale = 5
+			supply = 5
+		}
+		custom_tooltip = EDG_SPACE_TT
+		add_estate_loyalty = { estate = estate_church loyalty = 10 }
+		add_church_power = -15
+		add_disaster_modifier = {
+			name = EDG_BOH_tarot_censored_hymnal
+			duration = 730
+			disaster = EDG_BOH_inversion_of_tarot
+		}
+	}
+	option = {
+		name = EDG_BOHDisasterEvents.313.bb
+		trigger = {
+			has_country_flag = EDG_BOH_tarot_support_tabor_flag
+		}
+		EDG_BOH_tarot_influence_effect = {
+			grail = -4
+			tabor = 6
+		}
+		EDG_BOH_tarot_resource_effect = {
+			morale = 10
+			manpower = 5
+		}
+		custom_tooltip = EDG_SPACE_TT
+		add_church_power = 25
+		add_estate_loyalty = { estate = estate_church loyalty = -10 }
+		add_disaster_modifier = {
+			name = EDG_BOH_tarot_militant_hymns
+			duration = 730
+			disaster = EDG_BOH_inversion_of_tarot
+		}
+	}
+	option = {
+		name = EDG_BOHDisasterEvents.313.cc
+		EDG_BOH_tarot_influence_effect = {
+			grail = 3
+			tabor = 3
+		}
+		EDG_BOH_tarot_resource_effect = {
+			morale = 5
+		}
+		custom_tooltip = EDG_SPACE_TT
+		add_years_of_income = -0.10
+		add_prestige = 5
+		add_war_exhaustion = -1.5
+		add_disaster_modifier = {
+			name = EDG_BOH_tarot_dual_hymnals
+			duration = 730
+			disaster = EDG_BOH_inversion_of_tarot
+		}
+	}
+}
+
+country_event = {
+	id = EDG_BOHDisasterEvents.314
+	is_triggered_only = yes
+	title = EDG_BOHDisasterEvents.314.name
+	desc = EDG_BOHDisasterEvents.314.desc
+	picture = PEASANTS_BARTERING_eventPicture
+
+	trigger = {
+		EDG_BOH_tarot_disaster_active_trigger = yes
+	}
+
+	option = {
+		name = EDG_BOHDisasterEvents.314.aa
+		trigger = {
+			has_country_flag = EDG_BOH_tarot_support_grail_flag
+		}
+		EDG_BOH_tarot_influence_effect = {
+			grail = 8
+			tabor = -5
+		}
+		EDG_BOH_tarot_resource_effect = {
+			supply = 10
+		}
+		custom_tooltip = EDG_SPACE_TT
+		add_years_of_income = 0.25
+		add_estate_loyalty = { estate = estate_burghers loyalty = 10 }
+		add_disaster_modifier = {
+			name = EDG_BOH_tarot_guild_monopoly
+			duration = 730
+			disaster = EDG_BOH_inversion_of_tarot
+		}
+	}
+	option = {
+		name = EDG_BOHDisasterEvents.314.bb
+		trigger = {
+			has_country_flag = EDG_BOH_tarot_support_tabor_flag
+		}
+		EDG_BOH_tarot_influence_effect = {
+			grail = -5
+			tabor = 8
+		}
+		EDG_BOH_tarot_resource_effect = {
+			morale = 5
+			manpower = 10
+		}
+		custom_tooltip = EDG_SPACE_TT
+		add_estate_loyalty = { estate = estate_burghers loyalty = -15 }
+		add_government_power = {
+			mechanic_type = EDG_BOH_develpment_storage_production_mechanic
+			power_type = EDG_BOH_develpment_storage_production
+			value = 10
+		}
+		add_disaster_modifier = {
+			name = EDG_BOH_tarot_rural_brewing
+			duration = 730
+			disaster = EDG_BOH_inversion_of_tarot
+		}
+	}
+	option = {
+		name = EDG_BOHDisasterEvents.314.cc
+		EDG_BOH_tarot_influence_effect = {
+			grail = -3
+			tabor = -3
+		}
+		EDG_BOH_tarot_resource_effect = {
+			supply = 5
+			morale = -5
+		}
+		custom_tooltip = EDG_SPACE_TT
+		add_years_of_income = 0.35
+		add_disaster_modifier = {
+			name = EDG_BOH_tarot_wartime_ale_tax
+			duration = 730
+			disaster = EDG_BOH_inversion_of_tarot
+		}
+	}
+}
+
+country_event = {
+	id = EDG_BOHDisasterEvents.315
+	is_triggered_only = yes
+	title = EDG_BOHDisasterEvents.315.name
+	desc = EDG_BOHDisasterEvents.315.desc
+	picture = NOBLE_ESTATE_DEMANDS_eventPicture
+
+	trigger = {
+		EDG_BOH_tarot_disaster_active_trigger = yes
+	}
+
+	option = {
+		name = EDG_BOHDisasterEvents.315.aa
+		trigger = {
+			has_country_flag = EDG_BOH_tarot_support_tabor_flag
+		}
+		EDG_BOH_tarot_influence_effect = {
+			grail = -5
+			tabor = 8
+		}
+		EDG_BOH_tarot_resource_effect = {
+			morale = 5
+			manpower = 10
+		}
+		custom_tooltip = EDG_SPACE_TT
+		add_yearly_manpower = 0.25
+		add_estate_loyalty = { estate = estate_nobles loyalty = -15 }
+		add_estate_loyalty = { estate = estate_church loyalty = -10 }
+		add_disaster_modifier = {
+			name = EDG_BOH_tarot_peasant_allotments
+			duration = 730
+			disaster = EDG_BOH_inversion_of_tarot
+		}
+	}
+	option = {
+		name = EDG_BOHDisasterEvents.315.bb
+		trigger = {
+			has_country_flag = EDG_BOH_tarot_support_grail_flag
+		}
+		EDG_BOH_tarot_influence_effect = {
+			grail = 8
+			tabor = -5
+		}
+		EDG_BOH_tarot_resource_effect = {
+			supply = 10
+			morale = 5
+		}
+		custom_tooltip = EDG_SPACE_TT
+		add_years_of_income = 0.30
+		add_estate_loyalty = { estate = estate_nobles loyalty = 15 }
+		change_estate_land_share = { estate = estate_nobles share = 2 }
+		add_disaster_modifier = {
+			name = EDG_BOH_tarot_noble_seizure
+			duration = 730
+			disaster = EDG_BOH_inversion_of_tarot
+		}
+	}
+	option = {
+		name = EDG_BOHDisasterEvents.315.cc
+		EDG_BOH_tarot_influence_effect = {
+			grail = 3
+			tabor = 3
+		}
+		EDG_BOH_tarot_resource_effect = {
+			supply = 5
+		}
+		custom_tooltip = EDG_SPACE_TT
+		add_adm_power = -15
+		add_years_of_income = 0.20
+		add_war_exhaustion = -1
+		add_estate_loyalty = { estate = estate_nobles loyalty = -5 }
+		add_estate_loyalty = { estate = estate_church loyalty = -5 }
+		add_disaster_modifier = {
+			name = EDG_BOH_tarot_crown_custody
+			duration = 730
+			disaster = EDG_BOH_inversion_of_tarot
+		}
+	}
+}
+
+country_event = {
+	id = EDG_BOHDisasterEvents.316
+	is_triggered_only = yes
+	title = EDG_BOHDisasterEvents.316.name
+	desc = EDG_BOHDisasterEvents.316.desc
+	picture = AULIC_COUNCIL_eventPicture
+
+	trigger = {
+		EDG_BOH_tarot_disaster_active_trigger = yes
+	}
+
+	option = {
+		name = EDG_BOHDisasterEvents.316.aa
+		trigger = {
+			has_country_flag = EDG_BOH_tarot_support_grail_flag
+		}
+		EDG_BOH_tarot_influence_effect = {
+			grail = 6
+			tabor = -4
+		}
+		EDG_BOH_tarot_resource_effect = {
+			supply = 10
+			morale = 5
+		}
+		custom_tooltip = EDG_SPACE_TT
+		add_years_of_income = -0.25
+		add_estate_loyalty = { estate = estate_nobles loyalty = 10 }
+		change_estate_land_share = { estate = estate_nobles share = 1 }
+		add_disaster_modifier = {
+			name = EDG_BOH_tarot_moravian_privileges
+			duration = 730
+			disaster = EDG_BOH_inversion_of_tarot
+		}
+	}
+	option = {
+		name = EDG_BOHDisasterEvents.316.bb
+		EDG_BOH_tarot_influence_effect = {
+			grail = -3
+			tabor = 4
+		}
+		custom_tooltip = EDG_SPACE_TT
+		add_prestige = -5
+		add_disaster_modifier = {
+			name = EDG_BOH_tarot_moravian_neutrality
+			duration = 730
+			disaster = EDG_BOH_inversion_of_tarot
+		}
+	}
+	option = {
+		name = EDG_BOHDisasterEvents.316.cc
+		EDG_BOH_tarot_influence_effect = {
+			grail = 4
+			tabor = -3
+		}
+		EDG_BOH_tarot_resource_effect = {
+			morale = -5
+		}
+		custom_tooltip = EDG_SPACE_TT
+		add_estate_loyalty = { estate = estate_nobles loyalty = -15 }
+		add_years_of_income = -0.15
+		add_disaster_modifier = {
+			name = EDG_BOH_tarot_moravian_resentment
+			duration = 730
+			disaster = EDG_BOH_inversion_of_tarot
+		}
+	}
+}
+
+country_event = {
+	id = EDG_BOHDisasterEvents.317
+	is_triggered_only = yes
+	title = EDG_BOHDisasterEvents.317.name
+	desc = EDG_BOHDisasterEvents.317.desc
+	picture = MERCHANTS_TALKING_eventPicture
+
+	trigger = {
+		EDG_BOH_tarot_disaster_active_trigger = yes
+	}
+
+	option = {
+		name = EDG_BOHDisasterEvents.317.aa
+		EDG_BOH_tarot_influence_effect = {
+			grail = 3
+			tabor = 3
+		}
+		EDG_BOH_tarot_resource_effect = {
+			supply = 5
+			morale = -5
+		}
+		custom_tooltip = EDG_SPACE_TT
+		add_years_of_income = 0.30
+		add_mercantilism = -1
+		add_estate_loyalty = { estate = estate_burghers loyalty = -15 }
+		add_disaster_modifier = {
+			name = EDG_BOH_tarot_dual_tolls
+			duration = 730
+			disaster = EDG_BOH_inversion_of_tarot
+		}
+	}
+	option = {
+		name = EDG_BOHDisasterEvents.317.bb
+		trigger = {
+			has_country_flag = EDG_BOH_tarot_support_grail_flag
+		}
+		EDG_BOH_tarot_influence_effect = {
+			grail = 8
+			tabor = -5
+		}
+		EDG_BOH_tarot_resource_effect = {
+			morale = 5
+			supply = 5
+		}
+		custom_tooltip = EDG_SPACE_TT
+		add_yearly_manpower = -0.15
+		add_estate_loyalty = { estate = estate_burghers loyalty = 10 }
+		add_disaster_modifier = {
+			name = EDG_BOH_tarot_grail_roads
+			duration = 730
+			disaster = EDG_BOH_inversion_of_tarot
+		}
+	}
+	option = {
+		name = EDG_BOHDisasterEvents.317.cc
+		trigger = {
+			has_country_flag = EDG_BOH_tarot_support_tabor_flag
+		}
+		EDG_BOH_tarot_influence_effect = {
+			grail = -5
+			tabor = 8
+		}
+		EDG_BOH_tarot_resource_effect = {
+			morale = 5
+			manpower = 5
+		}
+		custom_tooltip = EDG_SPACE_TT
+		add_years_of_income = -0.20
+		add_estate_loyalty = { estate = estate_burghers loyalty = -10 }
+		add_disaster_modifier = {
+			name = EDG_BOH_tarot_free_passages
+			duration = 730
+			disaster = EDG_BOH_inversion_of_tarot
+		}
+	}
+}
+
+country_event = {
+	id = EDG_BOHDisasterEvents.318
+	is_triggered_only = yes
+	title = EDG_BOHDisasterEvents.318.name
+	desc = EDG_BOHDisasterEvents.318.desc
+	picture = DIPLOMACY_eventPicture
+
+	trigger = {
+		EDG_BOH_tarot_disaster_active_trigger = yes
+		any_rival_country = {
+			NOT = { truce_with = root }
+			NOT = { war_with = root }
+		}
+	}
+
+	immediate = {
+		hidden_effect = {
+			random_rival_country = {
+				limit = {
+					NOT = { truce_with = root }
+					NOT = { war_with = root }
+				}
+				save_event_target_as = EDG_BOH_tarot_rival
+			}
+		}
+	}
+
+	option = {
+		name = EDG_BOHDisasterEvents.318.aa
+		custom_tooltip = EDG_BOHDisasterEvents.318.aa.tt
+		event_target:EDG_BOH_tarot_rival = {
+			country_event = {
+				id = EDG_BOHDisasterEvents.319
+				days = 3
+			}
+		}
+	}
+
+	option = {
+		name = EDG_BOHDisasterEvents.318.bb
+		add_prestige = 5
+		EDG_BOH_tarot_resource_effect = {
+			morale = 5
+		}
+	}
+}
+
+country_event = {
+	id = EDG_BOHDisasterEvents.319
+	is_triggered_only = yes
+	title = EDG_BOHDisasterEvents.319.name
+	desc = EDG_BOHDisasterEvents.319.desc
+	picture = DIPLOMACY_eventPicture
+	major = yes
+	major_trigger = {
+		OR = {
+			tag = BOH
+			was_tag = BOH
+		}
+	}
+
+	trigger = {
+		NOT = { truce_with = from }
+		NOT = { war_with = from }
+	}
+
+	option = {
+		name = EDG_BOHDisasterEvents.319.aa
+		ai_chance = {
+			factor = 100
+		}
+		add_truce_with = from
+		add_prestige = 15
+		from = {
+			add_truce_with = root
+			add_prestige = -15
+		}
+	}
+
+	option = {
+		name = EDG_BOHDisasterEvents.319.bb
+		ai_chance = {
+			factor = 0
+		}
+		add_prestige = 5
+		from = {
+			add_prestige = -5
+		}
+	}
+}
+
+country_event = {
+	id = EDG_BOHDisasterEvents.320
+	is_triggered_only = yes
+	title = EDG_BOHDisasterEvents.320.name
+	fire_only_once = yes
+	desc = EDG_BOHDisasterEvents.320.desc
+	picture = CIVIL_WAR_eventPicture
+
+	trigger = {
+		EDG_BOH_tarot_disaster_active_trigger = yes
+		has_country_flag = EDG_BOH_tarot_state_stalemate_flag
+		check_variable = {
+			which = EDG_BOH_tarot_state_months_var
+			value = 18
+		}
+	}
+
+	option = {
+		name = EDG_BOHDisasterEvents.320.aa
+		trigger = {
+			has_country_flag = EDG_BOH_tarot_support_grail_flag
+		}
+		EDG_BOH_tarot_influence_effect = {
+			grail = 12
+			tabor = -12
+		}
+		EDG_BOH_tarot_resource_effect = {
+			morale = 10
+			supply = 10
+		}
+		custom_tooltip = EDG_SPACE_TT
+		add_yearly_manpower = -0.35
+		add_war_exhaustion = 2
+		add_disaster_modifier = {
+			name = EDG_BOH_tarot_m_lipany_purge
+			duration = 1095
+			disaster = EDG_BOH_inversion_of_tarot
+		}
+	}
+	option = {
+		name = EDG_BOHDisasterEvents.320.bb
+		trigger = {
+			has_country_flag = EDG_BOH_tarot_support_tabor_flag
+		}
+		EDG_BOH_tarot_influence_effect = {
+			grail = -12
+			tabor = 12
+		}
+		EDG_BOH_tarot_resource_effect = {
+			supply = -10
+			morale = 5
+		}
+		custom_tooltip = EDG_SPACE_TT
+		add_years_of_income = -0.45
+		add_war_exhaustion = 1.5
+		add_estate_loyalty = { estate = estate_nobles loyalty = -15 }
+		add_disaster_modifier = {
+			name = EDG_BOH_tarot_m_lipany_aid
+			duration = 1095
+			disaster = EDG_BOH_inversion_of_tarot
+		}
+	}
+	option = {
+		name = EDG_BOHDisasterEvents.320.cc
+		EDG_BOH_tarot_influence_effect = {
+			grail = -10
+			tabor = -10
+		}
+		EDG_BOH_tarot_resource_effect = {
+			morale = -10
+		}
+		custom_tooltip = EDG_SPACE_TT
+		add_prestige = -15
+		add_war_exhaustion = 2
+		add_disaster_modifier = {
+			name = EDG_BOH_tarot_m_lipany_bystander
+			duration = 1095
+			disaster = EDG_BOH_inversion_of_tarot
+		}
+	}
+}
+
+country_event = {
+	id = EDG_BOHDisasterEvents.321
+	is_triggered_only = yes
+	title = EDG_BOHDisasterEvents.321.name
+	fire_only_once = yes
+	desc = EDG_BOHDisasterEvents.321.desc
+	picture = ANGRY_MOB_eventPicture
+
+	trigger = {
+		EDG_BOH_tarot_disaster_active_trigger = yes
+		has_country_flag = EDG_BOH_tarot_state_tabor_flag
+	}
+
+	option = {
+		name = EDG_BOHDisasterEvents.321.aa
+		trigger = {
+			has_country_flag = EDG_BOH_tarot_support_tabor_flag
+		}
+		EDG_BOH_tarot_influence_effect = {
+			grail = -8
+			tabor = 12
+		}
+		EDG_BOH_tarot_resource_effect = {
+			morale = 15
+			manpower = 15
+		}
+		custom_tooltip = EDG_SPACE_TT
+		add_army_tradition = 10
+		add_church_power = 30
+		add_estate_loyalty = { estate = estate_nobles loyalty = -10 }
+		add_disaster_modifier = {
+			name = EDG_BOH_tarot_m_tabor_leader
+			duration = 1095
+			disaster = EDG_BOH_inversion_of_tarot
+		}
+	}
+	option = {
+		name = EDG_BOHDisasterEvents.321.bb
+		trigger = {
+			has_country_flag = EDG_BOH_tarot_support_grail_flag
+		}
+		EDG_BOH_tarot_influence_effect = {
+			grail = 8
+			tabor = -10
+		}
+		EDG_BOH_tarot_resource_effect = {
+			morale = -15
+			manpower = -5
+		}
+		custom_tooltip = EDG_SPACE_TT
+		add_prestige = -15
+		add_war_exhaustion = 2
+		add_disaster_modifier = {
+			name = EDG_BOH_tarot_m_tabor_denounced
+			duration = 1095
+			disaster = EDG_BOH_inversion_of_tarot
+		}
+	}
+}
+
+country_event = {
+	id = EDG_BOHDisasterEvents.322
+	is_triggered_only = yes
+	title = EDG_BOHDisasterEvents.322.name
+	fire_only_once = yes
+	desc = EDG_BOHDisasterEvents.322.desc
+	picture = NOBLE_ESTATE_eventPicture
+
+	trigger = {
+		EDG_BOH_tarot_disaster_active_trigger = yes
+		has_country_flag = EDG_BOH_tarot_state_grail_flag
+	}
+
+	option = {
+		name = EDG_BOHDisasterEvents.322.aa
+		trigger = {
+			has_country_flag = EDG_BOH_tarot_support_grail_flag
+		}
+		EDG_BOH_tarot_influence_effect = {
+			grail = 12
+			tabor = -8
+		}
+		EDG_BOH_tarot_resource_effect = {
+			morale = 15
+			supply = 15
+		}
+		custom_tooltip = EDG_SPACE_TT
+		add_years_of_income = 0.40
+		add_estate_loyalty = { estate = estate_nobles loyalty = 15 }
+		add_estate_loyalty = { estate = estate_church loyalty = 10 }
+		change_estate_land_share = { estate = estate_nobles share = 2 }
+		add_disaster_modifier = {
+			name = EDG_BOH_tarot_m_grail_pact
+			duration = 1095
+			disaster = EDG_BOH_inversion_of_tarot
+		}
+	}
+	option = {
+		name = EDG_BOHDisasterEvents.322.bb
+		trigger = {
+			has_country_flag = EDG_BOH_tarot_support_tabor_flag
+		}
+		EDG_BOH_tarot_influence_effect = {
+			grail = -10
+			tabor = 8
+		}
+		EDG_BOH_tarot_resource_effect = {
+			morale = -10
+			supply = -15
+		}
+		custom_tooltip = EDG_SPACE_TT
+		add_years_of_income = -0.30
+		add_war_exhaustion = 2
+		add_estate_loyalty = { estate = estate_nobles loyalty = -15 }
+		add_disaster_modifier = {
+			name = EDG_BOH_tarot_m_grail_defied
+			duration = 1095
+			disaster = EDG_BOH_inversion_of_tarot
+		}
+	}
+}
+
+country_event = {
+	id = EDG_BOHDisasterEvents.323
+	is_triggered_only = yes
+	title = EDG_BOHDisasterEvents.323.name
+	fire_only_once = yes
+	desc = EDG_BOHDisasterEvents.323.desc
+	picture = INVENTION_eventPicture
+
+	trigger = {
+		EDG_BOH_tarot_disaster_active_trigger = yes
+		check_variable = {
+			which = EDG_BOH_clue_var
+			value = 21
+		}
+	}
+
+	option = {
+		name = EDG_BOHDisasterEvents.323.aa
+		EDG_BOH_tarot_influence_effect = {
+			grail = -12
+			tabor = -12
+		}
+		EDG_BOH_tarot_resource_effect = {
+			morale = -10
+		}
+		custom_tooltip = EDG_SPACE_TT
+		add_prestige_or_monarch_power = { amount = 20 }
+		add_adm_power = 100
+		add_dip_power = 100
+		add_war_exhaustion = -2
+	}
+	option = {
+		name = EDG_BOHDisasterEvents.323.bb
+		EDG_BOH_tarot_influence_effect = {
+			grail = 8
+			tabor = 8
+		}
+		custom_tooltip = EDG_SPACE_TT
+		add_stability = 1
+		add_corruption = 1
+		add_prestige = -10
+	}
+}
+
+country_event = {
+	id = EDG_BOHDisasterEvents.324
+	is_triggered_only = yes
+	title = EDG_BOHDisasterEvents.324.name
+	fire_only_once = yes
+	desc = EDG_BOHDisasterEvents.324.desc
+	picture = DIPLOMACY_eventPicture
+
+	trigger = {
+		EDG_BOH_tarot_disaster_active_trigger = yes
+		check_variable = {
+			which = EDG_BOH_tarot_months_var
+			value = 36
+		}
+	}
+
+	option = {
+		name = EDG_BOHDisasterEvents.324.aa
+		EDG_BOH_tarot_influence_effect = {
+			grail = -12
+			tabor = -12
+		}
+		EDG_BOH_tarot_resource_effect = {
+			morale = -15
+		}
+		custom_tooltip = EDG_SPACE_TT
+		add_prestige = -20
+		add_dip_power = -50
+		add_war_exhaustion = -3
+		add_stability = 1
+	}
+	option = {
+		name = EDG_BOHDisasterEvents.324.bb
+		EDG_BOH_tarot_influence_effect = {
+			grail = 8
+			tabor = 8
+		}
+		EDG_BOH_tarot_resource_effect = {
+			morale = 10
+		}
+		custom_tooltip = EDG_SPACE_TT
+		add_prestige = 15
+		add_mil_power = 35
+		add_dip_power = -35
+		add_war_exhaustion = 1.5
+	}
+}
+
+country_event = {
+	id = EDG_BOHDisasterEvents.325
+	is_triggered_only = yes
+	title = EDG_BOHDisasterEvents.325.name
+	fire_only_once = yes
+	desc = EDG_BOHDisasterEvents.325.desc
+	picture = VILLAGE_BURNING_eventPicture
+
+	trigger = {
+		EDG_BOH_tarot_disaster_active_trigger = yes
+		has_country_flag = EDG_BOH_tarot_state_grail_flag
+		check_variable = {
+			which = EDG_BOH_tarot_state_months_var
+			value = 12
+		}
+	}
+
+	option = {
+		name = EDG_BOHDisasterEvents.325.aa
+		trigger = {
+			has_country_flag = EDG_BOH_tarot_support_tabor_flag
+		}
+		EDG_BOH_tarot_influence_effect = {
+			grail = -10
+			tabor = 15
+		}
+		EDG_BOH_tarot_resource_effect = {
+			morale = 15
+			manpower = 10
+		}
+		custom_tooltip = EDG_SPACE_TT
+		add_church_power = 40
+		add_yearly_manpower = 0.25
+		add_disaster_modifier = {
+			name = EDG_BOH_tarot_m_martyr
+			duration = 1095
+			disaster = EDG_BOH_inversion_of_tarot
+		}
+	}
+	option = {
+		name = EDG_BOHDisasterEvents.325.bb
+		trigger = {
+			has_country_flag = EDG_BOH_tarot_support_grail_flag
+		}
+		EDG_BOH_tarot_influence_effect = {
+			grail = -8
+			tabor = 8
+		}
+		EDG_BOH_tarot_resource_effect = {
+			morale = -15
+		}
+		custom_tooltip = EDG_SPACE_TT
+		add_war_exhaustion = 2.5
+		add_church_power = -40
+		add_adm_power = -40
+		add_prestige = -10
+	}
+}
+
+country_event = {
+	id = EDG_BOHDisasterEvents.326
+	is_triggered_only = yes
+	title = EDG_BOHDisasterEvents.326.name
+	fire_only_once = yes
+	desc = EDG_BOHDisasterEvents.326.desc
+	picture = GOOD_WITH_MONARCH_eventPicture
+
+	trigger = {
+		EDG_BOH_tarot_disaster_active_trigger = yes
+		has_country_flag = EDG_BOH_tarot_state_tabor_flag
+		check_variable = {
+			which = EDG_BOH_tarot_state_months_var
+			value = 12
+		}
+	}
+
+	option = {
+		name = EDG_BOHDisasterEvents.326.aa
+		trigger = {
+			has_country_flag = EDG_BOH_tarot_support_tabor_flag
+		}
+		EDG_BOH_tarot_influence_effect = {
+			grail = 8
+			tabor = -8
+		}
+		EDG_BOH_tarot_resource_effect = {
+			morale = 10
+			supply = -10
+			manpower = -15
+		}
+		custom_tooltip = EDG_SPACE_TT
+		add_yearly_manpower = 0.25
+		add_government_power = {
+			mechanic_type = EDG_BOH_develpment_storage_manpower_mechanic
+			power_type = EDG_BOH_develpment_storage_manpower
+			value = -15
+		}
+		add_disaster_modifier = {
+			name = EDG_BOH_tarot_m_common_chest
+			duration = 1095
+			disaster = EDG_BOH_inversion_of_tarot
+		}
+	}
+	option = {
+		name = EDG_BOHDisasterEvents.326.bb
+		trigger = {
+			has_country_flag = EDG_BOH_tarot_support_grail_flag
+		}
+		EDG_BOH_tarot_influence_effect = {
+			grail = 15
+			tabor = -10
+		}
+		EDG_BOH_tarot_resource_effect = {
+			supply = 15
+			morale = 10
+		}
+		custom_tooltip = EDG_SPACE_TT
+		add_years_of_income = 0.2
+		add_estate_loyalty = { estate = estate_nobles loyalty = -15 }
+		add_estate_loyalty = { estate = estate_burghers loyalty = -15 }
+		add_war_exhaustion = 2
+	}
+}
+
+country_event = {
+	id = EDG_BOHDisasterEvents.327
+	is_triggered_only = yes
+	title = EDG_BOHDisasterEvents.327.name
+	fire_only_once = yes
+	desc = EDG_BOHDisasterEvents.327.desc
+	picture = POPE_PREACHING_eventPicture
+
+	trigger = {
+		EDG_BOH_tarot_disaster_active_trigger = yes
+		EDG_BOH_tarot_close_balance_trigger = yes
+	}
+
+	option = {
+		name = EDG_BOHDisasterEvents.327.aa
+		EDG_BOH_tarot_influence_effect = {
+			grail = -12
+			tabor = -12
+		}
+		EDG_BOH_tarot_resource_effect = {
+			morale = -10
+		}
+		custom_tooltip = EDG_SPACE_TT
+		add_church_power = -40
+		add_prestige = -10
+		add_dip_power = 50
+		add_war_exhaustion = -2
+		add_estate_loyalty = { estate = estate_church loyalty = 10 }
+	}
+	option = {
+		name = EDG_BOHDisasterEvents.327.bb
+		EDG_BOH_tarot_influence_effect = {
+			grail = 8
+			tabor = 8
+		}
+		EDG_BOH_tarot_resource_effect = {
+			morale = 10
+		}
+		custom_tooltip = EDG_SPACE_TT
+		add_church_power = 35
+		add_prestige = 15
+		add_dip_power = -40
+		add_war_exhaustion = 1
+	}
+}
+
+# 灾难结束（on_end）：三个并列的 desc，按国家信仰与胜出的一派显示；选项按胜出路线分发后续事件
+country_event = {
+	id = EDG_BOHDisasterEvents.400
+	is_triggered_only = yes
+	title = EDG_BOHDisasterEvents.400.name
+	picture = GOOD_WITH_MONARCH_eventPicture
+	desc = {
+		desc = EDG_BOHDisasterEvents.400.desc.grail
+		trigger = {
+			religion = hussite
+			OR = {
+				has_country_flag = EDG_BOH_tarot_war_grail_win_flag
+				AND = {
+					NOT = { has_country_flag = EDG_BOH_tarot_war_tabor_win_flag }
+					check_variable = {
+						which = EDG_BOH_grail_influence
+						value = 120
+					}
+					check_variable = {
+						which = EDG_BOH_grail_influence
+						which = EDG_BOH_tabor_influence
+					}
+				}
+			}
+		}
+	}
+	desc = {
+		desc = EDG_BOHDisasterEvents.400.desc.tabor
+		trigger = {
+			religion = hussite
+			NOT = { has_country_flag = EDG_BOH_tarot_war_grail_win_flag }
+			OR = {
+				has_country_flag = EDG_BOH_tarot_war_tabor_win_flag
+				AND = {
+					NOT = {
+						AND = {
+							check_variable = {
+								which = EDG_BOH_grail_influence
+								value = 120
+							}
+							check_variable = {
+								which = EDG_BOH_grail_influence
+								which = EDG_BOH_tabor_influence
+							}
+						}
+					}
+					check_variable = {
+						which = EDG_BOH_tabor_influence
+						value = 120
+					}
+					check_variable = {
+						which = EDG_BOH_tabor_influence
+						which = EDG_BOH_grail_influence
+					}
+				}
+			}
+		}
+	}
+	desc = {
+		desc = EDG_BOHDisasterEvents.400.desc.none
+		trigger = {
+			OR = {
+				NOT = { religion = hussite }
+				AND = {
+					NOT = { has_country_flag = EDG_BOH_tarot_war_grail_win_flag }
+					NOT = { has_country_flag = EDG_BOH_tarot_war_tabor_win_flag }
+					NOT = {
+						AND = {
+							check_variable = {
+								which = EDG_BOH_grail_influence
+								value = 120
+							}
+							check_variable = {
+								which = EDG_BOH_grail_influence
+								which = EDG_BOH_tabor_influence
+							}
+						}
+					}
+					NOT = {
+						AND = {
+							check_variable = {
+								which = EDG_BOH_tabor_influence
+								value = 120
+							}
+							check_variable = {
+								which = EDG_BOH_tabor_influence
+								which = EDG_BOH_grail_influence
+							}
+						}
+					}
+				}
+			}
+		}
+	}
+	# 只做结算：决战中记录的内战胜者即最终胜者；国家不再是胡斯派时不分胜负
+	immediate = {
+		hidden_effect = {
+			set_country_flag = EDG_BOH_inversion_of_tarot_end_flag
+			if = {
+				limit = {
+					has_country_modifier = EDG_BOH_spread_of_radicalism
+				}
+				remove_country_modifier = EDG_BOH_spread_of_radicalism
+			}
+			if = {
+				limit = {
+					NOT = { religion = hussite }
+				}
+				set_country_flag = EDG_BOH_tarot_no_victory_flag
+			}
+			else_if = {
+				limit = {
+					has_country_flag = EDG_BOH_tarot_war_grail_win_flag
+				}
+				set_country_flag = EDG_BOH_tarot_grail_victory_flag
+			}
+			else_if = {
+				limit = {
+					has_country_flag = EDG_BOH_tarot_war_tabor_win_flag
+				}
+				set_country_flag = EDG_BOH_tarot_tabor_victory_flag
+			}
+			else = {
+				# 没有经过决战就结束灾难（理论上不会发生）：一派影响力达到 120 且不低于另一派则胜出
+				if = {
+					limit = {
+						check_variable = {
+							which = EDG_BOH_grail_influence
+							value = 120
+						}
+						check_variable = {
+							which = EDG_BOH_grail_influence
+							which = EDG_BOH_tabor_influence
+						}
+					}
+					set_country_flag = EDG_BOH_tarot_grail_victory_flag
+				}
+				else_if = {
+					limit = {
+						check_variable = {
+							which = EDG_BOH_tabor_influence
+							value = 120
+						}
+						check_variable = {
+							which = EDG_BOH_tabor_influence
+							which = EDG_BOH_grail_influence
+						}
+					}
+					set_country_flag = EDG_BOH_tarot_tabor_victory_flag
+				}
+				else = {
+					set_country_flag = EDG_BOH_tarot_no_victory_flag
+				}
+			}
+		}
+	}
+	option = {
+		name = EDG_BOHDisasterEvents.400.aa
+		trigger = {
+			has_country_flag = EDG_BOH_tarot_grail_victory_flag
+		}
+		country_event = {
+			id = EDG_BOHEvents.19
+		}
+	}
+	option = {
+		name = EDG_BOHDisasterEvents.400.bb
+		trigger = {
+			has_country_flag = EDG_BOH_tarot_tabor_victory_flag
+		}
+		country_event = {
+			id = EDG_BOHEvents.18
+		}
+	}
+	option = {
+		name = EDG_BOHDisasterEvents.400.cc
+		trigger = {
+			has_country_flag = EDG_BOH_tarot_tabor_victory_flag
+			has_country_flag = EDG_BOH_unlock_picart_flag
+		}
+		country_event = {
+			id = EDG_BOHEvents.20
+		}
+	}
+	option = {
+		name = EDG_BOHDisasterEvents.400.dd
+		trigger = {
+			has_country_flag = EDG_BOH_tarot_no_victory_flag
+		}
+	}
+}
+
+
+# ================= 省份类事件：非捷克文化、异教省份与波希米亚移民 =================
+# 单省份事件在 immediate 里用 random_owned_province 选出省份并存为 event target，供 goto 定位与选项效果使用
+country_event = {
+	id = EDG_BOHDisasterEvents.330
+	is_triggered_only = yes
+	title = EDG_BOHDisasterEvents.330.name
+	desc = EDG_BOHDisasterEvents.330.desc
+	picture = NOBLE_ESTATE_DEMANDS_eventPicture
+	goto = EDG_BOH_tarot_prov
+
+	trigger = {
+		EDG_BOH_tarot_disaster_active_trigger = yes
+		any_owned_province = {
+			NOT = { culture = czech }
+		}
+	}
+
+	immediate = {
+		random_owned_province = {
+			limit = {
+				NOT = { culture = czech }
+			}
+			save_event_target_as = EDG_BOH_tarot_prov
+		}
+	}
+
+	option = {
+		name = EDG_BOHDisasterEvents.330.aa
+		EDG_BOH_tarot_influence_effect = {
+			grail = -3
+			tabor = 3
+		}
+		EDG_BOH_tarot_resource_effect = {
+			supply = -5
+		}
+		custom_tooltip = EDG_SPACE_TT
+		add_years_of_income = -0.20
+		event_target:EDG_BOH_tarot_prov = { add_unrest = -5 }
+	}
+	option = {
+		name = EDG_BOHDisasterEvents.330.bb
+		trigger = {
+			has_country_flag = EDG_BOH_tarot_support_grail_flag
+		}
+		EDG_BOH_tarot_influence_effect = {
+			grail = 6
+			tabor = -4
+		}
+		EDG_BOH_tarot_resource_effect = {
+			supply = 10
+			morale = -5
+		}
+		custom_tooltip = EDG_SPACE_TT
+		add_years_of_income = 0.25
+		event_target:EDG_BOH_tarot_prov = {
+			add_unrest = 8
+			add_devastation = 10
+		}
+	}
+	option = {
+		name = EDG_BOHDisasterEvents.330.cc
+		trigger = {
+			has_country_flag = EDG_BOH_tarot_support_tabor_flag
+		}
+		EDG_BOH_tarot_influence_effect = {
+			grail = -5
+			tabor = 8
+		}
+		EDG_BOH_tarot_resource_effect = {
+			morale = 5
+			manpower = 10
+		}
+		custom_tooltip = EDG_SPACE_TT
+		add_years_of_income = -0.15
+		event_target:EDG_BOH_tarot_prov = {
+			add_local_autonomy = 20
+			add_unrest = -4
+		}
+	}
+}
+
+country_event = {
+	id = EDG_BOHDisasterEvents.331
+	is_triggered_only = yes
+	title = EDG_BOHDisasterEvents.331.name
+	desc = EDG_BOHDisasterEvents.331.desc
+	picture = PRAYING_eventPicture
+	goto = EDG_BOH_tarot_prov
+
+	trigger = {
+		EDG_BOH_tarot_disaster_active_trigger = yes
+		any_owned_province = {
+			NOT = { culture = czech }
+		}
+	}
+
+	immediate = {
+		random_owned_province = {
+			limit = {
+				NOT = { culture = czech }
+			}
+			save_event_target_as = EDG_BOH_tarot_prov
+		}
+	}
+
+	option = {
+		name = EDG_BOHDisasterEvents.331.aa
+		trigger = {
+			has_country_flag = EDG_BOH_tarot_support_tabor_flag
+		}
+		EDG_BOH_tarot_influence_effect = {
+			grail = -5
+		}
+		EDG_BOH_tarot_resource_effect = {
+			morale = 5
+			manpower = 5
+		}
+		custom_tooltip = EDG_SPACE_TT
+		add_church_power = 25
+		event_target:EDG_BOH_tarot_prov = {
+			add_unrest = -5
+			add_local_autonomy = 15
+		}
+	}
+	option = {
+		name = EDG_BOHDisasterEvents.331.bb
+		trigger = {
+			has_country_flag = EDG_BOH_tarot_support_grail_flag
+		}
+		EDG_BOH_tarot_influence_effect = {
+			grail = 5
+			tabor = -5
+		}
+		EDG_BOH_tarot_resource_effect = {
+			supply = 5
+			morale = -5
+		}
+		custom_tooltip = EDG_SPACE_TT
+		add_adm_power = -25
+		add_estate_loyalty = { estate = estate_church loyalty = 10 }
+		event_target:EDG_BOH_tarot_prov = { add_unrest = 8 }
+	}
+	option = {
+		name = EDG_BOHDisasterEvents.331.cc
+		EDG_BOH_tarot_influence_effect = {
+			grail = -5
+			tabor = -5
+		}
+		custom_tooltip = EDG_SPACE_TT
+		add_dip_power = -20
+		event_target:EDG_BOH_tarot_prov = {
+			add_unrest = -3
+			add_local_autonomy = 10
+		}
+	}
+}
+
+country_event = {
+	id = EDG_BOHDisasterEvents.332
+	is_triggered_only = yes
+	title = EDG_BOHDisasterEvents.332.name
+	desc = EDG_BOHDisasterEvents.332.desc
+	picture = CULTURE_eventPicture
+	goto = EDG_BOH_tarot_prov
+
+	trigger = {
+		EDG_BOH_tarot_disaster_active_trigger = yes
+		any_owned_province = {
+			culture_group = west_slavic
+			NOT = { culture = czech }
+		}
+	}
+
+	immediate = {
+		random_owned_province = {
+			limit = {
+				culture_group = west_slavic
+				NOT = { culture = czech }
+			}
+			save_event_target_as = EDG_BOH_tarot_prov
+		}
+	}
+
+	option = {
+		name = EDG_BOHDisasterEvents.332.aa
+		trigger = {
+			has_country_flag = EDG_BOH_tarot_support_tabor_flag
+		}
+		EDG_BOH_tarot_influence_effect = {
+			grail = -5
+			tabor = 5
+		}
+		EDG_BOH_tarot_resource_effect = {
+			morale = 10
+			manpower = 10
+		}
+		custom_tooltip = EDG_SPACE_TT
+		add_yearly_manpower = 0.25
+		add_church_power = 30
+		event_target:EDG_BOH_tarot_prov = { add_unrest = -4 }
+	}
+	option = {
+		name = EDG_BOHDisasterEvents.332.bb
+		trigger = {
+			has_country_flag = EDG_BOH_tarot_support_grail_flag
+		}
+		EDG_BOH_tarot_influence_effect = {
+			tabor = -10
+		}
+		EDG_BOH_tarot_resource_effect = {
+			morale = -10
+		}
+		custom_tooltip = EDG_SPACE_TT
+		add_adm_power = -25
+		add_years_of_income = -0.15
+		event_target:EDG_BOH_tarot_prov = {
+			add_unrest = 8
+			add_local_autonomy = 10
+		}
+	}
+}
+
+country_event = {
+	id = EDG_BOHDisasterEvents.333
+	is_triggered_only = yes
+	title = EDG_BOHDisasterEvents.333.name
+	desc = EDG_BOHDisasterEvents.333.desc
+	picture = TRADEGOODS_eventPicture
+	goto = EDG_BOH_tarot_prov
+
+	trigger = {
+		EDG_BOH_tarot_disaster_active_trigger = yes
+		any_owned_province = {
+			NOT = { culture_group = west_slavic }
+		}
+	}
+
+	immediate = {
+		random_owned_province = {
+			limit = {
+				NOT = { culture_group = west_slavic }
+			}
+			save_event_target_as = EDG_BOH_tarot_prov
+		}
+	}
+
+	option = {
+		name = EDG_BOHDisasterEvents.333.aa
+		trigger = {
+			has_country_flag = EDG_BOH_tarot_support_grail_flag
+		}
+		EDG_BOH_tarot_influence_effect = {
+			grail = 6
+			tabor = -4
+		}
+		EDG_BOH_tarot_resource_effect = {
+			supply = 10
+			morale = 5
+		}
+		custom_tooltip = EDG_SPACE_TT
+		add_years_of_income = 0.30
+		add_estate_loyalty = { estate = estate_burghers loyalty = 10 }
+		add_government_power = {
+			mechanic_type = EDG_BOH_develpment_storage_production_mechanic
+			power_type = EDG_BOH_develpment_storage_production
+			value = 10
+		}
+		event_target:EDG_BOH_tarot_prov = {
+			add_province_modifier = {
+				name = EDG_BOH_tarot_p_artisan_boom
+				duration = 730
+			}
+		}
+	}
+	option = {
+		name = EDG_BOHDisasterEvents.333.bb
+		trigger = {
+			has_country_flag = EDG_BOH_tarot_support_tabor_flag
+		}
+		EDG_BOH_tarot_influence_effect = {
+			grail = 4
+			tabor = -6
+		}
+		EDG_BOH_tarot_resource_effect = {
+			supply = -10
+		}
+		custom_tooltip = EDG_SPACE_TT
+		add_years_of_income = -0.25
+		add_dip_power = -25
+		event_target:EDG_BOH_tarot_prov = {
+			add_unrest = 6
+			add_devastation = 15
+			add_province_modifier = {
+				name = EDG_BOH_tarot_p_artisan_flight
+				duration = 730
+			}
+		}
+	}
+}
+
+country_event = {
+	id = EDG_BOHDisasterEvents.334
+	is_triggered_only = yes
+	title = EDG_BOHDisasterEvents.334.name
+	desc = EDG_BOHDisasterEvents.334.desc
+	picture = CATHOLIC_RULERS_PRAYING_eventPicture
+	goto = EDG_BOH_tarot_prov
+
+	trigger = {
+		EDG_BOH_tarot_disaster_active_trigger = yes
+		any_owned_province = {
+			religion_group = christian
+			NOT = { religion = hussite }
+		}
+	}
+
+	immediate = {
+		random_owned_province = {
+			limit = {
+				religion_group = christian
+				NOT = { religion = hussite }
+			}
+			save_event_target_as = EDG_BOH_tarot_prov
+		}
+	}
+
+	option = {
+		name = EDG_BOHDisasterEvents.334.aa
+		trigger = {
+			has_country_flag = EDG_BOH_tarot_support_grail_flag
+		}
+		EDG_BOH_tarot_influence_effect = {
+			grail = 8
+			tabor = -5
+		}
+		EDG_BOH_tarot_resource_effect = {
+			supply = 5
+			morale = -5
+		}
+		custom_tooltip = EDG_SPACE_TT
+		add_years_of_income = 0.20
+		add_church_power = -25
+		event_target:EDG_BOH_tarot_prov = { add_unrest = -5 }
+	}
+	option = {
+		name = EDG_BOHDisasterEvents.334.bb
+		trigger = {
+			has_country_flag = EDG_BOH_tarot_support_tabor_flag
+		}
+		EDG_BOH_tarot_influence_effect = {
+			grail = -5
+			tabor = 8
+		}
+		EDG_BOH_tarot_resource_effect = {
+			supply = 10
+			morale = 5
+		}
+		custom_tooltip = EDG_SPACE_TT
+		add_mil_power = 40
+		add_dip_power = -25
+		event_target:EDG_BOH_tarot_prov = {
+			add_unrest = 10
+			add_devastation = 10
+		}
+	}
+}
+
+country_event = {
+	id = EDG_BOHDisasterEvents.335
+	is_triggered_only = yes
+	title = EDG_BOHDisasterEvents.335.name
+	desc = EDG_BOHDisasterEvents.335.desc
+	picture = RELIGION_eventPicture
+	goto = EDG_BOH_tarot_prov
+
+	trigger = {
+		EDG_BOH_tarot_disaster_active_trigger = yes
+		any_owned_province = {
+			religion = catholic
+		}
+	}
+
+	immediate = {
+		random_owned_province = {
+			limit = {
+				religion = catholic
+			}
+			save_event_target_as = EDG_BOH_tarot_prov
+		}
+	}
+
+	option = {
+		name = EDG_BOHDisasterEvents.335.aa
+		trigger = {
+			has_country_flag = EDG_BOH_tarot_support_tabor_flag
+		}
+		EDG_BOH_tarot_influence_effect = {
+			grail = -5
+			tabor = 5
+		}
+		EDG_BOH_tarot_resource_effect = {
+			morale = 10
+			manpower = 5
+		}
+		custom_tooltip = EDG_SPACE_TT
+		add_church_power = 25
+		add_dip_power = -50
+		event_target:EDG_BOH_tarot_prov = {
+			change_religion = hussite
+			add_unrest = 4
+		}
+	}
+	option = {
+		name = EDG_BOHDisasterEvents.335.bb
+		trigger = {
+			has_country_flag = EDG_BOH_tarot_support_grail_flag
+		}
+		EDG_BOH_tarot_influence_effect = {
+			tabor = -10
+		}
+		EDG_BOH_tarot_resource_effect = {
+			morale = -10
+		}
+		custom_tooltip = EDG_SPACE_TT
+		add_church_power = -25
+		add_years_of_income = -0.15
+		event_target:EDG_BOH_tarot_prov = { add_unrest = 6 }
+	}
+}
+
+country_event = {
+	id = EDG_BOHDisasterEvents.336
+	is_triggered_only = yes
+	title = EDG_BOHDisasterEvents.336.name
+	desc = EDG_BOHDisasterEvents.336.desc
+	picture = UNIVERSITY_eventPicture
+	goto = EDG_BOH_tarot_prov
+
+	trigger = {
+		EDG_BOH_tarot_disaster_active_trigger = yes
+		any_owned_province = {
+			OR = { religion = protestant religion = reformed }
+		}
+	}
+
+	immediate = {
+		random_owned_province = {
+			limit = {
+				OR = { religion = protestant religion = reformed }
+			}
+			save_event_target_as = EDG_BOH_tarot_prov
+		}
+	}
+
+	option = {
+		name = EDG_BOHDisasterEvents.336.aa
+		trigger = {
+			has_country_flag = EDG_BOH_tarot_support_tabor_flag
+		}
+		EDG_BOH_tarot_influence_effect = {
+			grail = -4
+			tabor = 6
+		}
+		EDG_BOH_tarot_resource_effect = {
+			morale = 10
+			manpower = 5
+		}
+		custom_tooltip = EDG_SPACE_TT
+		add_church_power = 25
+		change_innovativeness = 1
+		add_estate_loyalty = { estate = estate_church loyalty = -10 }
+		event_target:EDG_BOH_tarot_prov = {
+			add_unrest = 6
+			add_local_autonomy = 10
+		}
+	}
+	option = {
+		name = EDG_BOHDisasterEvents.336.bb
+		trigger = {
+			has_country_flag = EDG_BOH_tarot_support_grail_flag
+		}
+		EDG_BOH_tarot_influence_effect = {
+			grail = 8
+			tabor = -5
+		}
+		EDG_BOH_tarot_resource_effect = {
+			supply = 5
+			morale = -5
+		}
+		custom_tooltip = EDG_SPACE_TT
+		add_adm_power = -25
+		add_estate_loyalty = { estate = estate_church loyalty = 10 }
+		event_target:EDG_BOH_tarot_prov = {
+			add_unrest = 8
+			add_devastation = 5
+		}
+	}
+	option = {
+		name = EDG_BOHDisasterEvents.336.cc
+		EDG_BOH_tarot_influence_effect = {
+			grail = -3
+			tabor = -3
+		}
+		custom_tooltip = EDG_SPACE_TT
+		add_dip_power = -25
+		add_church_power = -15
+		event_target:EDG_BOH_tarot_prov = { add_unrest = -4 }
+	}
+}
+
+country_event = {
+	id = EDG_BOHDisasterEvents.337
+	is_triggered_only = yes
+	title = EDG_BOHDisasterEvents.337.name
+	desc = EDG_BOHDisasterEvents.337.desc
+	picture = CHURCH_ESTATE_1_eventPicture
+	goto = EDG_BOH_tarot_prov
+
+	trigger = {
+		EDG_BOH_tarot_disaster_active_trigger = yes
+		any_owned_province = {
+			religion = catholic
+		}
+	}
+
+	immediate = {
+		random_owned_province = {
+			limit = {
+				religion = catholic
+			}
+			save_event_target_as = EDG_BOH_tarot_prov
+		}
+	}
+
+	option = {
+		name = EDG_BOHDisasterEvents.337.aa
+		trigger = {
+			has_country_flag = EDG_BOH_tarot_support_tabor_flag
+		}
+		EDG_BOH_tarot_influence_effect = {
+			grail = -4
+			tabor = 6
+		}
+		EDG_BOH_tarot_resource_effect = {
+			supply = 10
+			morale = 5
+		}
+		custom_tooltip = EDG_SPACE_TT
+		add_years_of_income = 0.30
+		add_dip_power = -25
+		event_target:EDG_BOH_tarot_prov = {
+			add_unrest = 8
+			add_devastation = 10
+		}
+	}
+	option = {
+		name = EDG_BOHDisasterEvents.337.bb
+		trigger = {
+			has_country_flag = EDG_BOH_tarot_support_grail_flag
+		}
+		EDG_BOH_tarot_influence_effect = {
+			grail = 6
+			tabor = -4
+		}
+		EDG_BOH_tarot_resource_effect = {
+			supply = 5
+			morale = -5
+		}
+		custom_tooltip = EDG_SPACE_TT
+		add_years_of_income = 0.15
+		add_church_power = -20
+		event_target:EDG_BOH_tarot_prov = {
+			add_unrest = -4
+			add_local_autonomy = 10
+		}
+	}
+}
+
+country_event = {
+	id = EDG_BOHDisasterEvents.338
+	is_triggered_only = yes
+	title = EDG_BOHDisasterEvents.338.name
+	desc = EDG_BOHDisasterEvents.338.desc
+	picture = PEASANTS_BARTERING_eventPicture
+	goto = EDG_BOH_tarot_prov
+
+	trigger = {
+		EDG_BOH_tarot_disaster_active_trigger = yes
+		any_owned_province = {
+			religion = hussite
+			NOT = { culture = czech }
+		}
+	}
+
+	immediate = {
+		random_owned_province = {
+			limit = {
+				religion = hussite
+				NOT = { culture = czech }
+			}
+			save_event_target_as = EDG_BOH_tarot_prov
+		}
+	}
+
+	option = {
+		name = EDG_BOHDisasterEvents.338.aa
+		trigger = {
+			has_country_flag = EDG_BOH_tarot_support_tabor_flag
+		}
+		EDG_BOH_tarot_influence_effect = {
+			grail = -4
+			tabor = 6
+		}
+		EDG_BOH_tarot_resource_effect = {
+			morale = 5
+			manpower = 10
+		}
+		custom_tooltip = EDG_SPACE_TT
+		add_years_of_income = -0.15
+		add_yearly_manpower = 0.20
+		event_target:EDG_BOH_tarot_prov = {
+			add_unrest = 4
+			add_province_modifier = { name = EDG_BOH_bohemian_settlers duration = 3650 }
+		}
+	}
+	option = {
+		name = EDG_BOHDisasterEvents.338.bb
+		trigger = {
+			has_country_flag = EDG_BOH_tarot_support_grail_flag
+		}
+		EDG_BOH_tarot_influence_effect = {
+			grail = 8
+			tabor = -5
+		}
+		EDG_BOH_tarot_resource_effect = {
+			supply = 5
+			morale = -5
+		}
+		custom_tooltip = EDG_SPACE_TT
+		add_years_of_income = -0.15
+		add_prestige = -5
+		event_target:EDG_BOH_tarot_prov = { add_unrest = -3 }
+	}
+	option = {
+		name = EDG_BOHDisasterEvents.338.cc
+		EDG_BOH_tarot_influence_effect = {
+			grail = 3
+			tabor = 3
+		}
+		EDG_BOH_tarot_resource_effect = {
+			manpower = 5
+		}
+		custom_tooltip = EDG_SPACE_TT
+		add_years_of_income = -0.25
+		add_yearly_manpower = 0.15
+		event_target:EDG_BOH_tarot_prov = {
+			add_unrest = 3
+			add_province_modifier = { name = EDG_BOH_bohemian_settlers duration = 3650 }
+		}
+	}
+}
+
+country_event = {
+	id = EDG_BOHDisasterEvents.339
+	is_triggered_only = yes
+	title = EDG_BOHDisasterEvents.339.name
+	desc = EDG_BOHDisasterEvents.339.desc
+	picture = UNIVERSITY_eventPicture
+	goto = EDG_BOH_tarot_prov
+
+	trigger = {
+		EDG_BOH_tarot_disaster_active_trigger = yes
+		any_owned_province = {
+			NOT = { culture = czech }
+		}
+	}
+
+	immediate = {
+		random_owned_province = {
+			limit = {
+				NOT = { culture = czech }
+			}
+			save_event_target_as = EDG_BOH_tarot_prov
+		}
+	}
+
+	option = {
+		name = EDG_BOHDisasterEvents.339.aa
+		EDG_BOH_tarot_influence_effect = {
+			grail = 3
+			tabor = 3
+		}
+		custom_tooltip = EDG_SPACE_TT
+		add_adm_power = -35
+		add_years_of_income = -0.20
+		change_innovativeness = 1.5
+		add_prestige = 5
+		event_target:EDG_BOH_tarot_prov = { add_unrest = 5 }
+	}
+	option = {
+		name = EDG_BOHDisasterEvents.339.bb
+		trigger = {
+			has_country_flag = EDG_BOH_tarot_support_grail_flag
+		}
+		EDG_BOH_tarot_influence_effect = {
+			grail = 6
+			tabor = -4
+		}
+		EDG_BOH_tarot_resource_effect = {
+			supply = 5
+		}
+		custom_tooltip = EDG_SPACE_TT
+		add_years_of_income = -0.15
+		add_estate_loyalty = { estate = estate_church loyalty = 10 }
+		event_target:EDG_BOH_tarot_prov = {
+			add_unrest = -4
+			add_local_autonomy = 10
+		}
+	}
+	option = {
+		name = EDG_BOHDisasterEvents.339.cc
+		trigger = {
+			has_country_flag = EDG_BOH_tarot_support_tabor_flag
+		}
+		EDG_BOH_tarot_influence_effect = {
+			grail = -4
+			tabor = 6
+		}
+		EDG_BOH_tarot_resource_effect = {
+			morale = 5
+			manpower = 5
+		}
+		custom_tooltip = EDG_SPACE_TT
+		add_prestige = -5
+		add_dip_power = -15
+		event_target:EDG_BOH_tarot_prov = {
+			add_unrest = -5
+			add_local_autonomy = 10
+		}
+	}
+}
+
+country_event = {
+	id = EDG_BOHDisasterEvents.350
+	is_triggered_only = yes
+	title = EDG_BOHDisasterEvents.350.name
+	fire_only_once = yes
+	desc = EDG_BOHDisasterEvents.350.desc
+	picture = VILLAGE_BURNING_eventPicture
+
+	trigger = {
+		EDG_BOH_tarot_disaster_active_trigger = yes
+		calc_true_if = {
+			all_owned_province = {
+				NOT = { culture = czech }
+			}
+			amount = 3
+		}
+	}
+
+	immediate = {
+		hidden_effect = {
+			every_owned_province = {
+				limit = { has_province_flag = EDG_BOH_tarot_revolt_prov }
+				clr_province_flag = EDG_BOH_tarot_revolt_prov
+			}
+			random_owned_province = {
+				limit = {
+					NOT = { culture = czech }
+				}
+				set_province_flag = EDG_BOH_tarot_revolt_prov
+				save_event_target_as = EDG_BOH_tarot_prov_1
+			}
+			random_owned_province = {
+				limit = {
+					NOT = { culture = czech }
+					NOT = { has_province_flag = EDG_BOH_tarot_revolt_prov }
+				}
+				set_province_flag = EDG_BOH_tarot_revolt_prov
+				save_event_target_as = EDG_BOH_tarot_prov_2
+			}
+			random_owned_province = {
+				limit = {
+					NOT = { culture = czech }
+					NOT = { has_province_flag = EDG_BOH_tarot_revolt_prov }
+				}
+				set_province_flag = EDG_BOH_tarot_revolt_prov
+				save_event_target_as = EDG_BOH_tarot_prov_3
+			}
+			every_owned_province = {
+				limit = { has_province_flag = EDG_BOH_tarot_revolt_prov }
+				clr_province_flag = EDG_BOH_tarot_revolt_prov
+			}
+		}
+	}
+
+	option = {
+		name = EDG_BOHDisasterEvents.350.aa
+		trigger = {
+			has_country_flag = EDG_BOH_tarot_support_tabor_flag
+		}
+		EDG_BOH_tarot_influence_effect = {
+			grail = -4
+			tabor = 6
+		}
+		EDG_BOH_tarot_resource_effect = {
+			supply = -5
+			morale = 5
+		}
+		custom_tooltip = EDG_SPACE_TT
+		add_years_of_income = -0.35
+		add_dip_power = -30
+		event_target:EDG_BOH_tarot_prov_1 = {
+			add_local_autonomy = 25
+			add_unrest = 4
+		}
+		event_target:EDG_BOH_tarot_prov_2 = {
+			add_local_autonomy = 25
+			add_unrest = 4
+		}
+		event_target:EDG_BOH_tarot_prov_3 = {
+			add_local_autonomy = 25
+			add_unrest = 4
+		}
+	}
+	option = {
+		name = EDG_BOHDisasterEvents.350.bb
+		trigger = {
+			has_country_flag = EDG_BOH_tarot_support_grail_flag
+		}
+		EDG_BOH_tarot_influence_effect = {
+			grail = 8
+			tabor = -5
+		}
+		EDG_BOH_tarot_resource_effect = {
+			manpower = -10
+			supply = 5
+		}
+		custom_tooltip = EDG_SPACE_TT
+		add_mil_power = -35
+		add_war_exhaustion = 1.5
+		event_target:EDG_BOH_tarot_prov_1 = {
+			add_unrest = 10
+			add_devastation = 20
+		}
+		event_target:EDG_BOH_tarot_prov_2 = {
+			add_unrest = 10
+			add_devastation = 20
+		}
+		event_target:EDG_BOH_tarot_prov_3 = {
+			add_unrest = 10
+			add_devastation = 20
+		}
+	}
+	option = {
+		name = EDG_BOHDisasterEvents.350.cc
+		EDG_BOH_tarot_influence_effect = {
+			grail = -5
+			tabor = -5
+		}
+		EDG_BOH_tarot_resource_effect = {
+			morale = -10
+			supply = -10
+		}
+		custom_tooltip = EDG_SPACE_TT
+		add_prestige = -15
+		add_war_exhaustion = 2
+		event_target:EDG_BOH_tarot_prov_1 = {
+			add_local_autonomy = 30
+			add_unrest = 8
+			add_devastation = 15
+		}
+		event_target:EDG_BOH_tarot_prov_2 = {
+			add_local_autonomy = 30
+			add_unrest = 8
+			add_devastation = 15
+		}
+		event_target:EDG_BOH_tarot_prov_3 = {
+			add_local_autonomy = 30
+			add_unrest = 8
+			add_devastation = 15
+		}
+		add_disaster_modifier = {
+			name = EDG_BOH_tarot_m_border_unrest
+			duration = 1095
+			disaster = EDG_BOH_inversion_of_tarot
+		}
+	}
+}
+
+country_event = {
+	id = EDG_BOHDisasterEvents.351
+	is_triggered_only = yes
+	title = EDG_BOHDisasterEvents.351.name
+	fire_only_once = yes
+	desc = EDG_BOHDisasterEvents.351.desc
+	picture = CULTURE_eventPicture
+	goto = EDG_BOH_tarot_prov
+
+	trigger = {
+		EDG_BOH_tarot_disaster_active_trigger = yes
+		any_owned_province = {
+			has_province_modifier = EDG_BOH_bohemian_settlers
+		}
+	}
+
+	immediate = {
+		random_owned_province = {
+			limit = {
+				has_province_modifier = EDG_BOH_bohemian_settlers
+			}
+			save_event_target_as = EDG_BOH_tarot_prov
+		}
+	}
+
+	option = {
+		name = EDG_BOHDisasterEvents.351.aa
+		trigger = {
+			has_country_flag = EDG_BOH_tarot_support_tabor_flag
+		}
+		EDG_BOH_tarot_influence_effect = {
+			grail = -5
+			tabor = 8
+		}
+		EDG_BOH_tarot_resource_effect = {
+			morale = 10
+			manpower = 10
+		}
+		custom_tooltip = EDG_SPACE_TT
+		add_prestige = 10
+		event_target:EDG_BOH_tarot_prov = {
+			change_culture = czech
+			remove_province_modifier = EDG_BOH_bohemian_settlers
+			add_base_manpower = 1
+			add_unrest = 4
+		}
+	}
+	option = {
+		name = EDG_BOHDisasterEvents.351.bb
+		trigger = {
+			has_country_flag = EDG_BOH_tarot_support_grail_flag
+		}
+		EDG_BOH_tarot_influence_effect = {
+			grail = 8
+			tabor = -5
+		}
+		EDG_BOH_tarot_resource_effect = {
+			morale = -10
+			manpower = -10
+		}
+		custom_tooltip = EDG_SPACE_TT
+		add_prestige = -10
+		add_dip_power = -30
+		event_target:EDG_BOH_tarot_prov = {
+			remove_province_modifier = EDG_BOH_bohemian_settlers
+			add_unrest = 8
+			add_devastation = 15
+		}
+	}
+}
+
+country_event = {
+	id = EDG_BOHDisasterEvents.352
+	is_triggered_only = yes
+	title = EDG_BOHDisasterEvents.352.name
+	fire_only_once = yes
+	desc = EDG_BOHDisasterEvents.352.desc
+	picture = RELIGIOUS_WARS_eventPicture
+
+	trigger = {
+		EDG_BOH_tarot_disaster_active_trigger = yes
+		any_owned_province = {
+			NOT = { religion = hussite }
+		}
+		has_country_flag = EDG_BOH_tarot_state_tabor_flag
+	}
+
+	option = {
+		name = EDG_BOHDisasterEvents.352.aa
+		trigger = {
+			has_country_flag = EDG_BOH_tarot_support_tabor_flag
+		}
+		EDG_BOH_tarot_influence_effect = {
+			grail = -5
+			tabor = 5
+		}
+		EDG_BOH_tarot_resource_effect = {
+			morale = 20
+		}
+		custom_tooltip = EDG_SPACE_TT
+		add_church_power = 50
+		add_dip_power = -50
+		every_owned_province = {
+			limit = {
+				NOT = { religion = hussite }
+			}
+			add_devastation = 10
+			add_province_modifier = { name = EDG_BOH_tarot_p_iconoclasm duration = 1095 }
+		}
+	}
+	option = {
+		name = EDG_BOHDisasterEvents.352.bb
+		trigger = {
+			has_country_flag = EDG_BOH_tarot_support_grail_flag
+		}
+		EDG_BOH_tarot_influence_effect = {
+			tabor = -15
+		}
+		EDG_BOH_tarot_resource_effect = {
+			morale = -15
+			supply = -10
+		}
+		custom_tooltip = EDG_SPACE_TT
+		add_years_of_income = -0.35
+		add_war_exhaustion = 2
+		add_prestige = -15
+		add_church_power = -30
+	}
+}
+
+country_event = {
+	id = EDG_BOHDisasterEvents.353
+	is_triggered_only = yes
+	title = EDG_BOHDisasterEvents.353.name
+	fire_only_once = yes
+	desc = EDG_BOHDisasterEvents.353.desc
+	picture = RELIGION_eventPicture
+
+	trigger = {
+		EDG_BOH_tarot_disaster_active_trigger = yes
+		calc_true_if = {
+			all_owned_province = {
+				religion = catholic
+			}
+			amount = 2
+		}
+		check_variable = { which = EDG_BOH_tarot_months_var value = 24 }
+	}
+
+	immediate = {
+		hidden_effect = {
+			every_owned_province = {
+				limit = { has_province_flag = EDG_BOH_tarot_conv_prov }
+				clr_province_flag = EDG_BOH_tarot_conv_prov
+			}
+			random_owned_province = {
+				limit = { religion = catholic }
+				set_province_flag = EDG_BOH_tarot_conv_prov
+				save_event_target_as = EDG_BOH_tarot_conv_1
+			}
+			random_owned_province = {
+				limit = {
+					religion = catholic
+					NOT = { has_province_flag = EDG_BOH_tarot_conv_prov }
+				}
+				set_province_flag = EDG_BOH_tarot_conv_prov
+				save_event_target_as = EDG_BOH_tarot_conv_2
+			}
+			every_owned_province = {
+				limit = { has_province_flag = EDG_BOH_tarot_conv_prov }
+				clr_province_flag = EDG_BOH_tarot_conv_prov
+			}
+		}
+	}
+
+	option = {
+		name = EDG_BOHDisasterEvents.353.aa
+		trigger = {
+			has_country_flag = EDG_BOH_tarot_support_tabor_flag
+		}
+		EDG_BOH_tarot_influence_effect = {
+			grail = -5
+			tabor = 5
+		}
+		EDG_BOH_tarot_resource_effect = {
+			manpower = 10
+		}
+		custom_tooltip = EDG_SPACE_TT
+		add_church_power = 25
+		add_adm_power = -50
+		event_target:EDG_BOH_tarot_conv_1 = {
+			change_religion = hussite
+			add_unrest = 10
+		}
+		event_target:EDG_BOH_tarot_conv_2 = {
+			change_religion = hussite
+			add_unrest = 10
+		}
+	}
+	option = {
+		name = EDG_BOHDisasterEvents.353.bb
+		trigger = {
+			has_country_flag = EDG_BOH_tarot_support_grail_flag
+		}
+		EDG_BOH_tarot_influence_effect = {
+			tabor = -10
+		}
+		EDG_BOH_tarot_resource_effect = {
+			morale = -15
+		}
+		custom_tooltip = EDG_SPACE_TT
+		add_years_of_income = -0.1
+		add_church_power = -25
+		add_war_exhaustion = 1.5
+		event_target:EDG_BOH_tarot_conv_1 = { add_unrest = -5 }
+		event_target:EDG_BOH_tarot_conv_2 = { add_unrest = -5 }
+	}
+}
+
+
+
+country_event = {
+	id = EDG_BOHDisasterEvents.500
+	is_triggered_only = yes
+	trigger = {
+		EDG_BOH_tarot_disaster_active_trigger = yes
+	}
+	title = EDG_BOHDisasterEvents.500.name
+	fire_only_once = yes
+	desc = EDG_BOHDisasterEvents.500.desc
+	picture = CIVIL_WAR_eventPicture
+	option = {
+		name = EDG_BOHDisasterEvents.500.aa
+		custom_tooltip = EDG_BOHDisasterEvents.500.aa.tt
+	}
+	after = {
+		hidden_effect = {
+			country_event = {
+				id = EDG_BOHDisasterEvents.501
+				days = 240
+				random = 60
+			}
+		}
+	}
+}
+
+country_event = {
+	id = EDG_BOHDisasterEvents.501
+	is_triggered_only = yes
+	trigger = {
+		EDG_BOH_tarot_disaster_active_trigger = yes
+	}
+	title = EDG_BOHDisasterEvents.501.name
+	fire_only_once = yes
+	desc = EDG_BOHDisasterEvents.501.desc
+	picture = BURGHER_ESTATE_UPSET_eventPicture
+	option = {
+		name = EDG_BOHDisasterEvents.501.aa
+		trigger = {
+			has_country_flag = EDG_BOH_tarot_support_grail_flag
+		}
+		custom_tooltip = EDG_BOHDisasterEvents.501.aa.tt
+		EDG_BOH_tarot_influence_effect = {
+			grail = 15
+			tabor = -10
+		}
+		EDG_BOH_tarot_resource_effect = {
+			supply = 10
+			manpower = 5
+		}
+	}
+	option = {
+		name = EDG_BOHDisasterEvents.501.bb
+		trigger = {
+			has_country_flag = EDG_BOH_tarot_support_tabor_flag
+		}
+		custom_tooltip = EDG_BOHDisasterEvents.501.bb.tt
+		EDG_BOH_tarot_influence_effect = {
+			grail = -10
+			tabor = 15
+		}
+		EDG_BOH_tarot_resource_effect = {
+			morale = 10
+			manpower = 15
+		}
+	}
+	after = {
+		hidden_effect = {
+			country_event = {
+				id = EDG_BOHDisasterEvents.502
+				days = 240
+				random = 60
+			}
+		}
+	}
+}
+
+country_event = {
+	id = EDG_BOHDisasterEvents.502
+	is_triggered_only = yes
+	trigger = {
+		EDG_BOH_tarot_disaster_active_trigger = yes
+	}
+	title = EDG_BOHDisasterEvents.502.name
+	fire_only_once = yes
+	desc = EDG_BOHDisasterEvents.502.desc
+	picture = BATTLE_eventPicture
+	# 弹出前把敌方三项数值记入变量，供选项提示显示与点击开战时的判定读取
+	immediate = {
+	hidden_effect = {
+		EDG_BOH_tarot_battle_prepare_effect = {
+			morale = 30
+			supply = 30
+			manpower = 30
+		}
+	}
+	}
+	option = {
+		name = EDG_BOHDisasterEvents.502.aa
+		# 敌方数值已在弹出时写入变量；己方数值的提示与判定都在点击时取值，挂着本窗口去决议里改调配值后，重新悬停即是新数值
+		EDG_BOH_tarot_battle_effect = {
+			grail_win = 503
+			tabor_win = 504
+		}
+	}
+	after = {
+		hidden_effect = {
+			country_event = {
+				id = EDG_BOHDisasterEvents.505
+				days = 240
+				random = 60
+			}
+		}
+	}
+}
+
+country_event = {
+	id = EDG_BOHDisasterEvents.503
+	is_triggered_only = yes
+	trigger = {
+		EDG_BOH_tarot_disaster_active_trigger = yes
+	}
+	title = EDG_BOHDisasterEvents.503.name
+	fire_only_once = yes
+	desc = EDG_BOHDisasterEvents.503.desc
+	picture = LAND_MILITARY_eventPicture
+	option = {
+		name = EDG_BOHDisasterEvents.503.aa
+		custom_tooltip = EDG_BOHDisasterEvents.503.aa.tt
+		EDG_BOH_tarot_influence_effect = {
+			grail = 12
+			tabor = -8
+		}
+	}
+}
+
+country_event = {
+	id = EDG_BOHDisasterEvents.504
+	is_triggered_only = yes
+	trigger = {
+		EDG_BOH_tarot_disaster_active_trigger = yes
+	}
+	title = EDG_BOHDisasterEvents.504.name
+	fire_only_once = yes
+	desc = EDG_BOHDisasterEvents.504.desc
+	picture = BATTLE_eventPicture
+	option = {
+		name = EDG_BOHDisasterEvents.504.aa
+		custom_tooltip = EDG_BOHDisasterEvents.504.aa.tt
+		EDG_BOH_tarot_influence_effect = {
+			grail = -8
+			tabor = 12
+		}
+	}
+}
+
+country_event = {
+	id = EDG_BOHDisasterEvents.505
+	is_triggered_only = yes
+	trigger = {
+		EDG_BOH_tarot_disaster_active_trigger = yes
+	}
+	title = EDG_BOHDisasterEvents.505.name
+	fire_only_once = yes
+	desc = EDG_BOHDisasterEvents.505.desc
+	picture = MILITARY_CAMP_eventPicture
+	immediate = {
+	hidden_effect = {
+		EDG_BOH_tarot_battle_prepare_effect = {
+			morale = 35
+			supply = 40
+			manpower = 35
+		}
+	}
+	}
+	option = {
+		name = EDG_BOHDisasterEvents.505.aa
+		EDG_BOH_tarot_battle_effect = {
+			grail_win = 506
+			tabor_win = 507
+		}
+	}
+	after = {
+		hidden_effect = {
+			country_event = {
+				id = EDG_BOHDisasterEvents.508
+				days = 240
+				random = 60
+			}
+		}
+	}
+}
+
+country_event = {
+	id = EDG_BOHDisasterEvents.506
+	is_triggered_only = yes
+	trigger = {
+		EDG_BOH_tarot_disaster_active_trigger = yes
+	}
+	title = EDG_BOHDisasterEvents.506.name
+	fire_only_once = yes
+	desc = EDG_BOHDisasterEvents.506.desc
+	picture = WOUNDED_SOLDIERS_eventPicture
+	option = {
+		name = EDG_BOHDisasterEvents.506.aa
+		custom_tooltip = EDG_BOHDisasterEvents.506.aa.tt
+		EDG_BOH_tarot_influence_effect = {
+			grail = 15
+			tabor = -10
+		}
+	}
+}
+
+country_event = {
+	id = EDG_BOHDisasterEvents.507
+	is_triggered_only = yes
+	trigger = {
+		EDG_BOH_tarot_disaster_active_trigger = yes
+	}
+	title = EDG_BOHDisasterEvents.507.name
+	fire_only_once = yes
+	desc = EDG_BOHDisasterEvents.507.desc
+	picture = VILLAGE_BURNING_eventPicture
+	option = {
+		name = EDG_BOHDisasterEvents.507.aa
+		custom_tooltip = EDG_BOHDisasterEvents.507.aa.tt
+		EDG_BOH_tarot_influence_effect = {
+			grail = -10
+			tabor = 15
+		}
+	}
+}
+
+country_event = {
+	id = EDG_BOHDisasterEvents.508
+	is_triggered_only = yes
+	trigger = {
+		EDG_BOH_tarot_disaster_active_trigger = yes
+	}
+	title = EDG_BOHDisasterEvents.508.name
+	fire_only_once = yes
+	desc = EDG_BOHDisasterEvents.508.desc
+	picture = VILLAGE_RAIDED_eventPicture
+	option = {
+		name = EDG_BOHDisasterEvents.508.aa
+		trigger = {
+			has_country_flag = EDG_BOH_tarot_support_grail_flag
+		}
+		custom_tooltip = EDG_BOHDisasterEvents.508.aa.tt
+		EDG_BOH_tarot_influence_effect = {
+			grail = 8
+			tabor = -6
+		}
+		EDG_BOH_tarot_resource_effect = {
+			supply = 40
+		}
+	}
+	option = {
+		name = EDG_BOHDisasterEvents.508.bb
+		trigger = {
+			has_country_flag = EDG_BOH_tarot_support_tabor_flag
+		}
+		custom_tooltip = EDG_BOHDisasterEvents.508.bb.tt
+		EDG_BOH_tarot_influence_effect = {
+			grail = -6
+			tabor = 8
+		}
+		EDG_BOH_tarot_resource_effect = {
+			morale = 5
+			supply = 35
+		}
+	}
+	after = {
+		hidden_effect = {
+			country_event = {
+				id = EDG_BOHDisasterEvents.509
+				days = 240
+				random = 60
+			}
+		}
+	}
+}
+
+country_event = {
+	id = EDG_BOHDisasterEvents.509
+	is_triggered_only = yes
+	trigger = {
+		EDG_BOH_tarot_disaster_active_trigger = yes
+	}
+	title = EDG_BOHDisasterEvents.509.name
+	fire_only_once = yes
+	desc = EDG_BOHDisasterEvents.509.desc
+	picture = MILITARY_CAMP_eventPicture
+	immediate = {
+	hidden_effect = {
+		EDG_BOH_tarot_battle_prepare_effect = {
+			morale = 40
+			supply = 45
+			manpower = 40
+		}
+	}
+	}
+	option = {
+		name = EDG_BOHDisasterEvents.509.aa
+		EDG_BOH_tarot_battle_effect = {
+			grail_win = 510
+			tabor_win = 511
+		}
+	}
+	after = {
+		hidden_effect = {
+			country_event = {
+				id = EDG_BOHDisasterEvents.512
+				days = 240
+				random = 60
+			}
+		}
+	}
+}
+
+country_event = {
+	id = EDG_BOHDisasterEvents.510
+	is_triggered_only = yes
+	trigger = {
+		EDG_BOH_tarot_disaster_active_trigger = yes
+	}
+	title = EDG_BOHDisasterEvents.510.name
+	fire_only_once = yes
+	desc = EDG_BOHDisasterEvents.510.desc
+	picture = SIEGE_eventPicture
+	option = {
+		name = EDG_BOHDisasterEvents.510.aa
+		custom_tooltip = EDG_BOHDisasterEvents.510.aa.tt
+		EDG_BOH_tarot_influence_effect = {
+			grail = 15
+			tabor = -10
+		}
+	}
+}
+
+country_event = {
+	id = EDG_BOHDisasterEvents.511
+	is_triggered_only = yes
+	trigger = {
+		EDG_BOH_tarot_disaster_active_trigger = yes
+	}
+	title = EDG_BOHDisasterEvents.511.name
+	fire_only_once = yes
+	desc = EDG_BOHDisasterEvents.511.desc
+	picture = BATTLE_eventPicture
+	option = {
+		name = EDG_BOHDisasterEvents.511.aa
+		custom_tooltip = EDG_BOHDisasterEvents.511.aa.tt
+		EDG_BOH_tarot_influence_effect = {
+			grail = -10
+			tabor = 15
+		}
+	}
+}
+
+country_event = {
+	id = EDG_BOHDisasterEvents.512
+	is_triggered_only = yes
+	trigger = {
+		EDG_BOH_tarot_disaster_active_trigger = yes
+	}
+	title = EDG_BOHDisasterEvents.512.name
+	fire_only_once = yes
+	desc = EDG_BOHDisasterEvents.512.desc
+	picture = PROTESTANT_CATHOLIC_DEBATE_eventPicture
+	option = {
+		name = EDG_BOHDisasterEvents.512.aa
+		trigger = {
+			has_country_flag = EDG_BOH_tarot_support_grail_flag
+		}
+		custom_tooltip = EDG_BOHDisasterEvents.512.aa.tt
+		EDG_BOH_tarot_influence_effect = {
+			grail = 8
+			tabor = -6
+		}
+		EDG_BOH_tarot_resource_effect = {
+			morale = 15
+			manpower = 5
+		}
+	}
+	option = {
+		name = EDG_BOHDisasterEvents.512.bb
+		trigger = {
+			has_country_flag = EDG_BOH_tarot_support_tabor_flag
+		}
+		custom_tooltip = EDG_BOHDisasterEvents.512.bb.tt
+		EDG_BOH_tarot_influence_effect = {
+			grail = -6
+			tabor = 8
+		}
+		EDG_BOH_tarot_resource_effect = {
+			morale = 15
+			manpower = 10
+		}
+	}
+	after = {
+		hidden_effect = {
+			country_event = {
+				id = EDG_BOHDisasterEvents.513
+				days = 240
+				random = 60
+			}
+		}
+	}
+}
+
+country_event = {
+	id = EDG_BOHDisasterEvents.513
+	is_triggered_only = yes
+	trigger = {
+		EDG_BOH_tarot_disaster_active_trigger = yes
+	}
+	title = EDG_BOHDisasterEvents.513.name
+	fire_only_once = yes
+	desc = EDG_BOHDisasterEvents.513.desc
+	picture = HARBOUR_eventPicture
+	immediate = {
+	hidden_effect = {
+		EDG_BOH_tarot_battle_prepare_effect = {
+			morale = 45
+			supply = 40
+			manpower = 45
+		}
+	}
+	}
+	option = {
+		name = EDG_BOHDisasterEvents.513.aa
+		EDG_BOH_tarot_battle_effect = {
+			grail_win = 514
+			tabor_win = 515
+		}
+	}
+	after = {
+		hidden_effect = {
+			country_event = {
+				id = EDG_BOHDisasterEvents.516
+				days = 240
+				random = 60
+			}
+		}
+	}
+}
+
+country_event = {
+	id = EDG_BOHDisasterEvents.514
+	is_triggered_only = yes
+	trigger = {
+		EDG_BOH_tarot_disaster_active_trigger = yes
+	}
+	title = EDG_BOHDisasterEvents.514.name
+	fire_only_once = yes
+	desc = EDG_BOHDisasterEvents.514.desc
+	picture = BATTLE_VISTULA_LAGOON_eventPicture
+	option = {
+		name = EDG_BOHDisasterEvents.514.aa
+		custom_tooltip = EDG_BOHDisasterEvents.514.aa.tt
+		EDG_BOH_tarot_influence_effect = {
+			grail = 18
+			tabor = -12
+		}
+	}
+}
+
+country_event = {
+	id = EDG_BOHDisasterEvents.515
+	is_triggered_only = yes
+	trigger = {
+		EDG_BOH_tarot_disaster_active_trigger = yes
+	}
+	title = EDG_BOHDisasterEvents.515.name
+	fire_only_once = yes
+	desc = EDG_BOHDisasterEvents.515.desc
+	picture = HARBOUR_eventPicture
+	option = {
+		name = EDG_BOHDisasterEvents.515.aa
+		custom_tooltip = EDG_BOHDisasterEvents.515.aa.tt
+		EDG_BOH_tarot_influence_effect = {
+			grail = -12
+			tabor = 18
+		}
+	}
+}
+
+country_event = {
+	id = EDG_BOHDisasterEvents.516
+	is_triggered_only = yes
+	trigger = {
+		EDG_BOH_tarot_disaster_active_trigger = yes
+	}
+	title = EDG_BOHDisasterEvents.516.name
+	fire_only_once = yes
+	desc = EDG_BOHDisasterEvents.516.desc
+	picture = SOLDIERS_FREEZING_eventPicture
+	option = {
+		name = EDG_BOHDisasterEvents.516.aa
+		trigger = {
+			has_country_flag = EDG_BOH_tarot_support_grail_flag
+		}
+		custom_tooltip = EDG_BOHDisasterEvents.516.aa.tt
+		EDG_BOH_tarot_influence_effect = {
+			grail = 8
+			tabor = -6
+		}
+		EDG_BOH_tarot_resource_effect = {
+			morale = 15
+			manpower = 5
+		}
+	}
+	option = {
+		name = EDG_BOHDisasterEvents.516.bb
+		trigger = {
+			has_country_flag = EDG_BOH_tarot_support_tabor_flag
+		}
+		custom_tooltip = EDG_BOHDisasterEvents.516.bb.tt
+		EDG_BOH_tarot_influence_effect = {
+			grail = -6
+			tabor = 8
+		}
+		EDG_BOH_tarot_resource_effect = {
+			morale = 10
+			supply = -15
+			manpower = 10
+		}
+	}
+	after = {
+		hidden_effect = {
+			country_event = {
+				id = EDG_BOHDisasterEvents.517
+				days = 240
+				random = 60
+			}
+		}
+	}
+}
+
+country_event = {
+	id = EDG_BOHDisasterEvents.517
+	is_triggered_only = yes
+	trigger = {
+		EDG_BOH_tarot_disaster_active_trigger = yes
+	}
+	title = EDG_BOHDisasterEvents.517.name
+	fire_only_once = yes
+	desc = EDG_BOHDisasterEvents.517.desc
+	picture = LAND_MILITARY_eventPicture
+	immediate = {
+	hidden_effect = {
+		EDG_BOH_tarot_battle_prepare_effect = {
+			morale = 55
+			supply = 55
+			manpower = 55
+		}
+	}
+	}
+	option = {
+		name = EDG_BOHDisasterEvents.517.aa
+		EDG_BOH_tarot_battle_effect = {
+			grail_win = 518
+			tabor_win = 519
+			decisive = yes
+		}
+	}
+	# 决战的胜者获得进攻权：塔波尔派获得进攻权后解锁高堡炮战（.520）决议；圣杯派获得进攻权后解锁卢日尼采河谷破垒战（.522）决议
+	after = {
+		hidden_effect = {
+			if = {
+				limit = {
+					has_country_flag = EDG_BOH_tarot_attacker_tabor_flag
+				}
+				set_country_flag = EDG_BOH_tarot_520_started_flag
+			}
+			if = {
+				limit = {
+					has_country_flag = EDG_BOH_tarot_attacker_grail_flag
+				}
+				set_country_flag = EDG_BOH_tarot_522_started_flag
+			}
+		}
+	}
+}
+
+country_event = {
+	id = EDG_BOHDisasterEvents.518
+	is_triggered_only = yes
+	trigger = {
+		EDG_BOH_tarot_disaster_active_trigger = yes
+	}
+	title = EDG_BOHDisasterEvents.518.name
+	fire_only_once = yes
+	desc = EDG_BOHDisasterEvents.518.desc
+	picture = WOUNDED_SOLDIERS_eventPicture
+	option = {
+		name = EDG_BOHDisasterEvents.518.aa
+		custom_tooltip = EDG_BOHDisasterEvents.518.aa.tt
+		EDG_BOH_tarot_influence_effect = {
+			grail = 20
+			tabor = -15
+		}
+	}
+}
+
+country_event = {
+	id = EDG_BOHDisasterEvents.519
+	is_triggered_only = yes
+	trigger = {
+		EDG_BOH_tarot_disaster_active_trigger = yes
+	}
+	title = EDG_BOHDisasterEvents.519.name
+	fire_only_once = yes
+	desc = EDG_BOHDisasterEvents.519.desc
+	picture = GENERALS_DISCUSSING_eventPicture
+	option = {
+		name = EDG_BOHDisasterEvents.519.aa
+		custom_tooltip = EDG_BOHDisasterEvents.519.aa.tt
+		EDG_BOH_tarot_influence_effect = {
+			grail = -15
+			tabor = 20
+		}
+	}
+}
+
+country_event = {
+	id = EDG_BOHDisasterEvents.520
+	is_triggered_only = yes
+	trigger = {
+		EDG_BOH_tarot_disaster_active_trigger = yes
+	}
+	title = EDG_BOHDisasterEvents.520.name
+	fire_only_once = yes
+	desc = EDG_BOHDisasterEvents.520.desc
+	picture = FORT_eventPicture
+	option = {
+		name = EDG_BOHDisasterEvents.520.aa
+		custom_tooltip = EDG_BOHDisasterEvents.520.aa.tt
+		# 预留 flag 供后续推进 EDG_BOHDisasterEvents.521（布拉格围城战）的决议判定
+		hidden_effect = {
+			set_country_flag = EDG_BOH_tarot_vysehrad_taken_flag
+		}
+	}
+}
+
+country_event = {
+	id = EDG_BOHDisasterEvents.521
+	is_triggered_only = yes
+	trigger = {
+		EDG_BOH_tarot_disaster_active_trigger = yes
+	}
+	title = EDG_BOHDisasterEvents.521.name
+	fire_only_once = yes
+	desc = EDG_BOHDisasterEvents.521.desc
+	picture = SIEGE_PRAGUE_CASTLE_eventPicture
+	option = {
+		name = EDG_DMR_flavor.page
+		hidden_effect = {
+			country_event = { id = EDG_BOHDisasterEvents.5210 }
+		}
+	}
+}
+
+country_event = {
+	id = EDG_BOHDisasterEvents.5210
+	title = EDG_BOHDisasterEvents.521.name
+	desc = EDG_BOHDisasterEvents.5210.desc
+	picture = SIEGE_PRAGUE_CASTLE_eventPicture
+	is_triggered_only = yes
+	option = {
+		name = EDG_BOHDisasterEvents.521.aa
+		EDG_BOH_tarot_war_end_effect = {
+			winner = tabor
+		}
+	}
+}
+
+country_event = {
+	id = EDG_BOHDisasterEvents.522
+	is_triggered_only = yes
+	trigger = {
+		EDG_BOH_tarot_disaster_active_trigger = yes
+	}
+	title = EDG_BOHDisasterEvents.522.name
+	fire_only_once = yes
+	desc = EDG_BOHDisasterEvents.522.desc
+	picture = BATTLE_eventPicture
+	option = {
+		name = EDG_BOHDisasterEvents.522.aa
+		custom_tooltip = EDG_BOHDisasterEvents.522.aa.tt
+		# 预留 flag 供后续推进 EDG_BOHDisasterEvents.523（塔波尔山攻防战）的决议判定
+		hidden_effect = {
+			set_country_flag = EDG_BOH_tarot_luznice_breached_flag
+		}
+	}
+}
+
+country_event = {
+	id = EDG_BOHDisasterEvents.523
+	is_triggered_only = yes
+	trigger = {
+		EDG_BOH_tarot_disaster_active_trigger = yes
+	}
+	title = EDG_BOHDisasterEvents.523.name
+	fire_only_once = yes
+	desc = EDG_BOHDisasterEvents.523.desc
+	picture = SIEGE_eventPicture
+	option = {
+		name = EDG_DMR_flavor.page
+		hidden_effect = {
+			country_event = { id = EDG_BOHDisasterEvents.5230 }
+		}
+	}
+}
+
+country_event = {
+	id = EDG_BOHDisasterEvents.5230
+	title = EDG_BOHDisasterEvents.523.name
+	desc = EDG_BOHDisasterEvents.5230.desc
+	picture = SIEGE_eventPicture
+	is_triggered_only = yes
+	option = {
+		name = EDG_BOHDisasterEvents.523.aa
+		EDG_BOH_tarot_war_end_effect = {
+			winner = grail
+		}
+	}
+}
+
+# ================= 第六次胡斯十字军前置宣战与灾难事件链 =================
+# .600：选出十字军目标（波西米亚）与十字军领袖，立即触发领袖的 .601
+country_event = {
+	id = EDG_BOHDisasterEvents.600
+	hidden = yes
+	is_triggered_only = yes
+	title = EDG_BOHDisasterEvents.600.name
+	desc = EDG_BOHDisasterEvents.600.desc
+
+	immediate = {
+		hidden_effect = {
+			save_global_event_target_as = EDG_BOH_crusade_target
+			clr_country_flag = EDG_BOH_crusade_leader_found_flag
+			if = {
+				limit = {
+					PAP = {
+						exists = yes
+						is_subject = no
+						religion = catholic
+						NOT = { tag = ROOT }
+					}
+				}
+				PAP = {
+					save_global_event_target_as = EDG_BOH_crusade_leader
+				}
+				set_country_flag = EDG_BOH_crusade_leader_found_flag
+			}
+			else_if = {
+				limit = {
+					hre_size = 1
+					emperor = {
+						exists = yes
+						is_subject = no
+						NOT = { religion = hussite }
+						NOT = { tag = ROOT }
+					}
+				}
+				emperor = {
+					save_global_event_target_as = EDG_BOH_crusade_leader
+				}
+				set_country_flag = EDG_BOH_crusade_leader_found_flag
+			}
+			else = {
+				set_variable = {
+					which = EDG_BOH_crusade_max_dev_var
+					value = -1
+				}
+				every_country = {
+					limit = {
+						is_subject = no
+						NOT = { tag = ROOT }
+						capital_scope = { continent = europe }
+						religion_group = christian
+						NOT = { religion = hussite }
+						NOT = { has_reform = peasants_republic }
+						OR = {
+							government = monarchy
+							government = theocracy
+						}
+					}
+					ROOT = {
+						export_to_variable = {
+							which = EDG_BOH_crusade_cand_dev_var
+							value = total_development
+							who = PREV
+						}
+						if = {
+							limit = {
+								check_variable = {
+									which = EDG_BOH_crusade_cand_dev_var
+									which = EDG_BOH_crusade_max_dev_var
+								}
+							}
+							set_variable = {
+								which = EDG_BOH_crusade_max_dev_var
+								which = EDG_BOH_crusade_cand_dev_var
+							}
+							set_country_flag = EDG_BOH_crusade_leader_found_flag
+							PREV = {
+								save_global_event_target_as = EDG_BOH_crusade_leader
+							}
+						}
+					}
+				}
+			}
+			if = {
+				limit = {
+					has_country_flag = EDG_BOH_crusade_leader_found_flag
+				}
+				clr_country_flag = EDG_BOH_crusade_leader_found_flag
+				event_target:EDG_BOH_crusade_leader = {
+					country_event = {
+						id = EDG_BOHDisasterEvents.601
+					}
+				}
+			}
+		}
+	}
+
+	option = {
+		name = EDG_BOHDisasterEvents.600.aa
+	}
+}
+
+# .601：领袖调度，若有合法神罗皇帝则通知皇帝，否则直接预警波西米亚
+country_event = {
+	id = EDG_BOHDisasterEvents.601
+	hidden = yes
+	is_triggered_only = yes
+	title = EDG_BOHDisasterEvents.601.name
+	desc = EDG_BOHDisasterEvents.601.desc
+
+	immediate = {
+		hidden_effect = {
+			if = {
+				limit = {
+					hre_size = 1
+					emperor = {
+						exists = yes
+						NOT = { tag = event_target:EDG_BOH_crusade_target }
+						NOT = { religion = hussite }
+					}
+				}
+				emperor = {
+					country_event = {
+						id = EDG_BOHDisasterEvents.602
+						days = 7
+					}
+				}
+			}
+			else = {
+				event_target:EDG_BOH_crusade_target = {
+					country_event = {
+						id = EDG_BOHDisasterEvents.603
+						days = 14
+					}
+				}
+			}
+		}
+	}
+
+	option = {
+		name = EDG_BOHDisasterEvents.601.aa
+	}
+}
+
+# .602：神罗皇帝参战征询
+country_event = {
+	id = EDG_BOHDisasterEvents.602
+	is_triggered_only = yes
+	title = EDG_BOHDisasterEvents.602.name
+	desc = EDG_BOHDisasterEvents.602.desc
+	picture = POPE_PREACHING_eventPicture
+
+	option = {
+		name = EDG_BOHDisasterEvents.602.aa
+		ai_chance = {
+			factor = 100
+		}
+		set_country_flag = EDG_BOH_emperor_joined_crusade_flag
+		hidden_effect = {
+			event_target:EDG_BOH_crusade_target = {
+				country_event = {
+					id = EDG_BOHDisasterEvents.603
+					days = 7
+				}
+			}
+		}
+	}
+
+	option = {
+		name = EDG_BOHDisasterEvents.602.bb
+		ai_chance = {
+			factor = 0
+		}
+		hidden_effect = {
+			event_target:EDG_BOH_crusade_target = {
+				country_event = {
+					id = EDG_BOHDisasterEvents.603
+					days = 7
+				}
+			}
+		}
+	}
+}
+
+# .603：波西米亚预警（先清盟友，7 天后领袖正式宣战）
+country_event = {
+	id = EDG_BOHDisasterEvents.603
+	is_triggered_only = yes
+	title = EDG_BOHDisasterEvents.603.name
+	desc = EDG_BOHDisasterEvents.603.desc
+	picture = RELIGIOUS_WARS_eventPicture
+
+	option = {
+		name = EDG_BOHDisasterEvents.603.aa
+		every_ally = {
+			break_alliance = root
+		}
+		hidden_effect = {
+			event_target:EDG_BOH_crusade_leader = {
+				country_event = {
+					id = EDG_BOHDisasterEvents.604
+					days = 7
+				}
+			}
+		}
+	}
+}
+
+# .604：十字军领袖正式召集第六次胡斯十字军
+country_event = {
+	id = EDG_BOHDisasterEvents.604
+	is_triggered_only = yes
+	major = yes
+	title = EDG_BOHDisasterEvents.604.name
+	desc = EDG_BOHDisasterEvents.604.desc
+	picture = RELIGIOUS_WARS_eventPicture
+
+	option = {
+		name = EDG_BOHDisasterEvents.604.aa
+		ai_chance = {
+			factor = 100
+		}
+		hidden_effect = {
+			event_target:EDG_BOH_crusade_target = {
+				every_ally = {
+					break_alliance = prev
+				}
+				if = {
+					limit = {
+						is_subject = yes
+					}
+					grant_independence = yes
+				}
+				if = {
+					limit = {
+						war_with = root
+					}
+					white_peace = root
+				}
+			}
+		}
+		declare_war_with_cb = {
+			who = event_target:EDG_BOH_crusade_target
+			casus_belli = cb_EDG_BOH_sixth_crusade
+			war_goal_province = 266
+		}
+		hidden_effect = {
+			if = {
+				limit = {
+					hre_size = 1
+					emperor = {
+						exists = yes
+						has_country_flag = EDG_BOH_emperor_joined_crusade_flag
+						NOT = { war_with = root }
+						NOT = { tag = root }
+						NOT = { tag = event_target:EDG_BOH_crusade_target }
+						NOT = { religion = hussite }
+					}
+				}
+				emperor = {
+					if = {
+						limit = {
+							alliance_with = event_target:EDG_BOH_crusade_target
+						}
+						break_alliance = event_target:EDG_BOH_crusade_target
+					}
+					join_all_offensive_wars_of = root
+				}
+			}
+			event_target:EDG_BOH_crusade_target = {
+				set_country_flag = EDG_BOH_sixth_crusade_active_flag
+				# country_event = {
+				# 	id = EDG_BOHDisasterEvents.605
+				# }
+			}
+			every_country = {
+				limit = {
+					is_subject = no
+					NOT = { tag = event_target:EDG_BOH_crusade_target }
+					NOT = { tag = root }
+					NOT = { religion = hussite }
+					NOT = { has_reform = peasants_republic }
+					NOT = { war_with = root }
+					NOT = { war_with = event_target:EDG_BOH_crusade_target }
+					OR = {
+						AND = {
+							capital_scope = { continent = europe }
+							religion = catholic
+						}
+						AND = {
+							capital_scope = { continent = europe }
+							religion_group = christian
+							OR = {
+								government = republic
+								government = monarchy
+								government = theocracy
+							}
+						}
+						is_neighbor_of = event_target:EDG_BOH_crusade_target
+						is_rival = event_target:EDG_BOH_crusade_target
+						
+					}
+				}
+				country_event = {
+					id = EDG_BOHDisasterEvents.606
+					days = 1
+					random = 180
+				}
+			}
+		}
+	}
+}
+
+# .605：波西米亚转入游击模式（加 flag 防重，避免灾难 on_start 二次弹出）
+country_event = {
+	id = EDG_BOHDisasterEvents.605
+	is_triggered_only = yes
+	title = EDG_BOHDisasterEvents.605.name
+	desc = EDG_BOHDisasterEvents.605.desc
+	picture = ANGRY_MOB_eventPicture
+
+	trigger = {
+		NOT = { has_country_flag = EDG_BOH_sixth_crusade_init_done_flag }
+	}
+
+	immediate = {
+		hidden_effect = {
+			set_country_flag = EDG_BOH_sixth_crusade_init_done_flag
+			set_country_flag = EDG_BOH_crusade_missions_active_flag
+			set_variable = {
+				which = EDG_BOH_crusade_months
+				value = 0
+			}
+			set_variable = {
+				which = EDG_BOH_crusade_month_bonus
+				value = 0
+			}
+			set_variable = {
+				which = EDG_BOH_crusade_ws_relax
+				value = 0
+			}
+			set_variable = {
+				which = EDG_BOH_guerrilla_recapture_count
+				value = 0
+			}
+			set_variable = {
+				which = EDG_BOH_guerrilla_raid_count
+				value = 0
+			}
+			every_owned_province = {
+				limit = {
+					is_core = root
+					NOT = { has_province_modifier = EDG_BOH_guerrilla_quagmire_prov }
+				}
+				add_province_modifier = {
+					name = EDG_BOH_guerrilla_quagmire_prov
+					duration = -1
+				}
+			}
+			
+		}
+	}
+
+	option = {
+		name = EDG_BOHDisasterEvents.605.aa
+		custom_tooltip = EDG_BOHDisasterEvents.605.aa.tt
+		custom_tooltip = EDG_SPACE_TT
+		swap_non_generic_missions = yes
+	}
+}
+
+# .606：受邀国决定是否加入第六次胡斯十字军
+country_event = {
+	id = EDG_BOHDisasterEvents.606
+	is_triggered_only = yes
+	title = EDG_BOHDisasterEvents.606.name
+	desc = EDG_BOHDisasterEvents.606.desc
+	picture = RELIGIOUS_WARS_eventPicture
+
+	trigger = {
+		event_target:EDG_BOH_crusade_target = {
+			OR = {
+				has_disaster = EDG_BOH_sixth_crusade
+				has_country_flag = EDG_BOH_sixth_crusade_active_flag
+			}
+			NOT = { has_country_flag = EDG_BOH_sixth_crusade_ended_flag }
+		}
+		event_target:EDG_BOH_crusade_leader = {
+			exists = yes
+			war_with = event_target:EDG_BOH_crusade_target
+		}
+		NOT = { religion = hussite }
+		NOT = { has_reform = peasants_republic }
+		NOT = { war_with = event_target:EDG_BOH_crusade_leader }
+		NOT = { war_with = event_target:EDG_BOH_crusade_target }
+	}
+
+	option = {
+		name = EDG_BOHDisasterEvents.606.aa
+		ai_chance = {
+			factor = 80
+			modifier = {
+				factor = 2
+				religion = catholic
+			}
+			modifier = {
+				factor = 2
+				is_neighbor_of = event_target:EDG_BOH_crusade_target
+			}
+			modifier = {
+				factor = 2
+				is_rival = event_target:EDG_BOH_crusade_target
+			}
+			modifier = {
+				factor = 0.05
+				OR = {
+					is_bankrupt = yes
+					war_exhaustion = 12
+				}
+			}
+		}
+		if = {
+			limit = {
+				alliance_with = event_target:EDG_BOH_crusade_target
+			}
+			break_alliance = event_target:EDG_BOH_crusade_target
+		}
+		join_all_offensive_wars_of = event_target:EDG_BOH_crusade_leader
+	}
+
+	option = {
+		name = EDG_BOHDisasterEvents.606.bb
+		ai_chance = {
+			factor = 10
+		}
+		add_prestige = -5
+	}
+}
+
+# .607：第六次十字军月度脉冲（补修正/清陆军/败北兜底/胜利阶梯判定）
+country_event = {
+	id = EDG_BOHDisasterEvents.607
+	hidden = yes
+	is_triggered_only = yes
+	title = EDG_BOHDisasterEvents.607.name
+	desc = EDG_BOHDisasterEvents.607.desc
+
+	immediate = {
+		hidden_effect = {
+			change_variable = {
+				which = EDG_BOH_crusade_months
+				value = 1
+			}
+			every_owned_province = {
+				limit = {
+					is_core = root
+					NOT = { has_province_modifier = EDG_BOH_guerrilla_quagmire_prov }
+				}
+				add_province_modifier = {
+					name = EDG_BOH_guerrilla_quagmire_prov
+					duration = -1
+				}
+			}
+			if = {
+				limit = {
+					army_size = 1
+				}
+				every_province = {
+					limit = {
+						units_in_province = root
+					}
+					kill_units = {
+						who = root
+						type = infantry
+						amount = 1000
+					}
+					kill_units = {
+						who = root
+						type = cavalry
+						amount = 1000
+					}
+					kill_units = {
+						who = root
+						type = artillery
+						amount = 1000
+					}
+				}
+			}
+			if = {
+				limit = {
+					NOT = { has_country_flag = EDG_BOH_sixth_crusade_defeat_flag }
+					266 = {
+						NOT = { controlled_by = root }
+					}
+					any_war_enemy_country = {
+						controls = 266
+					}
+				}
+				country_event = {
+					id = EDG_BOHDisasterEvents.609
+				}
+			}
+			else_if = {
+				limit = {
+					NOT = { has_country_flag = EDG_BOH_sixth_crusade_victory_flag }
+					NOT = { has_country_flag = EDG_BOH_sixth_crusade_defeat_flag }
+					controls = 266
+				}
+				set_variable = {
+					which = EDG_BOH_crusade_effective_months_tmp
+					which = EDG_BOH_crusade_months
+				}
+				change_variable = {
+					which = EDG_BOH_crusade_effective_months_tmp
+					which = EDG_BOH_crusade_month_bonus
+				}
+				if = {
+					limit = {
+						OR = {
+							check_variable = {
+								which = EDG_BOH_crusade_effective_months_tmp
+								value = 120
+							}
+							AND = {
+								OR = {
+									NOT = { has_saved_global_event_target = EDG_BOH_crusade_leader }
+									NOT = {
+										event_target:EDG_BOH_crusade_leader = {
+											exists = yes
+										}
+									}
+									NOT = {
+										event_target:EDG_BOH_crusade_leader = {
+											war_with = root
+										}
+									}
+								}
+								is_at_war = no
+								check_variable = {
+									which = EDG_BOH_crusade_effective_months_tmp
+									value = 36
+								}
+							}
+							AND = {
+								has_saved_global_event_target = EDG_BOH_crusade_leader
+								event_target:EDG_BOH_crusade_leader = {
+									exists = yes
+									war_with = root
+								}
+								OR = {
+									AND = {
+										NOT = {
+											check_variable = {
+												which = EDG_BOH_crusade_ws_relax
+												value = 15
+											}
+										}
+										OR = {
+											AND = {
+												check_variable = {
+													which = EDG_BOH_crusade_effective_months_tmp
+													value = 48
+												}
+												war_score_against = {
+													who = event_target:EDG_BOH_crusade_leader
+													value = -15
+												}
+											}
+											AND = {
+												check_variable = {
+													which = EDG_BOH_crusade_effective_months_tmp
+													value = 72
+												}
+												war_score_against = {
+													who = event_target:EDG_BOH_crusade_leader
+													value = -35
+												}
+											}
+											AND = {
+												check_variable = {
+													which = EDG_BOH_crusade_effective_months_tmp
+													value = 96
+												}
+												war_score_against = {
+													who = event_target:EDG_BOH_crusade_leader
+													value = -55
+												}
+											}
+										}
+									}
+									AND = {
+										check_variable = {
+											which = EDG_BOH_crusade_ws_relax
+											value = 15
+										}
+										NOT = {
+											check_variable = {
+												which = EDG_BOH_crusade_ws_relax
+												value = 30
+											}
+										}
+										OR = {
+											AND = {
+												check_variable = {
+													which = EDG_BOH_crusade_effective_months_tmp
+													value = 48
+												}
+												war_score_against = {
+													who = event_target:EDG_BOH_crusade_leader
+													value = -30
+												}
+											}
+											AND = {
+												check_variable = {
+													which = EDG_BOH_crusade_effective_months_tmp
+													value = 72
+												}
+												war_score_against = {
+													who = event_target:EDG_BOH_crusade_leader
+													value = -50
+												}
+											}
+											AND = {
+												check_variable = {
+													which = EDG_BOH_crusade_effective_months_tmp
+													value = 96
+												}
+												war_score_against = {
+													who = event_target:EDG_BOH_crusade_leader
+													value = -70
+												}
+											}
+										}
+									}
+									AND = {
+										check_variable = {
+											which = EDG_BOH_crusade_ws_relax
+											value = 30
+										}
+										OR = {
+											AND = {
+												check_variable = {
+													which = EDG_BOH_crusade_effective_months_tmp
+													value = 48
+												}
+												war_score_against = {
+													who = event_target:EDG_BOH_crusade_leader
+													value = -45
+												}
+											}
+											AND = {
+												check_variable = {
+													which = EDG_BOH_crusade_effective_months_tmp
+													value = 72
+												}
+												war_score_against = {
+													who = event_target:EDG_BOH_crusade_leader
+													value = -65
+												}
+											}
+											AND = {
+												check_variable = {
+													which = EDG_BOH_crusade_effective_months_tmp
+													value = 96
+												}
+												war_score_against = {
+													who = event_target:EDG_BOH_crusade_leader
+													value = -85
+												}
+											}
+										}
+									}
+								}
+							}
+						}
+					}
+					set_country_flag = EDG_BOH_sixth_crusade_victory_flag
+					country_event = {
+						id = EDG_BOHDisasterEvents.608
+					}
+				}
+			}
+		}
+	}
+
+	option = {
+		name = EDG_BOHDisasterEvents.607.aa
+	}
+}
+
+# .608：第六次十字军破产，波西米亚胜利结算
+country_event = {
+	id = EDG_BOHDisasterEvents.608
+	is_triggered_only = yes
+	major = yes
+	title = EDG_BOHDisasterEvents.608.name
+	desc = EDG_BOHDisasterEvents.608.desc
+	picture = GOOD_WITH_MONARCH_eventPicture
+
+	trigger = {
+		NOT = { has_country_flag = EDG_BOH_sixth_crusade_ended_flag }
+	}
+
+	immediate = {
+		hidden_effect = {
+			set_country_flag = EDG_BOH_sixth_crusade_ended_flag
+			clr_country_flag = EDG_BOH_sixth_crusade_active_flag
+			clr_country_flag = EDG_BOH_crusade_missions_active_flag
+			clr_country_flag = EDG_BOH_tapol_theater_2_flag
+			clr_country_flag = EDG_BOH_tapol_theater_3_flag
+			clr_country_flag = EDG_BOH_tapol_theater_4_flag
+			clr_country_flag = EDG_BOH_tapol_theater_5_flag
+			clr_country_flag = EDG_BOH_tapol_theater_locked_flag
+			if = {
+				limit = {
+					OR = {
+						has_country_flag = EDG_BOH_tapol_government_flag
+						has_reform = EDG_BOH_commune_of_tabor
+						has_reform = EDG_BOH_picart_commune
+					}
+				}
+				set_country_flag = EDG_BOH_tapol_conquest_missions_flag
+			}
+		}
+	}
+
+	option = {
+		name = EDG_BOHDisasterEvents.608.aa
+		if = {
+			limit = {
+				is_at_war = yes
+			}
+			every_war_enemy_country = {
+				white_peace = root
+			}
+		}
+		hidden_effect = {
+			every_owned_province = {
+				limit = {
+					has_province_modifier = EDG_BOH_guerrilla_quagmire_prov
+				}
+				remove_province_modifier = EDG_BOH_guerrilla_quagmire_prov
+			}
+		}
+		custom_tooltip = EDG_BOHDisasterEvents.608.aa.tt
+		swap_non_generic_missions = yes
+	}
+}
+
+# .609：布拉格陷落，波西米亚战败灭国
+country_event = {
+	id = EDG_BOHDisasterEvents.609
+	is_triggered_only = yes
+	major = yes
+	title = EDG_BOHDisasterEvents.609.name
+	desc = EDG_BOHDisasterEvents.609.desc
+	picture = BAD_WITH_MONARCH_eventPicture
+
+	trigger = {
+		NOT = { has_country_flag = EDG_BOH_sixth_crusade_defeat_flag }
+	}
+
+	immediate = {
+		hidden_effect = {
+			set_country_flag = EDG_BOH_sixth_crusade_defeat_flag
+			set_country_flag = EDG_BOH_sixth_crusade_ended_flag
+			clr_country_flag = EDG_BOH_sixth_crusade_active_flag
+		}
+	}
+
+	option = {
+		name = EDG_BOHDisasterEvents.609.aa
+		hidden_effect = {
+			if = {
+				limit = {
+					any_war_enemy_country = {
+						controls = 266
+					}
+				}
+				random_war_enemy_country = {
+					limit = {
+						controls = 266
+					}
+					save_event_target_as = EDG_BOH_crusade_conqueror
+				}
+			}
+			else_if = {
+				limit = {
+					event_target:EDG_BOH_crusade_leader = {
+						exists = yes
+						NOT = { tag = root }
+					}
+				}
+				event_target:EDG_BOH_crusade_leader = {
+					save_event_target_as = EDG_BOH_crusade_conqueror
+				}
+			}
+			else = {
+				random_war_enemy_country = {
+					save_event_target_as = EDG_BOH_crusade_conqueror
+				}
+			}
+			every_owned_province = {
+				cede_province = event_target:EDG_BOH_crusade_conqueror
+			}
+		}
+		custom_tooltip = EDG_BOHDisasterEvents.609.aa.tt
+	}
+}
+
+# .610：第六次十字军灾难 on_end 兜底清理
+country_event = {
+	id = EDG_BOHDisasterEvents.610
+	hidden = yes
+	is_triggered_only = yes
+	title = EDG_BOHDisasterEvents.610.name
+	desc = EDG_BOHDisasterEvents.610.desc
+
+	immediate = {
+		hidden_effect = {
+			every_owned_province = {
+				limit = {
+					has_province_modifier = EDG_BOH_guerrilla_quagmire_prov
+				}
+				remove_province_modifier = EDG_BOH_guerrilla_quagmire_prov
+			}
+			set_country_flag = EDG_BOH_sixth_crusade_ended_flag
+			clr_country_flag = EDG_BOH_sixth_crusade_active_flag
+			clr_country_flag = EDG_BOH_crusade_missions_active_flag
+			if = {
+				limit = {
+					has_country_flag = EDG_BOH_sixth_crusade_victory_flag
+					NOT = { has_country_flag = EDG_BOH_sixth_crusade_defeat_flag }
+					OR = {
+						has_country_flag = EDG_BOH_tapol_government_flag
+						has_reform = EDG_BOH_commune_of_tabor
+						has_reform = EDG_BOH_picart_commune
+					}
+				}
+				clr_country_flag = EDG_BOH_tapol_theater_2_flag
+				clr_country_flag = EDG_BOH_tapol_theater_3_flag
+				clr_country_flag = EDG_BOH_tapol_theater_4_flag
+				clr_country_flag = EDG_BOH_tapol_theater_5_flag
+				clr_country_flag = EDG_BOH_tapol_theater_locked_flag
+				set_country_flag = EDG_BOH_tapol_conquest_missions_flag
+			}
+			swap_non_generic_missions = yes
+		}
+	}
+
+	option = {
+		name = EDG_BOHDisasterEvents.610.aa
+	}
+}
