@@ -227,7 +227,7 @@
 
 # 07  Hire administrative advisors
  EDGMP_events.7.t:0 "Hire an Administrative Advisor"
- EDGMP_events.7.d:0 "Choose a profession to immediately hire a level 1 administrative advisor. If we already have an administrative advisor, §Rthe current advisor will be dismissed§!."
+ EDGMP_events.7.d:0 "Choose a profession to immediately hire a level 1 administrative advisor. If we already have an administrative advisor, §Rthe current advisor will be dismissed§!.\nRecruiting an advisor aged 30 or older costs §Y[Root.EDGMP_adm_fee.GetValue]§!¤"
  EDGMP_events.7.00:0 "Back to advisor categories"
  EDGMP_events.7.00_tt:0 "Return to the advisor category menu, keeping the current advisor."
  EDGMP_events.7.01:0 "Hire Grand Vizier (Monthly Administrative Power: +1)"
@@ -277,7 +277,7 @@
 
 # 08  Hire diplomatic advisors
  EDGMP_events.8.t:0 "Hire a Diplomatic Advisor"
- EDGMP_events.8.d:0 "Choose a profession to immediately hire a level 1 diplomatic advisor. If we already have a diplomatic advisor, §Rthe current advisor will be dismissed§!."
+ EDGMP_events.8.d:0 "Choose a profession to immediately hire a level 1 diplomatic advisor. If we already have a diplomatic advisor, §Rthe current advisor will be dismissed§!.\nRecruiting an advisor aged 30 or older costs §Y[Root.EDGMP_dip_fee.GetValue]§!¤"
  EDGMP_events.8.00:0 "Back to advisor categories"
  EDGMP_events.8.00_tt:0 "Return to the advisor category menu, keeping the current advisor."
  EDGMP_events.8.01:0 "Hire Statesman (Diplomatic Reputation: +1)"
@@ -349,7 +349,7 @@
 
 # 09  Hire military advisors
  EDGMP_events.9.t:0 "Hire a Military Advisor"
- EDGMP_events.9.d:0 "Choose a profession to immediately hire a level 1 military advisor. If we already have a military advisor, §Rthe current advisor will be dismissed§!."
+ EDGMP_events.9.d:0 "Choose a profession to immediately hire a level 1 military advisor. If we already have a military advisor, §Rthe current advisor will be dismissed§!.\nRecruiting an advisor aged 30 or older costs §Y[[Root.EDGMP_mil_fee.GetValue]§!¤"
  EDGMP_events.9.00:0 "Back to advisor categories"
  EDGMP_events.9.00_tt:0 "Return to the advisor category menu, keeping the current advisor."
  EDGMP_events.9.01:0 "Hire Ghulam Commander (Monthly Military Power: +1)"

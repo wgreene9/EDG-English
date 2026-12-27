@@ -148,7 +148,7 @@ EDG_HRE_parliament_country_shield_tooltip:0 "Imperial Diet"
 EDG_HRE_proceed_at_once_parliament_button_Text:0 "Convene Diet"
 EDG_HRE_proceed_at_once_parliament_button_trigger_1_tooltip:0 "Imperial Diet is currently in session"
 EDG_HRE_proceed_at_once_parliament_button_trigger_2_tooltip:0 "The Emperor convenes the Imperial Diet every §Y5§! years"
-EDG_HRE_reform_label:0 "Minor Reforms"
+EDG_HRE_reform_label:0 "Imperial Reforms" # Minor Reforms
 
 EDG_FOI_UCI_empirical_value:0 "§YExperience Points§!"
 FOI_UCI_UI_court_label:0 "Accumulated Experience Points"

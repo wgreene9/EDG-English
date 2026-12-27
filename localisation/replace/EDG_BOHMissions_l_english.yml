@@ -96,7 +96,7 @@
 
  EDG_BOH_mission_hussites_2_12_title:0 "Silesian Industrial Zone"
  EDG_BOH_mission_hussites_2_12_desc:0 "Silesia hides rich deposits of iron ore and glass sand beneath its soil, and the trading houses of Wroclaw take in gold by the bushel every day. Sink the mines and raise the furnaces, and let Silesia become the most dazzling industrial jewel in the crown of Bohemia."
- EDG_BOH_mission_hussites_2_12.effect.tt:0 "Unlocks the government interaction §GManufacture Military Supplies§!"
+ EDG_BOH_mission_hussites_2_12.effect.tt:0 "Unlocks the government interaction §GExtract Basic Resources§!"
 
  EDG_BOH_mission_hussites_2_14_title:0 "National Narrative"
  EDG_BOH_mission_hussites_2_14_desc:0 "The scholars and poets of Bohemia have begun to write chronicles and odes in Czech, telling of the heroic deeds of the Hussite Wars. Passed from mouth to mouth in market and tavern, these tales teach every Bohemian that he belongs to a great nation, and is no longer to be looked upon as an appendage of the German states."
@@ -134,7 +134,7 @@
 
  EDG_BOH_mission_hussites_3_12_title:0 "Czech Industrial Zone"
  EDG_BOH_mission_hussites_3_12_desc:0 "The heartland of Bohemia has the densest towns and the most diligent craftsmen. Bring together the handicraft workshops of the provinces, set up manufactories, and let the industry around Prague surpass in scale all others in Central Europe."
- EDG_BOH_mission_hussites_3_12.effect.tt:0 "Unlocks the government interaction §GObtain Means of Production§!"
+ EDG_BOH_mission_hussites_3_12.effect.tt:0 "Unlocks the government interaction §GObtain Production Resources§!"
  EDG_BOH_double_development_effect.effect.tt:0 "All three kinds of development are §Gdoubled§! in the §Yprovinces highlighted by the mission§!. After doubling, §Yeach kind of development§! may not exceed §Y25§!"
 
  EDG_BOH_mission_hussites_3_13_title:0 "Prague University"
@@ -182,7 +182,7 @@
 
  EDG_BOH_mission_hussites_4_12_title:0 "Slovak Industrial Zone"
  EDG_BOH_mission_hussites_4_12_desc:0 "The copper and iron mines of Slovakia have nurtured generation upon generation of skilled craftsmen, and the mint of Kremnica is famed far and wide. Develop the industry of Slovakia, and let the wealth of its mountains flow into the treasury of Bohemia."
- EDG_BOH_mission_hussites_4_12.effect.tt:0 "Unlocks the government interaction §GExtract Basic Supplies§!"
+ EDG_BOH_mission_hussites_4_12.effect.tt:0 "Unlocks the government interaction §GManufacture Military Resources§!"
 
  EDG_BOH_mission_hussites_4_14_title:0 "Religious Function"
  EDG_BOH_mission_hussites_4_14_desc:0 "With chalice and Bible in hand, the missionaries of the Hussites have walked the length and breadth of Bohemia's villages and towns. They preach in the common tongue, that the faithful may hear the gospel for themselves. By training missionaries of true ardour, we shall carry the teachings of the chalice to the four winds."
