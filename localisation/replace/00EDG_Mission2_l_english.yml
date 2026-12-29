@@ -925,12 +925,12 @@ EDG_mission_LOT_1_19_a_tt_no:0 "£no£If our §Ystability§! is at least §M1§!
 EDG_LOT_is_friend_to_PAP_tt_yes:0 "£yes£If @PAP the Papal State has a §Gopinion§! of us reaching §M150§! and is our §Ysubject§! or §Yally§!, then"
 EDG_LOT_is_friend_to_PAP_tt_no:0 "£no£If @PAP the Papal State has a §Gopinion§! of us reaching §M150§! and is our §Ysubject§! or §Yally§!, then"
 
-EDG_papal_subjugation_free_flag_tt:0 "When @PAP the Papal State is our §Ysubject§!, we will not trigger the §Y'Papal State Calamity'§! modifier."
+EDG_papal_subjugation_free_flag_tt:0 "After making the @PAP Papal State our subject, we will be exempt from the §R-2§! diplomatic reputation penalty of §Y'Papal State Calamity'§!."
+EDG_papal_subjugation_free_flag:0 "Exempt from §Y'Papal State Calamity'§!"
+EDG_fra_papal_acceptance_tt:0 "If the @PAP Papal State accepts our demands, we will gain the following effect:\n$EDG_papal_subjugation_free_flag_tt$"
 
 EDG_Aachen_University_enable_flag:0 "Unlocked the Great Project 'Aachen University' via mission."
 EDG_mission_LOT_1_21_flag:0 "Unlocked the Great Project 'Aachen Palatine Chapel' via mission."
-
-EDG_mission_LOT_3_1_tt:0 "Lotharingia is not finished yet!!!\n\nI'm telling you it's NOT FINISHED!!!\n\nThe in-game mod announcement says it's not finished—don't play it. Lotharingia isn't even a recommended nation, and there's a non-recommended nation warning when you start the game. Stop asking why the mission tree is only half done!!! There will be an announcement or it'll become a recommended nation when it's finished.\n\nLotharingia does not have a 'Splintered Throne' event, and never will. Don't ask."
 
 EDG_form_coalition_Need_75_ae_flag_tt:0 "Countries that have not yet formed a §Rcoalition§! against us will require §G75§! points of §Raggressive expansion§! to form one."
 

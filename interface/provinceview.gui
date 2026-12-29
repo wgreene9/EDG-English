@@ -2821,7 +2821,7 @@ guiTypes = {
 				iconType = {
 					name = "EDG_city_picture_243"
 					position = { x = 58 y = -23 }
-					quadTextureSprite = "GFX_combat_terrain_urban_nottingham"
+					quadTextureSprite = "GFX_combat_terrain_urban_lincoln"
 					scripted = yes
 					alwaystransparent = yes
 				}
@@ -3106,7 +3106,7 @@ guiTypes = {
 				iconType = {
 					name = "EDG_city_picture_1224"
 					position = { x = 58 y = -23 }
-					quadTextureSprite = "GFX_combat_terrain_urban_nilefayyum"
+					quadTextureSprite = "GFX_combat_terrain_urban_gondar"
 					scripted = yes
 					alwaystransparent = yes
 				}
@@ -3220,7 +3220,7 @@ guiTypes = {
 				iconType = {
 					name = "EDG_city_picture_408"
 					position = { x = 58 y = -23 }
-					quadTextureSprite = "GFX_combat_terrain_urban_medina"
+					quadTextureSprite = "GFX_combat_terrain_urban_basra"
 					scripted = yes
 					alwaystransparent = yes
 				}
@@ -3480,7 +3480,7 @@ guiTypes = {
 				iconType = {
 					name = "EDG_city_picture_2213"
 					position = { x = 58 y = -23 }
-					quadTextureSprite = "GFX_combat_terrain_urban_antioch"
+					quadTextureSprite = "GFX_EDG_city_picture_2213"
 					scripted = yes
 					alwaystransparent = yes
 				}
@@ -3963,7 +3963,7 @@ guiTypes = {
 				iconType = {
 					name = "EDG_city_picture_113"
 					position = { x = 58 y = -23 }
-					quadTextureSprite = "GFX_combat_terrain_zurich_j2"
+					quadTextureSprite = "GFX_EDG_city_picture_113"
 					scripted = yes
 					alwaystransparent = yes
 				}
@@ -4322,7 +4322,7 @@ guiTypes = {
 				iconType = {
 					name = "EDG_city_picture_52"
 					position = { x = 58 y = -23 }
-					quadTextureSprite = "GFX_combat_terrain_urban_cotbus"
+					quadTextureSprite = "GFX_combat_terrain_urban_magdeburg"
 					scripted = yes
 					alwaystransparent = yes
 				}
@@ -4513,6 +4513,2036 @@ guiTypes = {
 					name = "EDG_city_picture_1872"
 					position = { x = 58 y = -23 }
 					quadTextureSprite = "GFX_combat_terrain_urban_ulm"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_14"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_14"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_25"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_25"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_35"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_35"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_47"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_47"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_48"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_48"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_49"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_49"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_51"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_51"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_55"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_55"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_58"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_58"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_73"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_73"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_74"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_74"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_76"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_76"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_126"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_126"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_133"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_133"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_222"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_222"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_226"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_226"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_228"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_228"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_252"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_252"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_253"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_253"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_315"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_315"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_354"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_354"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_365"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_365"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_369"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_369"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_380"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_380"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_388"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_388"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_400"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_400"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_506"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_506"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_507"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_507"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_508"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_508"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_517"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_517"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_522"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_522"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_523"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_523"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_525"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_525"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_533"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_533"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_535"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_535"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_541"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_541"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_542"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_542"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_555"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_555"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_557"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_557"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_584"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_584"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_596"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_596"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_600"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_600"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_609"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_609"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_615"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_615"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_641"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_641"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_649"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_649"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_662"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_662"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_667"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_667"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_677"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_677"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_679"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_679"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_682"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_682"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_684"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_684"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_685"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_685"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_697"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_697"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_707"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_707"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_726"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_726"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_730"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_730"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_735"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_735"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_802"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_802"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_831"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_831"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_852"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_852"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_1020"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_1020"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_1099"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_1099"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_1132"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_1132"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_1134"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_1134"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_1147"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_1147"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_1155"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_1155"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_1166"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_1166"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_1170"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_1170"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_1196"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_1196"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_1201"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_1201"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_1202"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_1202"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_1232"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_1232"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_1749"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_1749"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_1751"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_1751"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_1757"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_1757"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_1773"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_1773"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_1816"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_1816"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_1821"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_1821"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_1836"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_1836"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_1845"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_1845"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_1947"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_1947"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_1981"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_1981"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_1984"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_1984"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_1988"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_1988"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_2030"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_2030"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_2054"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_2054"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_2171"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_2171"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_2215"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_2215"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_2218"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_2218"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_2310"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_2310"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_2380"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_2380"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_2454"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_2454"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_2632"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_2632"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_2644"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_2644"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_2745"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_2745"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_2752"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_2752"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_2955"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_2955"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_2956"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_2956"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_2968"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_2968"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_2969"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_2969"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_2971"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_2971"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_2973"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_2973"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_2993"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_2993"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_2995"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_2995"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_2996"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_2996"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_4149"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_4149"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_4239"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_4239"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_4268"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_4268"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_4271"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_4271"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_4297"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_4297"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_4410"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_4410"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_4587"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_4587"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_4695"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_4695"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_4748"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_4748"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_4778"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_4778"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_4831"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_4831"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_236_dev_0"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_236_dev_0"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_236_dev_35"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_236_dev_35"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_50_dev_0"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_50_dev_0"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_50_dev_30"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_50_dev_30"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_217_dev_0"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_217_dev_0"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_217_dev_35"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_217_dev_35"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_379_dev_20"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_379_dev_20"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_379_dev_35"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_379_dev_35"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_384_dev_20"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_384_dev_20"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_280_dev_0"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_280_dev_0"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_280_dev_35"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_280_dev_35"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_126_dev_0"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_126_dev_0"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_596_dev_0"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_596_dev_0"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_1134_dev_20"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_1134_dev_20"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_1132_dev_0"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_1132_dev_0"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_385_dev_30"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_385_dev_30"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_507_dev_0"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_507_dev_0"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_386"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_386"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_4288"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_4288"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_1095"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_1095"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_484"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_484"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_965"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_965"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_968"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_968"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_893"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_893"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_1177"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_1177"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_756"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_756"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_763"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_763"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_778"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_778"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_248_edinburgh"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_248_edinburgh"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_4370_cambridge_j2"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_4370_cambridge_j2"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_235_kent"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_235_kent"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_227_lisboa"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_227_lisboa"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_231_porto"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_231_porto"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_219_combat_terrain_toledo"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_219_combat_terrain_toledo"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_341_tunis"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_341_tunis"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_358_alexandria"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_358_alexandria"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_390_sanaa"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_390_sanaa"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_382_damascus"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_382_damascus"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_377_aleppo"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_377_aleppo"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_411_mosul"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_411_mosul"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_410_baghdad"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_410_baghdad"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_408_basra"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_408_basra"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_1849_hama"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_1849_hama"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_142_corfu"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_142_corfu"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_257_warsaw"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_257_warsaw"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_260_lublin"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_260_lublin"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_254_posnan_j3"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_254_posnan_j3"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_416_tabriz_j"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_416_tabriz_j"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_428_tehran_j4"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_428_tehran_j4"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_61_dresden"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_61_dresden"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_266_praga"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_266_praga"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_523_lucknow"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_523_lucknow"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_600_ayutthaya_ai_j5"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_600_ayutthaya_ai_j5"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_137_ragusa"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_137_ragusa"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_262_krakau"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_262_krakau"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_338_mitija_algiers"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_338_mitija_algiers"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_21_halogaland"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_21_halogaland"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_1099_socotra"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_1099_socotra"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_386_asir_j4"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_386_asir_j4"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_125_palermo"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_125_palermo"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_454_samarkand"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_454_samarkand"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_310_novgorod"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_310_novgorod"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_134_vienna_j"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_134_vienna_j"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_134_combat_terrain_vienna"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_134_combat_terrain_vienna"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_1170_mbanza_kongo_j1"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_1170_mbanza_kongo_j1"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_1170_mbanza_kongo_j4"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_1170_mbanza_kongo_j4"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_151_combat_terrain_constantinople"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_151_combat_terrain_constantinople"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_118_combat_terrain_rome"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_118_combat_terrain_rome"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_146_combat_terrain_athens"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_146_combat_terrain_athens"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_112_combat_terrain_venice"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_112_combat_terrain_venice"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_385_combat_terrain_mecca"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_385_combat_terrain_mecca"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_365_mountsinai"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_365_mountsinai"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_33_saint_petersburg"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_33_saint_petersburg"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_295_moscow"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_295_moscow"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_852_combat_terrain_tenochtitlan"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_852_combat_terrain_tenochtitlan"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_522_old_delhi_j1"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_522_old_delhi_j1"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_50_berlin_j2"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_50_berlin_j2"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_217_madrid_j"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_217_madrid_j"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_236_london_j1"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_236_london_j1"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_384_medina"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_384_medina"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_558_patna_j"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_558_patna_j"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_564_dhaka"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_564_dhaka"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_2210_kermanshah"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_2210_kermanshah"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_844_zaachila_j3"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_844_zaachila_j3"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_847_tututepec_j"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_847_tututepec_j"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_617_kuturaja_j"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_617_kuturaja_j"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_147_larissa"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_147_larissa"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_4128_brasov"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_4128_brasov"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_1832_generic_japanese_temple"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_1832_generic_japanese_temple"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_1029_mount_fuji"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_1029_mount_fuji"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_2743_mount_paektu"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_2743_mount_paektu"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_809_pachacamac_j3"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_809_pachacamac_j3"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_628_trowulan_j2"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_628_trowulan_j2"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_698_chinese_wall"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_698_chinese_wall"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_807_machu_pichu"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_807_machu_pichu"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_city_picture_379_combat_terrain_jerusalem"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_city_picture_379_combat_terrain_jerusalem"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_landscape_bremervoerde"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_landscape_bremervoerde"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_landscape_oppland_j2"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_landscape_oppland_j2"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_landscape_vestjylland"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_landscape_vestjylland"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_landscape_ostjylland"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_landscape_ostjylland"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_landscape_steiermark"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_landscape_steiermark"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_landscape_hebrids"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_landscape_hebrids"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_landscape_tir_coghain"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_landscape_tir_coghain"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_landscape_irish_woods_j"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_landscape_irish_woods_j"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_landscape_scottish_highlands"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_landscape_scottish_highlands"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_landscape_sweden_forest"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_landscape_sweden_forest"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_landscape_thuringen"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_landscape_thuringen"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_landscape_bohemian_highlands"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_landscape_bohemian_highlands"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_landscape_bohemian_grasland"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_landscape_bohemian_grasland"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_landscape_bohemian_forest"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_landscape_bohemian_forest"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_landscape_alpine_j"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_landscape_alpine_j"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_landscape_alpine_j3"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_landscape_alpine_j3"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_landscape_alpine_j9"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_landscape_alpine_j9"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_landscape_carpathian_mountains_j4"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_landscape_carpathian_mountains_j4"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_landscape_pyrenees_j"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_landscape_pyrenees_j"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_landscape_pyrenees_j3"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_landscape_pyrenees_j3"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_landscape_tuscan_hills_j1"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_landscape_tuscan_hills_j1"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_landscape_tuscan_hills_j3"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_landscape_tuscan_hills_j3"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_landscape_sibillini_j1"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_landscape_sibillini_j1"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_landscape_sibillini_j6"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_landscape_sibillini_j6"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_landscape_turkish_highlands_j1"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_landscape_turkish_highlands_j1"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_landscape_rifmountains"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_landscape_rifmountains"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_landscape_atlas_j1"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_landscape_atlas_j1"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_landscape_atlas_j2"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_landscape_atlas_j2"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_landscape_hautesplaines"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_landscape_hautesplaines"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_landscape_ethiopian_highlands_j6"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_landscape_ethiopian_highlands_j6"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_landscape_ethiopian_mountains_j"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_landscape_ethiopian_mountains_j"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_landscape_guinean_forests_j"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_landscape_guinean_forests_j"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_landscape_congo_rainforest_j"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_landscape_congo_rainforest_j"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_landscape_midian_j4"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_landscape_midian_j4"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_landscape_midian_j6"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_landscape_midian_j6"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_landscape_desert_mountains_j"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_landscape_desert_mountains_j"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_landscape_combat_terrain_desert"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_landscape_combat_terrain_desert"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_landscape_combat_terrain_very_drylands"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_landscape_combat_terrain_very_drylands"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_landscape_dry_zagros_j1"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_landscape_dry_zagros_j1"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_landscape_dry_zagros_j3"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_landscape_dry_zagros_j3"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_landscape_grassy_zagros_j1"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_landscape_grassy_zagros_j1"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_landscape_grassy_zagros_j8"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_landscape_grassy_zagros_j8"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_landscape_luscious_zagros_j"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_landscape_luscious_zagros_j"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_landscape_luscious_zagros_j1"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_landscape_luscious_zagros_j1"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_landscape_afghan_j3"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_landscape_afghan_j3"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_landscape_arid_mountains_j1"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_landscape_arid_mountains_j1"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_landscape_arid_highlands_jfinal"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_landscape_arid_highlands_jfinal"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_landscape_kashmir_mountains_j1"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_landscape_kashmir_mountains_j1"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_landscape_himalaya"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_landscape_himalaya"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_landscape_tibetan_j10"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_landscape_tibetan_j10"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_landscape_tibetan_j17"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_landscape_tibetan_j17"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_landscape_indian_jungle_j"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_landscape_indian_jungle_j"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_landscape_westernghats"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_landscape_westernghats"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_landscape_westernghats2"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_landscape_westernghats2"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_landscape_bjerge_i_sumatra"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_landscape_bjerge_i_sumatra"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_landscape_borneo_rainforest_j"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_landscape_borneo_rainforest_j"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_landscape_chinese_hills"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_landscape_chinese_hills"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_landscape_changbai_j1"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_landscape_changbai_j1"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_landscape_manchurian_mountains_j"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_landscape_manchurian_mountains_j"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_landscape_mongol_mountains_j"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_landscape_mongol_mountains_j"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_landscape_combat_terrain_steppe"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_landscape_combat_terrain_steppe"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_landscape_japanese_farmland"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_landscape_japanese_farmland"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_landscape_japanese_highlands"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_landscape_japanese_highlands"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_landscape_australian_woods_j1"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_landscape_australian_woods_j1"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_landscape_ural_mountains"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_landscape_ural_mountains"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_landscape_combat_terrain_arctic"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_landscape_combat_terrain_arctic"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_landscape_combat_terrain_plains"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_landscape_combat_terrain_plains"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_landscape_combat_terrain_jungle"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_landscape_combat_terrain_jungle"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_landscape_combat_terrain_arctic_ice"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_landscape_combat_terrain_arctic_ice"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_landscape_rocky_mountains"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_landscape_rocky_mountains"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_landscape_appalachian"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_landscape_appalachian"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_landscape_coast_america"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_landscape_coast_america"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_landscape_mexican_mountains_j1"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_landscape_mexican_mountains_j1"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_landscape_amazon_rainforest_j"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_landscape_amazon_rainforest_j"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_landscape_dry_andes_j"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_landscape_dry_andes_j"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_landscape_tropical_andes_j"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_landscape_tropical_andes_j"
+					scripted = yes
+					alwaystransparent = yes
+				}
+				iconType = {
+					name = "EDG_landscape_combat_terrain_marsh_mee"
+					position = { x = 58 y = -23 }
+					quadTextureSprite = "GFX_EDG_landscape_combat_terrain_marsh_mee"
 					scripted = yes
 					alwaystransparent = yes
 				}

@@ -432,7 +432,7 @@ country_event = {
 	id = EDG_DMR_flavor.21
 	title = EDG_DMR_flavor.21.t
 	desc = EDG_DMR_flavor.21.d
-	picture = hellas_dependence_eventPicture
+	picture = CULTURE_eventPicture
 	is_triggered_only = yes
 	fire_only_once = yes
 	immediate = {
@@ -516,7 +516,7 @@ country_event = {
 	id = EDG_DMR_flavor.23
 	title = EDG_DMR_flavor.23.t
 	desc = EDG_DMR_flavor.23.d
-	picture = hellas_dependence_eventPicture
+	picture = INVENTION_eventPicture
 	is_triggered_only = yes
 	fire_only_once = yes
 	immediate = {
@@ -599,7 +599,7 @@ country_event = {
 	id = EDG_DMR_flavor.25
 	title = EDG_DMR_flavor.25.t
 	desc = EDG_DMR_flavor.25.d
-	picture = hellas_dependence_eventPicture
+	picture = REVOLUTION_eventPicture
 	fire_only_once = yes
 	is_triggered_only = yes
 	immediate = {
@@ -2040,7 +2040,10 @@ country_event = {
 			limit = {
 				is_lesser_in_union = no
 				is_subject = no
+				NOT = { war_with = DMR }
+				NOT = { tag = TOV }
 			}
+			set_country_flag = EDG_DMR_tarot_attacker
 			declare_war_with_cb = {
 				who = DMR
 				casus_belli = cb_annex
@@ -2063,8 +2066,13 @@ country_event = {
 	option = {
 		name = EDG_DMR_flavor.77.aa
 		custom_tooltip = EDG_DMR_card_21_tt
-		every_neighbor_country = {
-			white_peace = DMR
+		every_country = {
+			limit = { has_country_flag = EDG_DMR_tarot_attacker }
+			clr_country_flag = EDG_DMR_tarot_attacker
+			if = {
+				limit = { war_with = DMR }
+				white_peace = DMR
+			}
 		}
 		country_event = {
 			id = EDG_DMR_play.2

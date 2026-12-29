@@ -8519,7 +8519,7 @@ country_event = {
   id = flavor_tur.274
   title = flavor_tur.274.t
   desc = flavor_tur.274.desc
-  picture = MOSQUE_HAGIA_SOPHIA_eventPicture
+  picture = CONSTANTINOPLE_eventPicture
   fire_only_once = yes
   trigger = {
     OR = {
@@ -8666,7 +8666,14 @@ country_event = {
   id = flavor_tur.277
   title = flavor_tur.277.t
   desc = flavor_tur.277.desc
-  picture = CONQUERER_eventPicture
+  picture = {
+    trigger = { has_dlc = "Domination" }
+    picture = CONQUEROR_eventPicture
+  }
+  picture = {
+    trigger = { NOT = { has_dlc = "Domination" } }
+    picture = CONQUEST_eventPicture
+  }
   fire_only_once = yes
   trigger = {
     OR = {

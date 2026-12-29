@@ -434,6 +434,8 @@ EDG_confusion_school_events_0_10:0 "We must choose the Zhengan School."
 #Muwahhidun (Almohad) School
 muslim_school_events.20.i:0 "We shall certainly revere the Muwahhidun."
 muwashid_school:0 "Muwahhidun"
+allows_every_time_invite_of_muwashid_school:0 "$muwashid_school$"
+muwashid_school_bonus_tt:0 "$MODIFIER_WARSCORE_COST_VS_OTHER_RELIGION$ §G-10%§!"
 muwashid_school_desc:0 "The Muwahhidun originated from a religious reform movement initiated by Ibn Tumart. The sect advocates an extreme form of monotheism (Tawhid), emphasizes the Hadith and Sunnah, and opposes the Maliki school of jurisprudence prevalent during the Almoravid period, as well as other customs inconsistent with its doctrines. Ibn Tumart saw himself as a revolutionary religious leader, proclaiming himself the Mahdi, a messianic figure. His successors also styled themselves as Caliphs, asserting their unique religious authority within Islam."
 muwashid_school_modifier:0 "Muwahhidun"
 

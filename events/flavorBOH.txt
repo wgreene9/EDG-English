@@ -32,9 +32,19 @@ country_event = {
     ai_chance = {
       factor = 20
       modifier = {
+        NOT = { OR = { has_global_flag = EDG_route_BOH_hussite has_global_flag = EDG_route_BOH_habsburg } }
         factor = 0
         has_global_flag = EDG_HAB_mission_1_5_dip_flag
       }	
+      modifier = {
+        factor = 0
+        ai = yes
+        OR = {
+          has_global_flag = EDG_route_BOH_compromise
+          has_global_flag = EDG_route_BOH_catholic
+          AND = { has_global_flag = EDG_route_BOH_habsburg any_country = { has_country_flag = EDG_HAB_flag } }
+        }
+      }
     }
     name = flavor_boh.1.a
     set_country_flag = hussite_regency_mission_flag
@@ -102,9 +112,19 @@ country_event = {
     ai_chance = {
       factor = 4
       modifier = {
+        NOT = { OR = { has_global_flag = EDG_route_BOH_compromise has_global_flag = EDG_route_BOH_habsburg } }
         factor = 0
         has_global_flag = EDG_HAB_mission_1_5_dip_flag
       }	
+      modifier = {
+        factor = 0
+        ai = yes
+        OR = {
+          has_global_flag = EDG_route_BOH_hussite
+          has_global_flag = EDG_route_BOH_catholic
+          AND = { has_global_flag = EDG_route_BOH_habsburg any_country = { has_country_flag = EDG_HAB_flag } }
+        }
+      }
     }
     name = flavor_boh.1.c
     set_country_flag = hussite_regency_mission_flag
@@ -167,9 +187,19 @@ country_event = {
     ai_chance = {
       factor = 4
       modifier = {
+        NOT = { OR = { has_global_flag = EDG_route_BOH_catholic has_global_flag = EDG_route_BOH_habsburg } }
         factor = 0
         has_global_flag = EDG_HAB_mission_1_5_dip_flag
       }	
+      modifier = {
+        factor = 0
+        ai = yes
+        OR = {
+          has_global_flag = EDG_route_BOH_hussite
+          has_global_flag = EDG_route_BOH_compromise
+          AND = { has_global_flag = EDG_route_BOH_habsburg any_country = { has_country_flag = EDG_HAB_flag } }
+        }
+      }
     }
     set_country_flag = hussite_regency_mission_flag
     set_global_flag = EDG_BOH_not_hab_king_flag
@@ -228,6 +258,15 @@ country_event = {
         OR = {
           HAB = { ai = yes }
           WUR = { ai = yes }
+        }
+      }
+      modifier = {
+        factor = 0
+        ai = yes
+        OR = {
+          has_global_flag = EDG_route_BOH_hussite
+          has_global_flag = EDG_route_BOH_compromise
+          has_global_flag = EDG_route_BOH_catholic
         }
       }
     }

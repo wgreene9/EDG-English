@@ -5239,7 +5239,7 @@ country_event = {
 	id = flavor_rus.2001
 	title = "flavor_rus.EVTNAME2001"
 	desc = "flavor_rus.EVTDESC2001"
-	picture = BYZANTINE_EAGLE_eventPicture
+	picture = BYZ_BYZANTINE_EAGLE_eventPicture
 	
 	is_triggered_only = yes
 	

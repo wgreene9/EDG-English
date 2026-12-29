@@ -1409,19 +1409,20 @@ country_event = {
 							culture = emperor
 						}
 						add_government_reform = feudalism_reform
-						#set_legacy_government = feudal_monarchy
-						# every_owned_province = {
-						# 	limit = { NOT = { has_province_flag = lowland_demanded_province } }
-						# 	add_core = BUR
-						# 	cede_province = BUR
-						# }
 					}
 				}
-				else_if = {
-					limit = {
-						owned_by = BUR
-						NOT = { region = france_region }
-					}
+      }
+      BUR = { EDG_return_cores_to_existing_countries = { limit = "has_province_flag = lowland_demanded_province" } }
+      every_province = {
+        limit = {
+          has_province_flag = lowland_demanded_province
+          owned_by = BUR
+          is_capital = no
+        }
+        if = {
+          limit = {
+            NOT = { region = france_region }
+          }
 					cede_province = emperor
 					add_core = emperor
 				}

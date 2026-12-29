@@ -1999,7 +1999,7 @@ country_event = {
   id = flavor_fra.103
   title = flavor_fra.103.t
   desc = flavor_fra.103.d
-  picture = big_castle_eventPicture
+  picture = GREAT_BUILDING_eventPicture
   is_triggered_only = yes
   option = {
     name = flavor_fra.103.a
@@ -2829,9 +2829,8 @@ country_event = {
       }
     }
     FROM = {
-      set_country_flag = general_flag_for_FU_Rome_flag
+      EDG_grant_papal_subjugation_exemption = yes
     }
-    custom_tooltip = fra_no_malus_for_vassalage_of_pope_tt
     add_country_modifier = {
       name = fra_integration_french_legal_code_modifier
       duration = 7300

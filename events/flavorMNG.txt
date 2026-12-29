@@ -1668,7 +1668,14 @@ country_event = {
 	id = flavor_mng.28
 	title = flavor_mng.28.t
 	desc = flavor_mng.28.d
-	picture = NEO_CONFUCIANISM_eventPicture
+	picture = {
+		trigger = { has_dlc = "Mandate of Heaven" }
+		picture = NEO_CONFUCIANISM_INCIDENT_eventPicture
+	}
+	picture = {
+		trigger = { NOT = { has_dlc = "Mandate of Heaven" } }
+		picture = CULTURE_eventPicture
+	}
 	is_triggered_only = yes 
 	
 	option = {

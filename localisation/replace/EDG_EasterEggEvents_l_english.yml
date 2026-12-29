@@ -1,0 +1,14 @@
+﻿l_english:
+EDG_EasterEggEvents.1.title:0 "Bian Bian Tells a Story"
+EDG_EasterEggEvents.1.desc:0 "A poet from Uzbekistan has arrived at our court, calling himself 'Shou Bian Bian', though some refer to him as 'Instructor Bian'. [Root.Monarch.GetName] is quite intrigued by the novel tales he shares."
+EDG_EasterEggEvents.1.aa:0 "Fascinating."
+EDG_EasterEggEvents.1.bb:0 "What do you mean by 'accidentally bankrupting the nation during the Golden Age'?"
+EDG_EasterEggEvents.1.cc:0 "What does 'the economic situation is stable and improving' mean?"
+EDG_EasterEggEvents.1.dd:0 "Who is this 'Bianpoleon' you speak of?"
+EDG_EasterEggEvents.1.ee:0 "Very well, very well."
+EDG_EasterEggEvents.1.ff:0 "What do you mean by 'Guan Yu descending to the mortal realm'?"
+EDG_DLC_check_event_3_d_modifier:0 "Bianpoleon"
+
+EDG_EasterEggEvents.2.title:0 "The Theologian Rule"
+EDG_EasterEggEvents.2.desc:0 "Rule is a scholar at one of our nation's universities. He is not only an excellent political theorist but also a fine literary figure, highly skilled at creating works that highlight wisdom. At a banquet, he presented the following piece to [Root.Monarch.GetTitle] [Root.Monarch.GetName]:\n\n'I sit in [Root.Capital.GetCapitalName], and the seven Prince-Electors and the Pope first kowtow to me. Then the Kings of Spain and France kowtow, followed by the Tsars of Ruthenia and Russia. Finally, the Ottoman Padishah and the Bulgarian Emperor respectfully kowtow deeply to me.'\n\nHe then said some puzzling things, like 'Entrance to the Desolate Ground,' something about lazy dogs and oxen, and a 'Constantinople Fox Fur Trading Post,' causing everyone to burst into laughter: the hall was filled with a joyful atmosphere."
+EDG_EasterEggEvents.2.aa:0 "Absurd."

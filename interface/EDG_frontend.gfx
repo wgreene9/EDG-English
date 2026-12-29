@@ -1,0 +1,87 @@
+spriteTypes = {
+    spriteType = {
+        name = "GFX_EDG_mainmenu_panel"
+        texturefile = "gfx/interface/EDG_mainmenu_panel.dds"
+        noOfFrames = 1
+    }
+    corneredTileSpriteType = {
+        name = "GFX_EDG_lobby_bg_medium"
+        texturefile = "gfx/interface/lobby_chat_bg.dds"
+        size = { x = 880 y = 172 }
+        borderSize = { x = 16 y = 16 }
+    }
+    corneredTileSpriteType = {
+        name = "GFX_EDG_lobby_bg_wide"
+        texturefile = "gfx/interface/lobby_chat_bg.dds"
+        size = { x = 960 y = 240 } # y = 172
+        borderSize = { x = 16 y = 16 }
+    }
+    # The tab bar and date picker use the same centre as the paintings.
+    # Each list row adds 100 pixels between the two fixed sections.
+    corneredTileSpriteType = {
+        name = "GFX_EDG_lobby_left_3"
+        texturefile = "gfx/interface/lobby_left_bg.dds"
+        size = { x = 352 y = 534 }
+        borderSize = { x = 48 y = 56 }
+    }
+    corneredTileSpriteType = {
+        name = "GFX_EDG_lobby_left_4"
+        texturefile = "gfx/interface/lobby_left_bg.dds"
+        size = { x = 352 y = 634 }
+        borderSize = { x = 48 y = 56 }
+    }
+    corneredTileSpriteType = {
+        name = "GFX_EDG_lobby_left_5"
+        texturefile = "gfx/interface/lobby_left_bg.dds"
+        size = { x = 352 y = 734 }
+        borderSize = { x = 48 y = 56 }
+    }
+    corneredTileSpriteType = {
+        name = "GFX_EDG_lobby_left_6"
+        texturefile = "gfx/interface/lobby_left_bg.dds"
+        size = { x = 352 y = 834 }
+        borderSize = { x = 48 y = 56 }
+    }
+    corneredTileSpriteType = {
+        name = "GFX_EDG_lobby_date_wide"
+        texturefile = "gfx/interface/lobby_date_bg.dds"
+        size = { x = 340 y = 152 }
+        borderSize = { x = 28 y = 38 }
+    }
+    spriteType = {
+        name = "GFX_EDG_bookmark_entry"
+        texturefile = "gfx/interface/bookmarks/EDG_bookmark_frame.dds"
+        noOfFrames = 3
+        loadType = "FRONTEND"
+        effectFile = "gfx/FX/EDG_bookmark_frame.lua"
+    }
+
+    # Each bookmark resolves to a single inline image, including the region name.
+    # No painting or letter is stored in a character slot replaced by Harmony.
+    spriteType = { name = "GFX_text_EDG_bm_britain" texturefile = "gfx/interface/bookmarks/EDG_bm_britain.dds" loadType = "FRONTEND" legacy_lazy_load = no }
+    spriteType = { name = "GFX_text_EDG_bm_france" texturefile = "gfx/interface/bookmarks/EDG_bm_france.dds" loadType = "FRONTEND" legacy_lazy_load = no }
+    spriteType = { name = "GFX_text_EDG_bm_iberia" texturefile = "gfx/interface/bookmarks/EDG_bm_iberia.dds" loadType = "FRONTEND" legacy_lazy_load = no }
+    spriteType = { name = "GFX_text_EDG_bm_low_countries" texturefile = "gfx/interface/bookmarks/EDG_bm_low_countries.dds" loadType = "FRONTEND" legacy_lazy_load = no }
+    spriteType = { name = "GFX_text_EDG_bm_north_germany" texturefile = "gfx/interface/bookmarks/EDG_bm_north_germany.dds" loadType = "FRONTEND" legacy_lazy_load = no }
+    spriteType = { name = "GFX_text_EDG_bm_south_germany" texturefile = "gfx/interface/bookmarks/EDG_bm_south_germany.dds" loadType = "FRONTEND" legacy_lazy_load = no }
+    spriteType = { name = "GFX_text_EDG_bm_italy" texturefile = "gfx/interface/bookmarks/EDG_bm_italy.dds" loadType = "FRONTEND" legacy_lazy_load = no }
+    spriteType = { name = "GFX_text_EDG_bm_baltic" texturefile = "gfx/interface/bookmarks/EDG_bm_baltic.dds" loadType = "FRONTEND" legacy_lazy_load = no }
+    spriteType = { name = "GFX_text_EDG_bm_eastern_europe" texturefile = "gfx/interface/bookmarks/EDG_bm_eastern_europe.dds" loadType = "FRONTEND" legacy_lazy_load = no }
+    spriteType = { name = "GFX_text_EDG_bm_rus" texturefile = "gfx/interface/bookmarks/EDG_bm_rus.dds" loadType = "FRONTEND" legacy_lazy_load = no }
+    spriteType = { name = "GFX_text_EDG_bm_balkans" texturefile = "gfx/interface/bookmarks/EDG_bm_balkans.dds" loadType = "FRONTEND" legacy_lazy_load = no }
+    spriteType = { name = "GFX_text_EDG_bm_anatolia" texturefile = "gfx/interface/bookmarks/EDG_bm_anatolia.dds" loadType = "FRONTEND" legacy_lazy_load = no }
+    spriteType = { name = "GFX_text_EDG_bm_steppe" texturefile = "gfx/interface/bookmarks/EDG_bm_steppe.dds" loadType = "FRONTEND" legacy_lazy_load = no }
+    spriteType = { name = "GFX_text_EDG_bm_iran_india" texturefile = "gfx/interface/bookmarks/EDG_bm_iran_india.dds" loadType = "FRONTEND" legacy_lazy_load = no }
+    spriteType = { name = "GFX_text_EDG_bm_maghreb" texturefile = "gfx/interface/bookmarks/EDG_bm_maghreb.dds" loadType = "FRONTEND" legacy_lazy_load = no }
+    spriteType = { name = "GFX_text_EDG_bm_egypt_levant" texturefile = "gfx/interface/bookmarks/EDG_bm_egypt_levant.dds" loadType = "FRONTEND" legacy_lazy_load = no }
+}
+
+# Reserve one line exactly as tall as the image. It contains only a space,
+# so substituting a system font cannot replace any part of a cover.
+bitmapfonts = {
+    bitmapfont = {
+        name = "EDG_bookmark_line"
+        path = "gfx/fonts/EDG_bookmark_title"
+        color = 0xffffffff
+    }
+}

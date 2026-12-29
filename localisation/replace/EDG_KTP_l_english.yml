@@ -302,31 +302,6 @@
  EDG_KTP_chapter_mission_modifier: "Statutes of Mission"
  desc_EDG_KTP_chapter_mission_modifier: ""
 
-# Achievement decisions
- EDG_KTP_achievement_brotherhood_of_orders_decision_title: "@KTP §OAchievement§!: You Had Me at 'Brother'"
- EDG_KTP_achievement_brotherhood_of_orders_decision_desc: "If we all wear the mantle of a crusading order and call one another 'brother' with every breath, then surely we ought to stand beneath one banner. Now that the @KNI§YKnights Hospitaller§!, the @TEU§YTeutonic Order§!, and the @LIV§YLivonian Order§! have all accepted the Order as their suzerain, the word 'brother' has at last become true in more than name."
-
- EDG_KTP_achievement_remember_the_old_days_decision_title: "@KTP §OAchievement§!: Remember the Old Days?" # Do You Still Remember the Old Days?
- EDG_KTP_achievement_remember_the_old_days_decision_desc: "The chronicles record only the crime of a broken alliance and a death in captivity. But in a locked drawer, a private journal bound in black leather lies in silence, beside the never-opened deed to an estate on the coast of Sousse. The almond blossoms have opened and fallen again; and the man who would not bow his head even in death left the words he never spoke in an evening at the end of February."
- EDG_KTP_achievement_remember_the_old_days_decision_tt: "Discover the truth behind §YÉtienne§!'s betrayal"
-
- EDG_KTP_achievement_how_many_divisions_does_the_pope_have_decision_title: "@KTP §OAchievement§!: He's Got How Many Divisions?" # The Pope? How Many Divisions Has He Got?
- EDG_KTP_achievement_how_many_divisions_does_the_pope_have_decision_desc: "Urgent letters from the banks of the Tiber summoned the Emperor's eagle, the lilies of France, and rivals watching like hungry tigers, until the blades of half of Europe were pointed at the white-mantled knights. But when the smoke had cleared and the drawbridge of the Castel Sant'Angelo came crashing down, the Holy See had no choice but to admit that no number of decrees sealed in lead can withstand the cavalry that rides into the Eternal City."
- EDG_KTP_achievement_how_many_divisions_france_tt: "During the disaster '§RThe Distance Between Us and Evil§!', @FRA§YFrance§! chose to join the side of the @PAP§YPapal States§!"
- EDG_KTP_achievement_how_many_divisions_emperor_tt: "During the disaster '§RThe Distance Between Us and Evil§!', the §YHoly Roman Emperor§! chose to join the side of the @PAP§YPapal States§!"
- EDG_KTP_achievement_how_many_divisions_rival_tt: "During the disaster '§RThe Distance Between Us and Evil§!', all §YRivals§! called upon by the Holy See chose to join the side of the @PAP§YPapal States§!"
- EDG_KTP_achievement_how_many_divisions_victory_tt: "Ultimately defeated the @PAP§YPapal States§! in the disaster '§RThe Distance Between Us and Evil§!'"
-
- EDG_KTP_achievement_black_friday_decision_title: "@KTP §OAchievement§!: 'Black Friday'"
- EDG_KTP_achievement_black_friday_decision_desc: "On that Friday, the thirteenth of October, 1307, the arrest warrants and seals of confiscation on the banks of the Seine all but tore the Order up by the roots. Now the cavalry of the white mantle has broken through the defences of Paris and driven the royal house of France to the brink. This time, it is Paris's turn to remember the colour of Friday."
- EDG_KTP_achievement_black_friday_decision_tt: "§YWar Score§! against @FRA§YFrance§! is at least §Y80%§!"
-
- EDG_KTP_achievement_back_in_business_decision_title: "@KTP §OAchievement§!: Back in Business"
- EDG_KTP_achievement_back_in_business_decision_desc: "From the letters of credit of the Holy Land and banking houses that spanned nations, to the island of Cyprus they once held in their own hands, the Knights Templar were always the first masters of ledger and sea lane upon the Middle Sea. Now Cyprus is once more beneath the Order's banner, and @GEN§YGenoa§! too serves the Order as a §TChartered Bank§!. With sword and with ledger alike, we have not lost our touch."
-
- EDG_KTP_achievement_no_old_man_of_the_mountain_decision_title: "@KTP §OAchievement§!: Old Man of the Mountain" # No More Old Man of the Mountain
- EDG_KTP_achievement_no_old_man_of_the_mountain_decision_desc: "From the shadow of the dagger among the mountains of the Levant to the green-bannered thrones of the Nile and the Maghrib, the old feud between the Assassins and the white-mantled knights has lasted for centuries. Now the @FDM§YFatimids§! are no more, and the mountains have fallen silent. Never again will an Old Man lurking in the shadows raise his blade against the Temple."
-
 # ========================================================================
 # 08 Province Management and Industry
 # ========================================================================

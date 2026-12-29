@@ -1364,8 +1364,8 @@ EDG_TTS_mission_3_8_tt_no:0 "£no£If our state religion is not §YCatholic§!, 
 EDG_TTS_mission_3_8_2_tt_yes:0 "£yes£If our state religion is §YCatholic§!, then"
 EDG_TTS_mission_3_8_2_tt_no:0 "£no£If our state religion is §YCatholic§!, then"
 
-EDG_Legally_holding_Rome_tt:0 "We will be able to legally hold §YRome§!."
-EDG_Legally_holding_Rome_flag:0 "We will be able to legally hold §YRome§!."
+EDG_Legally_holding_Rome_tt:0 "We can legally hold §YRome§!. We will not receive demands to return Rome when the Papal State ceases to exist."
+EDG_Legally_holding_Rome_flag:0 "Legally holding §YRome§!"
 
 EDG_TTS_mission_2_10_a_tt_yes:0 "£yes£If we complete the mission via §YAlliance§!, then"
 EDG_TTS_mission_2_10_a_tt_no:0 "£no£If we complete the mission via §YAlliance§!, then"

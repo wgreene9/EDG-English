@@ -409,7 +409,7 @@ country_event = {
 		trigger = {
 			NOT = { has_dlc = "Mare Nostrum" }
 		}
-		picture = PRAYING_evenPicture
+		picture = PRAYING_eventPicture
 	}
 
 	fire_only_once = yes

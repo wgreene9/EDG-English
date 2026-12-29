@@ -3468,6 +3468,7 @@ french_missions_3_continuation_after_hre_missions = {
         }
       }
       custom_tooltip = fra_event_insight_120_tt
+      custom_tooltip = EDG_fra_papal_acceptance_tt
       custom_tooltip = fra_alternatively_modify_golden_march_and_tt
       hidden_effect = {
         if = {
@@ -3636,7 +3637,7 @@ french_missions_3_normal_continued = {
         change_province_name = "La Manche"
       }
       1269 = {
-        change_province_name = "Basse-Côte"
+        change_province_name = "Basse-Cï¿½te"
       }
       add_country_modifier = {
         name = fra_channel_dominance_modifier
@@ -4377,7 +4378,15 @@ french_missions_4_italian = {
           duration = -1
         }
       }
-      custom_tooltip = fra_restraint_wont_cost_pi_and_no_dip_penalty_and_ruler_papal_puppetmaster_tt
+      if = {
+        limit = { religion = catholic }
+        custom_tooltip = EDG_TTS_mission_3_8_2_tt_yes
+      }
+      else = { custom_tooltip = EDG_TTS_mission_3_8_2_tt_no }
+      tooltip = {
+        EDG_grant_legal_rome = yes
+        EDG_grant_papal_subjugation_exemption = yes
+      }
       hidden_effect = {
         if = {
           limit = {
@@ -4397,7 +4406,8 @@ french_missions_4_italian = {
             duration = -1
             hidden = yes
           }
-          set_country_flag = general_flag_for_FU_Rome_flag
+          EDG_grant_legal_rome = yes
+          EDG_grant_papal_subjugation_exemption = yes
           add_ruler_personality = fu_papal_puppetmaster_personality
         }
       }

@@ -7,10 +7,10 @@ EDG_flavorMAM_1.tooltip:0 "§YPolitical Reforms in Egypt§! are initiated. §Y[R
 EDG_EGY_reform_NOM_trigger_tooltip:0 "Influence of §YGreeks§! has increased 3 times"
 EDG_EGY_reform_COP_trigger_tooltip:0 "Influence of §YCopts§! has increased 3 times"
 
-NOM_nation_debug_title:0 "Establish Aegyptus"
-NOM_nation_debug_desc:0 "Greek officers from the various nomes have taken control of the state and are now ready to truly seize power."
-COP_nation_debug_title:0 "Establish Coptia"
-COP_nation_debug_desc:0 "Coptic elites from across the land have taken control of the state and are now ready to truly seize power."
+EDG_form_NOM_title:0 "Establish Aegyptus"
+EDG_form_NOM_desc:0 "Greek officers from the various nomes have taken control of the state and are now ready to truly seize power."
+EDG_form_COP_title:0 "Establish Coptia"
+EDG_form_COP_desc:0 "Coptic elites from across the land have taken control of the state and are now ready to truly seize power."
 
 EDG_EGY_reform_1_NOM_modifier:0 "Expand Greek Mercenary Corps"
 EDG_EGY_reform_1_NOM_modifier_desc:0 "The influence of Greeks within our state is gradually expanding, bringing many consequences."

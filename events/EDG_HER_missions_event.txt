@@ -42,6 +42,7 @@ country_event = {
 			}
 			release_all_subjects = yes
 			release_all_possible_countries = yes
+			EDG_return_cores_to_existing_countries = yes
 			hidden_effect = {
 				override_country_name = EDG_LEB_ENG_HOTM_name				#改名威塞克斯
 			}

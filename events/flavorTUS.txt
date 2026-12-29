@@ -510,7 +510,7 @@ country_event = {
 		trigger = {
 			NOT = { has_dlc = "Emperor" }
 		}
-		picture = STATUE_eventPicture
+		picture = IMPORTANT_STATUE_eventPicture
 	}
 
 	is_triggered_only = yes

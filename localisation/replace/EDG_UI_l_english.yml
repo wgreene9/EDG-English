@@ -1,8 +1,10 @@
 ﻿l_english:
-EDG_test_mission_desc:0 "This nation contains §YEntrance to the Desolate Ground§! beta content. Both completeness and progression are currently in testing phase, so gameplay may encounter numerous issues. Be prepared for various bugs including but not limited to save file corruption. Suitable for players wanting early access to new content."
-EDG_new_mission_desc:0 "This nation features §YEntrance to the Desolate Ground§!'s latest version updates!"
-EDG_mission_desc:0 "This nation is a §YEntrance to the Desolate Ground§! primary recommended playable nation, featuring extensive mission trees and unique mechanics."
+  EDG_test_mission_desc:0 "This nation's exclusive content is in §YPublic Testing§!. Missions and events may not progress properly, and old saves may no longer work after an update."
+ EDG_unsupported_mission_desc:0 "This nation is not on the recommended list of §YEntrance to the Desolate Ground§!. It can still be played, but some missions or mechanics may not work properly."
+ EDG_mission_desc:0 "This nation has exclusive missions and special mechanics from §YEntrance to the Desolate Ground§!."
 
-DLC_EDG_test_mission_TOOLTIP_INSTANT:0 "Beta Content"
-DLC_EDG_new_mission_TOOLTIP_INSTANT:0 "Latest Content"
-DLC_EDG_mission_TOOLTIP_INSTANT:0 "Unique Content"
+ DLC_EDG_test_mission_TOOLTIP_INSTANT:0 "Public Testing"
+ DLC_EDG_unsupported_mission_TOOLTIP_INSTANT:0 "Not Recommended"
+ DLC_EDG_mission_TOOLTIP_INSTANT:0 "Recommended"
+ EDG_opening_notice_heading:0 "You are playing a nation that is not recommended"
+ EDG_opening_notice_desc:0 "The development team is not responsible for any problems that arise from playing this nation."

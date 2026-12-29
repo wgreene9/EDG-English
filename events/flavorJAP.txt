@@ -3928,7 +3928,7 @@ country_event = { #Onna Musha and the Edo Period
 	id = flavor_jap.73
 	title = flavor_jap.73.t 
 	desc = flavor_jap.73.d 
-	picture = wihgfx_FEMALE_SIEGE_eventPicture
+	picture = wihgfx_FEMALE_GENERAL_eventPicture
 	
 	fire_only_once = yes 
 	
